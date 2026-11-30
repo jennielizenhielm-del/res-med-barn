@@ -2523,24 +2523,6 @@
         ],
         "products": [
           {
-            "name": "Cybex Cloud T i-Size Plus, Sepia Black",
-            "badge": "Bästa babyskydd",
-            "price": "2 756 kr",
-            "text": "Babyskyddet med det avgörande extra: helt plant liggläge utanför bilen. Det betyder att en sovande bebis kan rulla vidare på vagnen i planläge i stället för hopsjunken – viktigt för andning och nacke. Plus-varianten har kraftigare, melerade tyger än standardmodellen. Klickar på de flesta vagnchassin, har Cybex L.S.P.-sidokollisionsskydd (upp till 25 % lägre krockkrafter) och är godkänd enligt UN R129/03 (i-Size).",
-            "pros": [
-              "Plant liggläge på vagnen – unikt viktigt",
-              "Kraftigare, melerade Plus-tyger än standardmodellen",
-              "L.S.P.-sidokollisionsskydd, godkänd enligt i-Size (UN R129/03)"
-            ],
-            "cons": [
-              "Dyrare än standardbabyskydd",
-              "Basen (Bas T) köps separat"
-            ],
-            "buyUrl": "https://adtr.co/05wdu3",
-            "buyStore": "Bonti",
-            "img": "http://bonti.se/bilder/artiklar/523000232.jpg?m=1688458664"
-          },
-          {
             "name": "Maxi-Cosi Pebble 360, Essential Black",
             "badge": "Populärast i Sverige",
             "price": "Från 2 437 kr",
@@ -2558,6 +2540,24 @@
             "buyUrl": "https://adtr.co/yajcza",
             "buyStore": "Jollyroom",
             "img": "https://www.jollyroom.se/storage/2FE6E9F7AA7D7363743AD2D84A66A53121B710F89F594FEB166A368BBDB1E6D7/fb7c76088cac4e6ca39f785c06684bd0/jpg/media/938628cae26241a8b9531e208a88d2fb/MC-PEBBLE360-8044672110-1120_1.jpg"
+          },
+          {
+            "name": "Cybex Cloud T i-Size Plus, Sepia Black",
+            "badge": "Bästa babyskydd",
+            "price": "2 756 kr",
+            "text": "Babyskyddet med det avgörande extra: helt plant liggläge utanför bilen. Det betyder att en sovande bebis kan rulla vidare på vagnen i planläge i stället för hopsjunken – viktigt för andning och nacke. Plus-varianten har kraftigare, melerade tyger än standardmodellen. Klickar på de flesta vagnchassin, har Cybex L.S.P.-sidokollisionsskydd (upp till 25 % lägre krockkrafter) och är godkänd enligt UN R129/03 (i-Size).",
+            "pros": [
+              "Plant liggläge på vagnen – unikt viktigt",
+              "Kraftigare, melerade Plus-tyger än standardmodellen",
+              "L.S.P.-sidokollisionsskydd, godkänd enligt i-Size (UN R129/03)"
+            ],
+            "cons": [
+              "Dyrare än standardbabyskydd",
+              "Basen (Bas T) köps separat"
+            ],
+            "buyUrl": "https://adtr.co/05wdu3",
+            "buyStore": "Bonti",
+            "img": "http://bonti.se/bilder/artiklar/523000232.jpg?m=1688458664"
           },
           {
             "name": "Doona i",
@@ -2632,14 +2632,14 @@
               ],
               "rows": [
                 [
-                  "Cybex Cloud T i-Size Plus, Sepia Black",
-                  "Plant liggläge på vagnen, 4,9 kg",
-                  "2 756 kr"
-                ],
-                [
                   "Maxi-Cosi Pebble 360, Essential Black",
                   "Sveriges mest sålda, 360° roterbar sittdel",
                   "Från ca 2 762 kr"
+                ],
+                [
+                  "Cybex Cloud T i-Size Plus, Sepia Black",
+                  "Plant liggläge på vagnen, 4,9 kg",
+                  "2 756 kr"
                 ],
                 [
                   "Doona i",
@@ -2684,7 +2684,7 @@
           },
           {
             "q": "Vilket babyskydd är bäst i test?",
-            "a": "I vår jämförelse är Maxi-Cosi CabrioFix i-Size bäst i test och Cybex Cloud T i-Size Plus bästa babyskydd tack vare det plana ligget på vagnen. Maxi-Cosi Pebble 360 är populärast i Sverige, Britax Römer Baby-Safe Core bästa budgetvalet och Doona i bästa 2-i-1."
+            "a": "Maxi-Cosi Pebble 360 är populärast i Sverige och vårt förstaval i jämförelsen, med 360° roterbar sittdel och G-CELL sidokollisionsskydd. Cybex Cloud T i-Size Plus är bästa babyskydd tack vare det plana ligget på vagnen, Maxi-Cosi CabrioFix i-Size är bäst i test i oberoende jämförelser, Britax Römer Baby-Safe Core är bästa budgetvalet och Doona i är bästa 2-i-1."
           },
           {
             "q": "Behöver man en bas till babyskyddet?",
@@ -2704,7 +2704,7 @@
           }
         ],
         "published": "2026-09-23",
-        "updated": "2026-11-27"
+        "updated": "2026-11-30"
       },
       {
         "slug": "tillbehor",
@@ -4533,7 +4533,7 @@
           {
             "name": "Color Kids Vinterkängor Toadstool",
             "badge": "Mest miljövänlig",
-            "price": "1049 kr (kampanjpris)",
+            "price": "786,75 kr (kampanjpris)",
             "text": "Högt skaft som går långt över anklarna, med brett kardborreband för säker passform. Fodrad med textil, uttagbar innersula, och en miljövänlig vatten- och smutsavvisande coating (Bionic Finish Eco) utan fluor. Reflexränder på hälarna för bättre synlighet.",
             "pros": [
               "Fluorfri, miljövänlig vattenavvisande behandling",
@@ -4649,7 +4649,7 @@
         ],
         "img": "photo-1547105114-5ab20c2a12ac",
         "published": "2026-09-23",
-        "updated": "2026-11-20",
+        "updated": "2026-11-30",
         "imgPos": "center 85%"
       },
       {
