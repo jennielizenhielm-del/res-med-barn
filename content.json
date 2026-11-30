@@ -1551,7 +1551,7 @@
           },
           {
             "name": "Bugaboo Fox 5 Renew",
-            "badge": "Testvinnare",
+            "badge": "Mest hållbara",
             "price": "12 199 kr",
             "text": "Bugaboo Fox 5 Renew är varumärkets mer hållbara version av Fox 5 — tygerna (sufflett, sittdel, liggdel) är gjorda av återvunnen polyester, delar av chassit i återvunnet aluminium, och den vattenavvisande behandlingen är PFAS-fri. Enligt Bugaboo sänker det koldioxidavtrycket med omkring 30 procent jämfört med tidigare Fox-modeller. Under ytan är det samma allterräng-fokuserade vagn som Fox 5: punkteringsfria hjul, justerbar fjädring, enhandsfällning och en rymlig sitt- och liggdel — nu med en omdesignad liggdel med extra förvaringsficka och en ny andningsaktiv madrass (PureBreeze).",
             "pros": [
@@ -1840,10 +1840,22 @@
           {
             "q": "Är det okej att köpa begagnad barnvagn?",
             "a": "Ja, vagnar är bland det bästa att köpa begagnat – de tål flera barn och andrahandsmarknaden är stor. Kolla chassit för rost och sprickor, testa bromsen och räkna med att byta slitdelar som däck och handtag."
+          },
+          {
+            "q": "Vilken barnvagn är bäst i test 2026?",
+            "a": "Britax Smile 5Z Duovagn är utsedd till bäst i test av flera oberoende källor och dessutom smalast i jämförelsen (57 cm). Bugaboo Fox 5 Renew är vårt mest hållbara val tack vare återvunna material och ett lägre koldioxidavtryck, Cybex Priam är premiumvalet, Thule Sleek väljer ni om familjen växer, och Thule Urban Glide 3 är bäst för löpning och terräng."
+          },
+          {
+            "q": "Får barnvagnen plats i bagageutrymmet på min bil?",
+            "a": "Det beror på både vagnen och bilmodellen — se tabellen ovan för hur de fem vagnarna i jämförelsen passar i XC60, V60, Kodiaq, Golf och Passat hopfällda. Mät alltid er egen bils bagageöppning innan köp, eftersom mått kan skilja mellan årsmodeller och utrustningsnivåer."
+          },
+          {
+            "q": "Hur länge håller en barnvagn?",
+            "a": "En vagn av bra kvalitet håller normalt hela småbarnstiden, från nyfödd till runt fyra års ålder, och många säljs vidare till en andra eller tredje familj efteråt. Slitdelar som hjul, bromsvajrar och handtag kan behöva bytas efter några år även om chassit håller längre."
           }
         ],
         "published": "2026-09-23",
-        "updated": "2026-11-24"
+        "updated": "2026-11-30"
       },
       {
         "slug": "resevagnar",
@@ -2701,6 +2713,18 @@
           {
             "q": "Kan en nyfödd åka i babyskydd?",
             "a": "Ja, babyskydd är gjorda för nyfödda och spädbarn och är bakåtvända. Barn under 135 cm ska enligt lag använda en särskild skyddsanordning i bilen, och barn i ett särskilt skydd ska inte sitta på en plats med aktiv krockkudde förrän de är 140 cm."
+          },
+          {
+            "q": "Hur ska bebisen sitta i babyskyddet?",
+            "a": "Selen ska sitta tajt men inte stramt — du ska högst kunna få in ett finger mellan selen och barnets bröstkorg. Axelbanden placeras i höjd med eller strax under axlarna, och grenremmen mellan benen. Ta av tjocka ytterkläder som [vinteroverall](/topplistor/vinteroverall/) innan barnet spänns fast, eftersom de komprimeras vid en krock och gör selen farligt lös — lägg i stället en filt eller fleecetröja ovanpå selen om det är kallt."
+          },
+          {
+            "q": "Vad kostar ett babyskydd?",
+            "a": "Priserna i vår jämförelse spänner från omkring 1 449 kr (Britax Römer Baby-Safe Core) till 4 695 kr (Doona i, som också blir barnvagn). De flesta rena babyskydd utan extra funktioner ligger mellan 1 449 och 2 800 kr."
+          },
+          {
+            "q": "Kan man sätta babyskyddet i framsätet på bilen?",
+            "a": "Bara om framsätets krockkudde är avstängd — annars är det förbjudet enligt lag, eftersom en krockkudde som löser ut mot ett bakåtvänt babyskydd kan skada barnet allvarligt. De flesta nyare bilar har en strömbrytare eller automatisk avstängning för passagerarkrockkudden när ett barnskydd upptäcks i sätet; kontrollera alltid i bilens instruktionsbok."
           }
         ],
         "published": "2026-09-23",
@@ -5003,6 +5027,14 @@
           {
             "h2": "Vilken vattenpelare behövs för en vinteroverall?",
             "text": "Vattenpelare mäts i millimeter och visar hur mycket vattentryck tyget tål innan det börjar läcka. För en vinteroverall som ska klara snölek, pulkaåkning och att sitta i snön rekommenderas minst 8 000–10 000 mm — klarar tyget mindre än det riskerar barnet att bli blött genom byxorna vid stillasittande lek. Alla fem overaller i den här jämförelsen ligger på eller över den nivån."
+          },
+          {
+            "h2": "Hur klär man barnet under vinteroverallen?",
+            "text": "Lager-på-lager funkar bäst: ett tunt bas-lager i ull eller funktionsmaterial närmast huden (bomull håller kvar fukt och kyler ner barnet), ett mellanlager i fleece eller ull för isolering, och vinteroverallen som yttersta, vind- och vattentäta lager. Undvik tjocka, skrymmande kläder under overallen — det gör den trång och minskar isoleringseffekten. I bilen ska overallen alltid av helt innan barnet spänns fast i [bilbarnstolen eller babyskyddet](/topplistor/babyskydd/), eftersom tjockt yttertyg komprimeras vid en krock och gör selen farligt lös."
+          },
+          {
+            "h2": "Vad betyder andningsförmåga (g/m²/24h)?",
+            "text": "Siffran anger hur många gram vattenånga som kan tränga ut genom en kvadratmeter tyg under ett dygn — ju högre tal, desto bättre transporteras svett och fukt bort vid aktiv lek. Overallerna i den här jämförelsen ligger mellan ca 4 000 och 6 000 g/m²/24h. Vid lugn lek eller stillasittande (pulka, barnvagn) spelar vattenpelaren störst roll; vid aktiv lek och pulkaåkning i uppförsbacke märks andningsförmågan genom att barnet håller sig torrt inifrån också."
           }
         ],
         "faq": [
@@ -5021,10 +5053,22 @@
           {
             "q": "Går det att tvätta en vinteroverall i vanlig tvättmaskin?",
             "a": "De flesta vinteroveraller går att tvätta i maskin på ett specifikt skal-/funktionsprogram (ofta 30-40 grader) med ett tvättmedel utan sköljmedel, som annars kan sätta igen membranet och försämra andningsförmågan. Kontrollera alltid tvättrådet i det specifika plagget, och torktumla aldrig om det inte uttryckligen är tillåtet — hög värme kan skada tejpade sömmar och vattentäta membran."
+          },
+          {
+            "q": "Vilken vinteroverall är bäst i test?",
+            "a": "Didriksons Bjärven vann RISE-institutets oberoende test med 8,8 av 10, vilket gör den till vårt förstaval. Lindberg Polar fick högst betyg specifikt för kyla (4,3/5), Nordbjörn Ljusdal är bästa budgetval, Wheat Ludo fungerar som både regn- och vinteroverall, och Name It Snow10 har flest fickor."
+          },
+          {
+            "q": "Hur varmt ska man klä barnet i vinteroverall?",
+            "a": "En bra tumregel är ett lager mer än vad du själv behöver, men kolla alltid i nacken eller på händerna om barnet svettas eller fryser — det säger mer än termometern. Vid stillasittande i vagn eller pulka kyls barnet ner snabbare än vid lek, så lägg gärna till ett extra lager då. Svettigt hår i nacken efter lek är ett tecken på att klä tunnare nästa gång."
+          },
+          {
+            "q": "När är det dags att byta från vinteroverall till tunnare kläder?",
+            "a": "När dagstemperaturen stadigt ligger över ungefär +5 till +8 grader brukar en vadderad vinteroverall bli för varm för aktiv lek. Många väljer då en skaloverall (se skillnaden ovan) som går att anpassa med färre eller fler lager underställ i stället."
           }
         ],
         "published": "2026-10-24",
-        "updated": "2026-11-27",
+        "updated": "2026-11-30",
         "img": "photo-1699516781997-21beee06a67f"
       },
       {
@@ -6810,7 +6854,7 @@
               }
             ],
             "published": "2026-10-12",
-            "updated": "2026-11-17",
+            "updated": "2026-11-30",
             "img": "photo-1667388969250-1c7220bf3f37",
             "faq": [
               {
@@ -6840,6 +6884,10 @@
               {
                 "q": "Vilka restauranger i Stockholm har barnstolar och plats för barnvagn?",
                 "a": "Fotografiska på Södermalm har enligt recensioner över 20 barnstolar och stora salar, och restaurangen på Moderna Museet på Skeppsholmen har enligt museets egna uppgifter skötbord, barnvagnsparkering och till och med lånevagnar. Leta generellt efter ställen med stora, öppna ytor i gatunivå snarare än trånga källarlokaler, och ring gärna innan för att säkra ett bord där vagnen inte står i vägen."
+              },
+              {
+                "q": "Vilken barnvagn är smidigast att ta med på restaurang i stan?",
+                "a": "En kompakt, lättfälld vagn är bäst för restaurangbesök i city — något som går snabbt att fälla ihop i en trång foajé och inte tar för mycket golvyta vid bordet. Är barnet nyfött och fortfarande sover i babyskydd går det ofta snabbare att bara klicka loss skyddet och ställa det bredvid bordet. Se våra jämförelser av [barnvagnar](/topplistor/vagnar/) och [babyskydd](/topplistor/babyskydd/) om ni fortfarande väljer."
               }
             ]
           },
@@ -7198,7 +7246,7 @@
               }
             ],
             "published": "2026-10-12",
-            "updated": "2026-11-13",
+            "updated": "2026-11-30",
             "img": "photo-1699559510594-12624b72312c",
             "faq": [
               {
@@ -7220,6 +7268,10 @@
               {
                 "q": "Går det att äta lunch med barnvagn på ett café i Stockholm?",
                 "a": "Ja, många caféer i listan serverar lunch, bland annat Vete-Katten, Café Pascal, Art Bakery, Wilmer Kaffebar och Paulinas kök & kakeri. Listan visar vilka måltider varje ställe serverar."
+              },
+              {
+                "q": "Vilket babyskydd är smidigast att ta med in på café?",
+                "a": "Ett lätt babyskydd som klickar loss från vagnen gör det enkelt att ställa en sovande bebis bredvid bordet utan att väcka den — praktiskt på de flesta caféer i listan. Se vår jämförelse av [babyskydd](/topplistor/babyskydd/) och [barnvagnar](/topplistor/vagnar/) om ni fortfarande funderar på vilket som passar er."
               }
             ]
           },
