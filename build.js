@@ -1550,7 +1550,7 @@ function buildArtiklar() {
 </header>
 ${media(a.img, a.emoji, 'page-hero', 1400, a.heroAspect || null, a.imgPos || null, a.h1)}
 <article class="article">
-  ${a.sections.map(s => `<h2>${esc(s.h2)}</h2>\n<p>${escLinks(s.text)}</p>${s.list && s.list.length ? `
+  ${a.sections.map(s => `<h2>${esc(s.h2)}</h2>\n<p>${escLinks(s.text)}</p>${s.img ? media(s.img, a.emoji, 'hub-media section-media', 900, null, null, s.h2) : ''}${s.list && s.list.length ? `
   <ul class="section-list">${s.list.map(x => `<li>${escLinks(x)}</li>`).join('')}</ul>` : ''}${s.products && s.products.length ? `
   <div class="section-products">
     <p class="ad-disclosure">${icon('📢')} Inlägget innehåller reklam genom annonslänkar för ${esc(s.products.map(p => p.store).filter((v,i,arr)=>v&&arr.indexOf(v)===i).join(', '))}.</p>

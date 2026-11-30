@@ -12684,6 +12684,94 @@
         "published": "2026-11-20",
         "updated": "2026-11-20",
         "heroAspect": "2/1"
+      },
+      {
+        "slug": "nedrakning-infor-resa",
+        "name": "Nedräkning inför resan",
+        "emoji": "🧳",
+        "img": "photo-1648737967037-96967e9151b5",
+        "cardText": "En tidslinje för vad som faktiskt behöver ordnas innan avresan – från pass och parkering till packning sista veckan.",
+        "title": "Nedräkning inför resan – checklista | Res med Barn",
+        "description": "En praktisk tidslinje för vad som behöver ordnas innan en resa med barn – från pass och försäkring flera månader innan till packning sista veckan.",
+        "h1": "Nedräkning inför resan – vad ska ni göra och när?",
+        "kicker": "Steg för steg",
+        "intro": [
+          "Det är lätt att skjuta upp förberedelserna tills några dagar innan avresa — och då blir allt stressigt på en gång. Den här nedräkningen samlar vad som faktiskt behöver göras och när, så att ni sprider ut jobbet i stället för att göra allt samtidigt.",
+          "Allt är inte lika bråttom. Vissa saker (som passet) kan bli akuta om ni väntar för länge, andra (som packningen) blir bara skönare av att göras i god tid."
+        ],
+        "sections": [
+          {
+            "h2": "Kolla passens giltighet i god tid",
+            "text": "Är passen fortfarande giltiga hela resan, och gäller de tillräckligt länge för resmålet? Många länder kräver minst sex månaders giltighet kvar efter hemresan. Barnpass gäller bara i tre år för barn under 12 år och fem år för barn över 12 — betydligt kortare än vuxnas pass, så kolla barnens pass extra noga. Ett vanligt nytt pass tar normalt omkring sex arbetsdagar att få efter besöket hos Polisen, men tillgången på bokningsbara tider varierar och går inte att förutse i förväg — vänta därför inte till sista veckan. Reser bara en förälder med barnen? Fixa [medgivandebrevet](/foraldramedgivande/) i samma veva, det tar bara några minuter med vår [gratis generator](/medgivandebrev/).",
+            "img": "photo-1655722724447-2d2a3071e7f8"
+          },
+          {
+            "h2": "Oj, vi hann inte förnya passet — vad gör vi nu?",
+            "text": "Om det ändå blir för sent finns provisoriskt pass (ofta kallat nödpass), som går att ansöka om tidigast 72 timmar före avresa, utan föregående bokning, hos ett fåtal utvalda passexpeditioner. Det kostar 980 kr, giltighetstiden anpassas efter resan (max sju månader), och ett eventuellt giltigt vanligt pass spärras och måste lämnas in under tiden. Vissa länder accepterar inte provisoriskt pass eller kräver längre giltighetstid än det ger, så kontrollera alltid med ambassaden eller researrangören innan ni räknar med det som lösning. [Polisens egen sida om provisoriskt pass](https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/provisoriskt-pass/) har de senaste detaljerna och vilka kontor som utfärdar det."
+          },
+          {
+            "h2": "Börja packa säsongsfel kläder redan nu",
+            "text": "Ska ni till värmen mitt i den svenska vintern? Börja plocka fram sommarkläderna i god tid — de ligger ändå i lådan och används inte just nu, så det kostar ingenting att sortera ut dem några veckor i förväg i stället för att leta i sista stund. Samma sak åt andra hållet om ni reser till kyla: ta fram vinteroverallen (se vår [jämförelse av vinteroveraller](/topplistor/vinteroverall/)) medan den ändå inte används hemma. Lägg kläderna i en separat påse eller låda märkt med resan, så slipper ni rota bland vardagskläderna när det är dags att packa på riktigt."
+          },
+          {
+            "h2": "Smarta packknep",
+            "text": "Några knep som gör själva packningen snabbare och billigare:",
+            "list": [
+              "Fyll på egna små resetuber och flaskor med schampo, balsam och tvål hemifrån i stället för att köpa nya travel size-förpackningar varje gång — billigare och mindre plast.",
+              "Packa i kuber (packing cubes) om ni är flera i familjen — en kub per person gör det mycket enklare att hitta rätt och packa upp på hotellet utan att allas kläder blandas ihop.",
+              "Packa säsongsfel kläder separat (se ovan) så att resväskan bara innehåller det som faktiskt ska användas just nu.",
+              "Checklistan i vår [packlista](/packlista/) anpassar sig efter barnens ålder, resmål och transportsätt om ni vill ha en komplett lista att bocka av."
+            ],
+            "img": "photo-1779364815233-84ec09c6d6d5"
+          },
+          {
+            "h2": "Boka parkering vid flygplatsen i god tid",
+            "text": "Långtidsparkering nära Arlanda blir ofta billigare ju tidigare ni bokar, och platserna kan sälja slut vid populära avgångstider under skollov och storhelger. Vi rekommenderar Lindskrog Parkering, 4 minuter från terminalen med gratis transferbuss som anpassas efter er flygtid (ni uppger avgångs- och hemkomsttid samt flightnummer). De har både utomhus- och inomhusparkering (inomhus med laddplatser för elbil) och ligger på 4,8 av 5 i betyg på Trustpilot utifrån över 8 500 recensioner. Kolla alltid aktuellt pris vid bokning, och tänk på att det är ert eget försäkringsbolag som gäller vid utomhusparkering."
+          },
+          {
+            "h2": "Mat och lounge — små saker som sparar pengar på flygplatsen",
+            "text": "Kolla om flygbolaget erbjuder specialkost eller barnmeny att förboka — det brukar gå att ordna några dagar innan avresa och är ofta billigare och säkrare än att hoppas på att hitta något barnvänligt vid gaten. Ha också koll på om något av era kreditkort ger loungeaccess (till exempel via Priority Pass eller DragonPass) — det kan vara billigare än det känns, särskilt med barn som annars behöver underhållas och matas i en trång gate under en lång väntan."
+          }
+        ],
+        "quicktipsTitle": "Checklista i korthet",
+        "quicktips": [
+          "📅 2+ månader innan: kolla giltighetstiden på allas pass (barnpass gäller bara 3 år under 12 år), fixa medgivandebrevet om bara en förälder reser, boka långtidsparkering tidigt för bästa pris",
+          "🛡️ 4–6 veckor innan: teckna reseförsäkring, börja plocka fram säsongsfel kläder",
+          "🧳 1–2 veckor innan: gå igenom packlistan, fyll på egna resetuber, packa i kuber om ni är flera",
+          "✈️ Sista veckan: förboka specialkost/barnmeny på flyget, kolla om något kort ger loungeaccess, ladda powerbanks"
+        ],
+        "faq": [
+          {
+            "q": "Hur långt innan resan bör man kolla passen?",
+            "a": "Helst minst två–tre månader innan, eftersom tillgången på bokningsbara tider hos Polisen varierar och inte går att förutse. Ett nytt pass tar normalt omkring sex arbetsdagar efter besöket, men ni måste först få en bokningsbar tid, vilket kan ta längre tid än själva utfärdandet."
+          },
+          {
+            "q": "Vad är ett provisoriskt pass och när kan man ansöka om det?",
+            "a": "Ett provisoriskt pass (nödpass) är en tillfällig lösning för den som inte hinner få ett vanligt pass innan en resa. Ni kan ansöka tidigast 72 timmar före avresa, utan bokad tid, hos ett fåtal utvalda passexpeditioner. Det kostar 980 kr och giltighetstiden anpassas efter resan, max sju månader."
+          },
+          {
+            "q": "Gäller barnens pass lika länge som vuxnas?",
+            "a": "Nej. Pass för barn under 12 år gäller bara i tre år, medan pass för barn över 12 år och vuxna gäller i fem år. Kolla barnens pass extra noga eftersom de behöver förnyas oftare."
+          },
+          {
+            "q": "När ska man börja packa inför en resa?",
+            "a": "Säsongsfel kläder (till exempel sommarkläder för en vinterresa till värmen) går bra att plocka fram flera veckor i förväg, eftersom de ändå inte används hemma just nu. Resten av packningen brukar kännas smidigast en vecka till några dagar innan, med hjälp av en packlista."
+          },
+          {
+            "q": "Måste man boka parkering vid flygplatsen i förväg?",
+            "a": "Det är inte obligatoriskt, men det blir ofta billigare och säkrare att boka långtidsparkering i god tid, särskilt under skollov och storhelger då platserna kan sälja slut."
+          }
+        ],
+        "published": "2026-11-30",
+        "updated": "2026-11-30",
+        "products": [
+          {
+            "name": "Långtidsparkering vid Arlanda",
+            "store": "Lindskrog Parkering",
+            "note": "4 minuter från terminalen med gratis transferbuss anpassad efter er flygtid. Utomhus- och inomhusparkering (elbilsladdning inomhus), 4,8 av 5 på Trustpilot (8 500+ recensioner).",
+            "url": "https://adtr.co/8i5fe0"
+          }
+        ]
       }
     ]
   },
