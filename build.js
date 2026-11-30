@@ -449,6 +449,18 @@ const IMG = (id, w) => `https://${id.startsWith('premium_photo-') ? 'plus' : 'im
 // Unsplash-URL byggs. aspect (valfri) sätter en egen
 // aspect-ratio på hero-boxen istället för CSS-standarden, för bilder som
 // inte passar det vanliga 21:9-formatet.
+// sectionImg: fristående inline-bild för artikelsektioner (t.ex. a.sections[].img).
+// Använder bara inline-styles (ingen CSS-klass som kan kollidera med card-media/
+// hub-media-reglerna, som är gjorda för de mindre rutnäts-korten och förvrängde
+// bilden när den återanvändes i en bredare artikel-kontext).
+function sectionImg(img, alt) {
+  if (!img) return '';
+  const src = img.startsWith('/') || /^https?:\/\//.test(img) ? img : IMG(img, 1200);
+  return `<figure style="margin:20px 0;border-radius:12px;overflow:hidden;background:#eee;aspect-ratio:16/9;">
+    <img src="${src}" alt="${esc(alt || '')}" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.remove();">
+  </figure>`;
+}
+
 function media(img, emoji, cls, w, aspect, pos, alt) {
   if (!img) return '';
   const src = img.startsWith('/') || /^https?:\/\//.test(img) ? img : IMG(img, w);
@@ -1550,7 +1562,7 @@ function buildArtiklar() {
 </header>
 ${media(a.img, a.emoji, 'page-hero', 1400, a.heroAspect || null, a.imgPos || null, a.h1)}
 <article class="article">
-  ${a.sections.map(s => `<h2>${esc(s.h2)}</h2>\n<p>${escLinks(s.text)}</p>${s.img ? media(s.img, a.emoji, 'hub-media section-media', 900, null, null, s.h2) : ''}${s.list && s.list.length ? `
+  ${a.sections.map(s => `<h2>${esc(s.h2)}</h2>\n<p>${escLinks(s.text)}</p>${s.img ? sectionImg(s.img, s.h2) : ''}${s.list && s.list.length ? `
   <ul class="section-list">${s.list.map(x => `<li>${escLinks(x)}</li>`).join('')}</ul>` : ''}${s.products && s.products.length ? `
   <div class="section-products">
     <p class="ad-disclosure">${icon('📢')} Inlägget innehåller reklam genom annonslänkar för ${esc(s.products.map(p => p.store).filter((v,i,arr)=>v&&arr.indexOf(v)===i).join(', '))}.</p>
