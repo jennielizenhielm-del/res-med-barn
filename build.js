@@ -213,7 +213,8 @@ function iconLabel(label) {
 // först (så inga riktiga HTML-taggar kan smygas in), sedan omvandlas bara
 // den specifika [text](url)-syntaxen till en riktig länk.
 const escLinks = s => esc(s).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, text, url) =>
-  `<a href="${url}"${/^https?:\/\//.test(url) ? ' target="_blank" rel="nofollow noopener"' : ''}>${text}</a>`);
+  `<a href="${url}"${/^https?:\/\//.test(url) ? ' target="_blank" rel="nofollow noopener"' : ''}>${text}</a>`)
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
 const write = (rel, html) => {
   const file = path.join(DIST, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -1561,18 +1562,24 @@ function buildArtiklar() {
   ${disclosure}
 </header>
 ${media(a.img, a.emoji, 'page-hero', 1400, a.heroAspect || null, a.imgPos || null, a.h1)}
-<article class="article">
-  ${a.sections.map(s => `<h2>${esc(s.h2)}</h2>\n<p>${escLinks(s.text)}</p>${s.img ? sectionImg(s.img, s.h2) : ''}${s.list && s.list.length ? `
+${a.stats && a.stats.length ? `
+<div class="detail-facts article-facts">
+  ${a.stats.map(st => `<div class="fact"><div class="f-label">${esc(st.label)}</div><div class="f-value">${esc(st.value)}</div></div>`).join('')}
+</div>` : ''}
+<article class="article${a.sections.some(s => s.step) ? ' article-timeline' : ''}">
+  ${a.sections.map(s => `${s.step ? `<div class="timeline-item">
+  <span class="timeline-badge">${icon(s.icon || '')}<i>${s.step}</i></span>` : ''}
+  <h2${s.step ? ' class="step-h2"' : ''}>${esc(s.h2)}</h2>\n<p>${escLinks(s.text)}</p>${s.img ? sectionImg(s.img, s.h2) : ''}${s.list && s.list.length ? `
   <ul class="section-list">${s.list.map(x => `<li>${escLinks(x)}</li>`).join('')}</ul>` : ''}${s.products && s.products.length ? `
   <div class="section-products">
     <p class="ad-disclosure">${icon('📢')} Inlägget innehåller reklam genom annonslänkar för ${esc(s.products.map(p => p.store).filter((v,i,arr)=>v&&arr.indexOf(v)===i).join(', '))}.</p>
     <div class="product-mini-grid">${s.products.map(p => productCardHtml(p, s.products.length === 1)).join('')}</div>
-  </div>` : ''}`).join('\n')}
+  </div>` : ''}${s.step ? `</div>` : ''}`).join('\n')}
 </article>
 ${a.quicktips ? `
 <div class="quicktips-box">
   <h2>${esc(a.quicktipsTitle || 'Snabbtips')}</h2>
-  <ul class="checklist">${a.quicktips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+  <ul class="checklist${a.quicktipsGrid ? ' checklist--grid' : ''}">${a.quicktips.map(x => `<li>${escLinks(x)}</li>`).join('')}</ul>
 </div>` : ''}
 ${a.products && a.products.length ? `
 <div class="product-recs">
@@ -1967,6 +1974,7 @@ function buildResmal() {
   ${d.cat === 'beach' ? `<p class="packlist-solkram-cta">${icon('☀️')} Ska ni sola mycket på ${esc(d.name)}? Räkna ut hur mycket solkräm ni behöver packa med <a href="/solkramskalkylator/">solkrämskalkylatorn →</a></p>` : ''}
   ${d.cat !== 'museums' ? `<p class="packlist-solkram-cta">${icon('🧳')} Packa rätt för resan till ${esc(d.name)} — prova vår anpassade <a href="/packlista/">packlista →</a></p>` : ''}
   ${d.country === 'Thailand' ? `<p class="packlist-solkram-cta">${icon('🚗')} Ska ni åka taxi, transfer eller tuk-tuk med barn på ${esc(d.name)}? Läs vår guide om <a href="/artiklar/bilbarnstol-utomlands/">bilbarnstol och babyskydd på resan →</a></p>` : ''}
+  ${d.country === 'Thailand' ? `<p class="packlist-solkram-cta">${icon('✅')} Har ni koll på pass, visum, TDAC och vaccin inför resan till ${esc(d.name)}? Vår <a href="/artiklar/thailand-checklista-barn/">checklista inför Thailandsresan med barn →</a> går igenom allt, uppdaterad efter 2026 års nya 30-dagarsregel.</p>` : ''}
   ${(d.country === 'Grekland' || d.country === 'Spanien') ? `<p class="packlist-solkram-cta">${icon('🚗')} Ska ni hyra bil med barn på ${esc(d.name)}? Läs vår guide om <a href="/artiklar/bilbarnstol-utomlands/">bilbarnstol och babyskydd på resan →</a></p>` : ''}
   ${medgivandeNoteForDestination(d)}
   ${d.prisinfo ? `
@@ -2071,6 +2079,8 @@ ${urls.map(u => `  <url><loc>${DOMAIN}${u}</loc><lastmod>${URL_DATES[u] || TODAY
   console.log('  ✓ resa-med-barn-familj-spanien.jpg');
   fs.copyFileSync(path.join(ROOT, 'static', 'babyskydd-doona-familjen.jpg'), path.join(DIST, 'babyskydd-doona-familjen.jpg'));
   console.log('  ✓ babyskydd-doona-familjen.jpg');
+  fs.copyFileSync(path.join(ROOT, 'static', 'thailand-checklista-hero.jpg'), path.join(DIST, 'thailand-checklista-hero.jpg'));
+  console.log('  ✓ thailand-checklista-hero.jpg');
   for (const f of ['krubbans-lekplats-esso.jpg', 'krubbans-lekplats-tegeltorn.jpg', 'humlegardens-lekplats.jpg', 'olaus-petris-lekplats.jpg', 'olaus-petri-skolgard.jpg', 'lekplatsen-plockepinn.jpg']) {
     fs.copyFileSync(path.join(ROOT, 'static', f), path.join(DIST, f));
   }
@@ -2542,7 +2552,7 @@ function countryCard(c, DESTINATIONS) {
       <span class="country-card-name">${c.flag} ${esc(c.name)}</span>
       <span class="country-badge status-${c.level}">${esc(c.levelLabel)}</span>
     </div>
-    <p class="country-card-note">${esc(c.note)}</p>
+    <p class="country-card-note">${escLinks(c.note)}</p>
     <div class="country-card-links">
       <a class="source-link" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener nofollow">Källa: ${esc(c.sourceName)} →</a>
       ${links.map(l => `<a href="${esc(l.url)}">${esc(l.label)}</a>`).join('')}

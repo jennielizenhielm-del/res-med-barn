@@ -11772,7 +11772,7 @@
         "flag": "🇹🇭",
         "level": "warn",
         "levelLabel": "Rekommenderas",
-        "note": "Inget bekräftat thailändskt inresekrav för utländska turistbarn – TDAC-registreringen nämner inget om medgivande. Risken för en svensk familj ligger snarare vid avresan från Sverige (flygbolagets incheckning eller Schengens utresekontroll), inte vid thailändsk gränskontroll.",
+        "note": "Inget bekräftat thailändskt inresekrav för utländska turistbarn – TDAC-registreringen nämner inget om medgivande. Risken för en svensk familj ligger snarare vid avresan från Sverige (flygbolagets incheckning eller Schengens utresekontroll), inte vid thailändsk gränskontroll. Se vår [checklista inför Thailandsresan med barn](/artiklar/thailand-checklista-barn/) för pass, visum och TDAC.",
         "sourceName": "TDAC / thaiembassy.ch",
         "sourceUrl": "https://tdac.immigration.go.th/manual/en/faq.html",
         "resmalCountry": "Thailand"
@@ -12997,6 +12997,127 @@
         ],
         "published": "2026-12-02",
         "updated": "2026-12-03"
+      },
+      {
+        "slug": "thailand-checklista-barn",
+        "name": "Thailand med barn – checklista inför resan",
+        "emoji": "🇹🇭",
+        "img": "/thailand-checklista-hero.jpg",
+        "cardText": "Pass, visum, TDAC, vaccin och vad ni faktiskt behöver fixa innan ni åker till Thailand med barn – uppdaterat efter 2026 års nya 30-dagarsregel.",
+        "title": "Thailand med barn: checklista inför resan | Res med Barn",
+        "description": "Praktisk checklista inför Thailandsresan med barn: pass, det nya 30-dagarsvisumet, TDAC, vaccin, försäkring och mediciner – vad som gäller just nu.",
+        "h1": "Thailand med barn – checklista inför resan",
+        "kicker": "Innan ni åker",
+        "intro": [
+          "Thailand är ett av de mest populära långresmålen för svenska barnfamiljer, men reglerna ändras oftare än man tror – framför allt visumreglerna, som skärptes så sent som i september 2026. Den här checklistan är indelad efter när ni bäst gör vad, från flera månader innan till precis innan incheckning, med fokus på det som faktiskt skiljer sig åt när man reser med barn.",
+          "Allt nedan är kontrollerat mot officiella källor (svenska ambassaden i Bangkok, thailändska ambassaden i Stockholm, Thailands immigrationsmyndighet och svenska vaccinationsguider) snarare än återberättat från sociala medier – vi har stött på flera exempel på föråldrad info som fortfarande cirkulerar, bland annat det gamla 60-dagarsvisumet.",
+          "Har ni inte bestämt vilken ö det blir än? Jämför flygtid, säsong och vilken del av Thailand som passar er familj bäst i vår [guide till Thailands öar](/resmal/thailand/)."
+        ],
+        "sections": [
+          {
+            "h2": "Flera månader innan: pass, visum och vaccin",
+            "text": "Det här är punkterna som tar tid att ordna, så börja här så fort resan är bokad.",
+            "list": [
+              "**Pass:** giltigt i minst 6 månader efter inresedatumet – gäller alla i familjen. Många svenska pass från 2016–2017 börjar närma sig sitt sista år nu, så kolla datumen redan idag.",
+              "**Eget pass till varje barn:** barn kan inte resa med i en förälders pass till Thailand.",
+              "**Visum:** visumfritt för svenska medborgare i 30 dagar sedan 15 september 2026 (tidigare 60 dagar – en vanlig missuppfattning som fortfarande sprids). Ska ni stanna längre går det att förlänga 30 dagar till hos Immigration Bureau på plats, eller ansöka om turistvisum i förväg.",
+              "**Vaccin:** hör av er till en vaccinationsmottagning i god tid. Hepatit A är det vaccin som oftast rekommenderas utöver vanliga svenska barnvaccinationer (difteri-stelkramp-kikhosta, polio bör vara aktuella). Japansk hjärninflammation och rabiesvaccination i förväg rekommenderas normalt bara vid längre eller mer lantliga resor, inte för en vanlig semester i till exempel Bangkok eller på en av öarna.",
+              "**Medgivandebrev:** reser bara en förälder (eller en mor-/farförälder) med barnen? Thailand kräver inget formellt medgivande för turistbarn, men det är ofta flygbolagets incheckning i Sverige som efterfrågar det ändå – [skriv ett medgivandebrev](/medgivandebrev/) gratis hos oss, det tar fem minuter."
+            ],
+            "step": 1,
+            "icon": "🛂"
+          },
+          {
+            "h2": "Några veckor innan: försäkring och mediciner",
+            "text": "Det här kräver lite eftertanke, särskilt om någon i familjen har en kronisk sjukdom eller fast medicinering.",
+            "list": [
+              "**Försäkring:** se till att den faktiskt gäller hela resan och alla i familjen – [vår guide till reseförsäkring för barnfamiljer](/artiklar/reseforsakring-barn/) går igenom vad hemförsäkringens reseskydd täcker och inte.",
+              "**Kronisk sjukdom i familjen?** Thailand ligger utanför EU/EES, så varken EU-kortet eller Försäkringskassans vanliga regler hjälper er där. Kolla istället om ert försäkringsbolag erbjuder en medicinsk förhandsbedömning – går att söka även för barn under 15 år – annars riskerar ett redan känt tillstånd att inte täckas om det förvärras på plats.",
+              "**Mediciner:** tar någon medicin dagligen? Packa originalförpackningen (inte omfyllt i annan burk) och ta med ett engelskt läkarintyg. Flera vanliga läkemedel, bland annat vissa ADHD-mediciner, är narkotikaklassade i Thailand och kräver tillstånd i förväg – hör med thailändska ambassaden om något i medicinskåpet kan vara berört, helst några veckor innan avresa.",
+              "**Mobildata:** fixa eSIM hemifrån eller planera att köpa ett lokalt SIM-kort (AIS, dtac eller TrueMove H finns på flygplatsen) direkt vid ankomst – ni behöver internet redan i ankomsthallen för TDAC, taxi och kartor."
+            ],
+            "step": 2,
+            "icon": "🩺"
+          },
+          {
+            "h2": "Precis innan avresa: TDAC, kontanter och biljetter",
+            "text": "De sista praktiska bitarna, några dagar före avresa.",
+            "list": [
+              "**TDAC:** fyll i Thailand Digital Arrival Card tidigast 3 dygn före ankomst, bara på den officiella sidan tdac.immigration.go.th – helt gratis. Alla resenärer behöver en egen, även spädbarn (ni fyller i åt dem). Undvik sidor som tar betalt för detta, de är inte officiella.",
+              "**Bevis på pengar:** thailändsk gränskontroll kan i undantagsfall be om bevis på tillräckliga medel för resan – 20 000 baht per person eller 40 000 baht per familj, men barn under 12 år är undantagna.",
+              "**Returbiljett:** flygbolaget kan också fråga efter en bokad retur- eller vidarebiljett redan vid incheckningen i Sverige, inte bara vid ankomst i Thailand – ha den lättillgänglig digitalt.",
+              "**Kontanter:** växla en mindre summa innan avresa så ni har kontanter direkt. Uttag i bankomat på plats kostar i regel 250–350 baht per uttag för utländska kort. Mycket går att betala med kort eller QR-kod (PromptPay) numera, men marknader, tuk-tuks och mindre ställen vill ofta fortfarande ha kontanter."
+            ],
+            "step": 3,
+            "icon": "📲"
+          },
+          {
+            "h2": "På plats: vatten, sol, myggor och bilbarnstol",
+            "text": "Det som är bra att ha koll på de första dagarna, specifikt med barn i sällskapet.",
+            "list": [
+              "**Vatten:** drick inte kranvatten och be om isfritt om ni är osäkra – gäller extra för barn, som torkar ut snabbare än vuxna om magen strular. Flaskvatten funkar bra även till att blanda modersmjölksersättning.",
+              "**Myggskydd:** denguefeber finns i Thailand och sprids av myggor som är aktiva på dagtid, till skillnad från malariamyggor. Myggmedel med DEET (upp till 30 % räknas som säkert för barn enligt amerikanska barnläkarsällskapet AAP) är ett säkrare val än \"naturliga\" alternativ med citrusolja, som avråds under 3 års ålder.",
+              "**Bilbarnstol:** kör ni bil, pickup eller minibuss i Thailand krävs bilbarnstol eller annan lämplig sittlösning för barn under 6 år sedan 2023 – [vår guide till bilbarnstol utomlands](/artiklar/bilbarnstol-utomlands/) går igenom vad som gäller och vilka alternativ som finns om ni inte vill ta med egen stol.",
+              "**Djur:** håll avstånd till gatuhundar och apor – rabiesrisk finns, och barn löper större risk att bli bitna eftersom de oftare går fram och klappar djur de inte känner. Sök vård direkt vid bett eller rivmärken, hur små de än ser ut."
+            ],
+            "step": 4,
+            "icon": "🧴"
+          }
+        ],
+        "quicktipsTitle": "Checklista i korthet",
+        "quicktips": [
+          "Pass giltigt 6+ månader, eget pass till varje barn",
+          "Visumfritt 30 dagar (ej 60 längre) – förlängning möjlig på plats",
+          "TDAC ifylld tidigast 3 dygn innan ankomst, gratis på tdac.immigration.go.th",
+          "Hepatit A kollad hos vaccinationsmottagning",
+          "Reseförsäkring klar, ev. medicinsk förhandsbedömning sökt",
+          "Mediciner packade i originalförpackning + ev. läkarintyg",
+          "Kontanter växlade, eSIM eller lokalt SIM-kort ordnat",
+          "Medgivandebrev klart om bara en förälder reser med"
+        ],
+        "faq": [
+          {
+            "q": "Hur länge får man stanna i Thailand utan visum som svensk?",
+            "a": "30 dagar, sedan regeländringen den 15 september 2026 (tidigare 60 dagar – den gamla regeln syns fortfarande i mycket innehåll online). Vill ni stanna längre går det att förlänga 30 dagar till hos Immigration Bureau på plats, eller ansöka om turistvisum innan avresa."
+          },
+          {
+            "q": "Måste barn fylla i TDAC själva?",
+            "a": "Ja, varje resenär behöver en egen ifylld TDAC oavsett ålder – ni fyller helt enkelt i den åt de yngre barnen. Det går att göra tidigast 3 dygn före ankomst, gratis på tdac.immigration.go.th."
+          },
+          {
+            "q": "Behöver vi medgivandebrev för att resa med bara en förälder till Thailand?",
+            "a": "Thailand har inget eget bekräftat krav på det för turistbarn, men risken för en svensk familj ligger snarare vid incheckningen i Sverige – flygbolaget kan efterfråga det ändå. Vårt kostnadsfria [medgivandebrev](/medgivandebrev/) tar fem minuter att fylla i."
+          },
+          {
+            "q": "Vilka vaccinationer behöver barn inför en Thailandsresa?",
+            "a": "Hepatit A är det som oftast rekommenderas utöver uppdaterade svenska standardvaccinationer (difteri-stelkramp-kikhosta, polio). Japansk hjärninflammation och rabies rekommenderas normalt bara vid längre eller mer lantliga resor – hör alltid av er till en vaccinationsmottagning i god tid för en bedömning utifrån just er resa."
+          },
+          {
+            "q": "Är kranvatten säkert att dricka i Thailand?",
+            "a": "Nej, undvik kranvatten och is i drycker om ni är osäkra på källan. Det gäller extra noga för barn, som blir uttorkade snabbare än vuxna vid magsjuka. Flaskvatten går bra även till modersmjölksersättning."
+          }
+        ],
+        "published": "2026-12-04",
+        "updated": "2026-12-04",
+        "stats": [
+          {
+            "label": "Pass giltigt",
+            "value": "Minst 6 mån"
+          },
+          {
+            "label": "Visumfritt",
+            "value": "30 dagar"
+          },
+          {
+            "label": "TDAC",
+            "value": "3 dygn innan"
+          },
+          {
+            "label": "Kontanter",
+            "value": "20 000 baht"
+          }
+        ],
+        "quicktipsGrid": true
       }
     ]
   },
@@ -13143,7 +13264,7 @@
         },
         {
           "h2": "Bra att veta innan ni bokar",
-          "text": "På flera av öarna kan sjukvården vara begränsad (Koh Lanta, Koh Lipe, Koh Chang och Ao Nang), så läs vår guide om [reseförsäkring för barn](/artiklar/reseforsakring-barn/) innan ni bokar. Mopedtrafik, boxmaneter och starka strömmar är återkommande risker. Packa [solkräm](/topplistor/solkram/) och [UV-badkläder](/topplistor/uv-badklader/) till barnen."
+          "text": "På flera av öarna kan sjukvården vara begränsad (Koh Lanta, Koh Lipe, Koh Chang och Ao Nang), så läs vår guide om [reseförsäkring för barn](/artiklar/reseforsakring-barn/) innan ni bokar. Mopedtrafik, boxmaneter och starka strömmar är återkommande risker. Packa [solkräm](/topplistor/solkram/) och [UV-badkläder](/topplistor/uv-badklader/) till barnen. Innan ni bokar är det även värt att kolla vår [checklista inför Thailandsresan med barn](/artiklar/thailand-checklista-barn/) – pass, det nya 30-dagarsvisumet, TDAC och vaccin."
         }
       ],
       "faq": [
