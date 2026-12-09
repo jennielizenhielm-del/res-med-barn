@@ -5961,7 +5961,7 @@
           {
             "name": "BubbleBum TelePort",
             "badge": "Mest packbar",
-            "price": "Se aktuellt pris hos Amazon",
+            "price": "Från ca 799 kr",
             "text": "R129-certifierad bälteskudde utan ryggstöd (125–150 cm, ca 5–12 år) som viks ihop till 40–60 % av sin storlek – gjord specifikt för att vara så lätt och liten som möjligt i bagaget, till skillnad från de andra tre som i första hand är vardagsstolar.",
             "pros": [
               "R129-certifierad",
@@ -5974,12 +5974,12 @@
             ],
             "buyUrl": "https://link.amazon/B07L6QJ7r",
             "buyStore": "Amazon",
-            "img": "https://m.media-amazon.com/images/I/71Gt4nxJUQL._AC_SX679_.jpg"
+            "img": "https://m.media-amazon.com/images/I/81m+GFa759L._AC_SX679_AIweblab1392912,T1_.jpg"
           },
           {
             "name": "Trunki BoostApak",
             "badge": "Bäst för flyget",
-            "price": "Se aktuellt pris hos Amazon",
+            "price": "Från ca 1 014 kr",
             "text": "R129-certifierad bälteskudde (126–150 cm, ca 6+ år) som dubblar som en 8-liters ryggsäck barnet kan ha med som handbagage – omvandlas till en bilbarnstol på några sekunder, gjord för hyrbil, taxi och delad bil.",
             "pros": [
               "R129-certifierad",
@@ -5992,7 +5992,7 @@
             ],
             "buyUrl": "https://link.amazon/B06cdTDET",
             "buyStore": "Amazon",
-            "img": "https://m.media-amazon.com/images/I/61Qj0VXxvtL._AC_SX679_.jpg"
+            "img": "https://m.media-amazon.com/images/I/A1A7pVvOd-L._AC_SX679_AIweblab1392912,T1_.jpg"
           }
         ],
         "faq": [
@@ -13316,7 +13316,8 @@
           }
         ],
         "published": "2026-12-09",
-        "updated": "2026-12-09"
+        "updated": "2026-12-09",
+        "img": "photo-1552538962-40822613a09d"
       },
       {
         "slug": "thailand-budget-barn",
@@ -13353,7 +13354,7 @@
         "sections": [
           {
             "h2": "Flyg: den största kostnaden",
-            "text": "Thai Airways flyger numera direkt Stockholm–Bangkok (ca 11 timmar), och Norse Atlantic kör säsongsvisa direktflyg till Thailand vintertid – annars är mellanlandning via t.ex. Doha, Istanbul eller Helsingfors vanligast.",
+            "text": "Thai Airways flyger direkt Stockholm–Bangkok (ca 11 timmar) – det snabbaste alternativet för familjer. Norse Atlantic, som tidigare kört säsongsvisa direktflyg till Thailand, gick i konkurs i början av december 2026 och är inte längre ett alternativ. Annars är mellanlandning via t.ex. Doha, Istanbul eller Helsingfors vanligast, ofta till ett lägre pris än direktflyget.",
             "list": [
               "**Lågsäsong (t.ex. november):** ca 27 000–32 000 kr för hela familjen, tur och retur.",
               "**Normalperiod:** ca 28 000–42 000 kr.",
@@ -13429,7 +13430,8 @@
           }
         ],
         "published": "2026-12-09",
-        "updated": "2026-12-09"
+        "updated": "2026-12-09",
+        "img": "photo-1583491470869-ca0b9fa90216"
       }
     ]
   },
