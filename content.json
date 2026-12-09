@@ -1571,7 +1571,7 @@
           {
             "name": "Cybex Priam, Sepia Black/Rosegold",
             "badge": "Premiumvalet",
-            "price": "13 495 kr (rek. pris 16 299 kr, prisanpassat)",
+            "price": "16 299 kr",
             "text": "Lyxvagnen som får folk att vända sig om. Otroligt lättrullad, elegant och med smarta detaljer som självstående fällning och vändbar sits med äkta liggläge. Väger 12,9 kg och fälls ihop med en hand till kompakta 85×51,5×31,5 cm, med en sufflett som har UPF50+-skydd. I paketet ingår ram, Foldbar Lux-liggdel, sittdel, adaptrar för liggdelen och för bilbarnstol, samt regnskydd till båda delarna. Ni betalar för design och känsla – och får faktiskt båda. Men budgetmedvetna får samma funktion billigare hos andra.",
             "pros": [
               "Rullar lättast av alla vi testat",
@@ -1608,7 +1608,7 @@
           {
             "name": "Thule Urban Glide 3",
             "badge": "Bästa aktiva",
-            "price": "7 195 kr",
+            "price": "9 799 kr",
             "text": "För er som springer, vandrar eller bara vägrar låta vagnen bestämma rutten. Trehjuling med luftdäck som äter skogsstigar till frukost. Funkar utmärkt som vardagsvagn också, även om den tar plats i hallen. Löparfamiljens självklara val.",
             "pros": [
               "Överlägsen i terräng och joggingtempo",
@@ -1855,7 +1855,7 @@
           }
         ],
         "published": "2026-09-23",
-        "updated": "2026-11-30"
+        "updated": "2026-12-09"
       },
       {
         "slug": "resevagnar",
@@ -2537,7 +2537,7 @@
           {
             "name": "Maxi-Cosi Pebble 360, Essential Black",
             "badge": "Populärast i Sverige",
-            "price": "Från 2 437 kr",
+            "price": "Från 3 249 kr",
             "text": "Sveriges mest sålda babyskydd, med en sittdel som roterar 360° på basen för enklare i- och urlyft. Har G-CELL sidokollisionsskydd och ClimaFlow temperaturreglering, plus medföljande newborn-insert och extra stor sufflett med solskydd.",
             "pros": [
               "360° roterbar sittdel på basen — enklare i- och urlyft",
@@ -2556,7 +2556,7 @@
           {
             "name": "Cybex Cloud T i-Size Plus, Sepia Black",
             "badge": "Bästa babyskydd",
-            "price": "2 756 kr",
+            "price": "3 049 kr",
             "text": "Babyskyddet med det avgörande extra: helt plant liggläge utanför bilen. Det betyder att en sovande bebis kan rulla vidare på vagnen i planläge i stället för hopsjunken – viktigt för andning och nacke. Plus-varianten har kraftigare, melerade tyger än standardmodellen. Klickar på de flesta vagnchassin, har Cybex L.S.P.-sidokollisionsskydd (upp till 25 % lägre krockkrafter) och är godkänd enligt UN R129/03 (i-Size).",
             "pros": [
               "Plant liggläge på vagnen – unikt viktigt",
@@ -2574,7 +2574,7 @@
           {
             "name": "Doona i",
             "badge": "Bäst 2-i-1",
-            "price": "4 695 kr",
+            "price": "5 299 kr",
             "text": "Babyskydd med inbyggda hjul som fälls ut med en knapptryckning — förvandlas direkt till en rullbar barnvagn utan att barnet behöver flyttas. Praktiskt för resor och för föräldrar som vill slippa ett extra vagnsystem helt. Vi har själva haft och älskat den här i familjen — priset är högre, men att den agerar vagn också gör den smidig som tusan.",
             "pros": [
               "Blir barnvagn på sekunder — inget separat vagnsystem behövs",
@@ -2593,7 +2593,7 @@
           {
             "name": "Maxi-Cosi CabrioFix i-Size",
             "badge": "Bäst i test",
-            "price": "Från ca 2 395 kr",
+            "price": "Från ca 2 695 kr",
             "text": "Lätt och smidigt babyskydd som testat starkt i oberoende jämförelser. Monteras med ISOFIX via den medföljande basen för snabb och säker installation — paketet här inkluderar både skydd och ISOFIX-bas. Köper du dem separat hos Maxi-Cosi landar det på runt 4 200 kr tillsammans, så det här paketet sparar över 1 800 kr jämfört med att köpa styckevis.",
             "pros": [
               "Testat starkt som helhetsval i oberoende jämförelser",
@@ -2728,7 +2728,7 @@
           }
         ],
         "published": "2026-09-23",
-        "updated": "2026-11-30"
+        "updated": "2026-12-09"
       },
       {
         "slug": "tillbehor",
@@ -4500,7 +4500,7 @@
           {
             "name": "Nordbjörn Snowfall 2.0",
             "badge": "Bra andraval",
-            "price": "Från 379 kr",
+            "price": "Från 399 kr",
             "text": "Kom på andra plats i Test.se:s jämförelse (7,5/10) — bra vattentäthet och torkar snabbt, men andas något sämre än testvinnaren. Högt skaft och robust yttersula med bra grepp, samt justerbart kardborreband för enkel på- och avtagning.",
             "pros": [
               "Stark tvåa i Test.se:s oberoende jämförelse",
@@ -4557,7 +4557,7 @@
           {
             "name": "Color Kids Vinterkängor Toadstool",
             "badge": "Mest miljövänlig",
-            "price": "786,75 kr (kampanjpris)",
+            "price": "1 049 kr",
             "text": "Högt skaft som går långt över anklarna, med brett kardborreband för säker passform. Fodrad med textil, uttagbar innersula, och en miljövänlig vatten- och smutsavvisande coating (Bionic Finish Eco) utan fluor. Reflexränder på hälarna för bättre synlighet.",
             "pros": [
               "Fluorfri, miljövänlig vattenavvisande behandling",
@@ -4673,7 +4673,7 @@
         ],
         "img": "photo-1547105114-5ab20c2a12ac",
         "published": "2026-09-23",
-        "updated": "2026-11-30",
+        "updated": "2026-12-09",
         "imgPos": "center 85%"
       },
       {
