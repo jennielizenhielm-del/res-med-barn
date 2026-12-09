@@ -5575,142 +5575,6 @@
         "img": "https://images.pexels.com/photos/8925987/pexels-photo-8925987.jpeg?auto=compress&cs=tinysrgb&w=1400"
       },
       {
-        "slug": "all-inclusive-hotell",
-        "emoji": "🏨",
-        "name": "All inclusive-hotell med barn",
-        "cardText": "Fem all inclusive-hotell som vi bokar via Solresor och Nazar, utvalda för barnfamiljer — stora vattenparker, barnklubbar och poolområden som gör semestern enkel.",
-        "title": "5 bästa All Inclusive-hotellen med barn 2026",
-        "description": "Fem All Inclusive-hotell för barnfamiljer i Egypten, Grekland och Turkiet – utvalda för vattenpark, poolområde, läge och pris.",
-        "h1": "5 bästa All Inclusive-hotellen med barn 2026",
-        "intro": [
-          "All Inclusive är ofta det enklaste sättet att resa med barn — ingen koll på notan vid varje måltid, och snacks/is/dryck finns alltid inom räckhåll. Men hotellen skiljer sig enormt i vad som faktiskt ingår och hur barnvänligt det är i praktiken. Vi har gått igenom utbudet hos Solresor och Nazar (Sveriges All Inclusive-specialist) och valt ut fem hotell som sticker ut för just barnfamiljer — stora vattenparker, barnklubbar, pooler med barndel och bra strandläge.",
-          "Priserna nedan är cirkapriser för flyg + hotell en vecka, två vuxna — de varierar mycket med avresedatum och säsong, så se alltid aktuellt pris innan bokning."
-        ],
-        "products": [
-          {
-            "name": "Pickalbatros Aqua Blu Resort",
-            "badge": "Högst betyg av våra fem",
-            "price": "Från ca 8 200 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
-            "text": "Hurghada vid Röda havet, bokas via Solresor. Hotellet har en stor vattenpark och ligger nära stranden — på Solresors egna hotellomdömen har det 4,77 av 5, högst av de fem hotell vi jämfört här. Hurghada är redan ett av våra populära vinterresmål, med garanterat varmt väder även under svensk vinter.",
-            "pros": [
-              "Stor vattenpark ingår i priset — bra för barn i de flesta åldrar",
-              "Högst betygsatt av de fem hotellen i denna jämförelse (4,77/5 hos Solresor)",
-              "Nära stranden vid Röda havet"
-            ],
-            "cons": [
-              "Längre flyg till Hurghada (ca 5 timmar) än till Medelhavsresmål som Rhodos eller Turkiet",
-              "Priset varierar mycket med avresedatum — kolla alltid aktuellt pris innan bokning"
-            ],
-            "buyUrl": "https://adtr.co/nm1f7t",
-            "buyStore": "Solresor",
-            "img": "https://i.travelapi.com/lodging/2000000/1340000/1331200/1331178/2e2088c9_b.jpg"
-          },
-          {
-            "name": "Charmillion Sea Life Resort",
-            "badge": "Bäst för lugn strandsemester",
-            "price": "Från ca 8 200 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
-            "text": "Sharm el-Sheikh, bokas via Solresor. Hotellet har två separata poolområden och ett privat strandläge, med ett koncept som Solresor själva beskriver som familjevänligt. Betyg 4,52 av 5 hos Solresor.",
-            "pros": [
-              "Privat strandläge och två poolområden ger mer utrymme att sprida ut sig",
-              "Familjevänligt koncept enligt Solresors egen beskrivning",
-              "Sharm el-Sheikh har generellt lugnare och varmare vatten än Hurghada, bra för simskräckta barn"
-            ],
-            "cons": [
-              "Samma långa flygtid som övriga Egypten-resmål (ca 5 timmar)",
-              "Mindre känt resmål än Rhodos/Turkiet — färre svensktalande på plats"
-            ],
-            "buyUrl": "https://adtr.co/8o0om2",
-            "buyStore": "Solresor",
-            "img": "https://dx0d3s2dnohhf.cloudfront.net/giata-image/400/52522/aHR0cHM6Ly9naGdtbC5naWF0YW1lZGlhLmNvbS93ZWJzZXJ2aWNlL3Jlc3QvMS4wL2ltYWdlcy81MjUyMi8yMjk4ODgzNA=="
-          },
-          {
-            "name": "Lindos Imperial",
-            "badge": "Bäst för bad & kultur ihop",
-            "price": "Från ca 10 300 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
-            "text": "Kiotari/Lindos på Rhodos, bokas via Nazar — Sveriges All Inclusive-specialist. Nazar själva lyfter fram hotellet som sitt mest populära på Rhodos: en \"lantlig grekisk familjeresort\" med flera pooler och gott om aktiviteter, bekvämt nära den antika staden Lindos. Rhodos är redan ett av våra resmål, så det går att kombinera med vårt fulla Rhodos-innehåll.",
-            "pros": [
-              "Flera pooler och ett brett aktivitetsutbud enligt Nazar",
-              "Nära antika Lindos — enkelt att kombinera bad med en kulturutflykt",
-              "Rhodos har kortare flygtid (ca 4 timmar) än Egypten-resmålen"
-            ],
-            "cons": [
-              "Ligger en bit söder på ön, en bit från Rhodos stad",
-              "Som grekiskt Medelhavsresmål är det säsongsbundet (ungefär maj–oktober) till skillnad från Egypten som går året runt"
-            ],
-            "buyUrl": "https://visit.nazar.se/click?p=377445&a=3498048&g=0&epi=All%20inc&epi2=Lindos%20imperial&url=https%3A%2F%2Fwww.nazar.se%2Fhotell%2Flindos-imperial",
-            "buyStore": "Nazar",
-            "img": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Grekland/Rhodos/Lindos_Imperial/Photos/Nazar_Lindos_Imperial_Kiotari_001.jpg?v=1678281371"
-          },
-          {
-            "name": "Land of Legends Kingdom",
-            "badge": "Lyxigaste valet",
-            "price": "Från ca 15 100 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
-            "text": "Belek i Turkiet, bokas via Nazar. Det här hotellet ligger inne i nöjesparken Land of Legends, så barnen har hela parken (åkattraktioner, delfinshow, vattenland) i princip utanför dörren hela vistelsen — ett tydligt premiumval i jämförelsen, men ett av de mest minnesvärda för barn i rätt ålder.",
-            "pros": [
-              "Bor man här ingår obegränsad entré till hela nöjesparken under vistelsen",
-              "Mycket för äldre barn/förskolebarn som gillar åkattraktioner och vattenland",
-              "Premiumklass på rum och service enligt Nazars egen kategorisering"
-            ],
-            "cons": [
-              "Betydligt dyrare än övriga hotell i jämförelsen",
-              "Mindre lämpat för de yngsta barnen (under ca 3 år) som inte har samma nytta av nöjesparksdelen"
-            ],
-            "buyUrl": "https://visit.nazar.se/click?p=377445&a=3498048&g=0&epi=All%20inc&epi2=land%20of%20legends&url=https%3A%2F%2Fwww.nazar.se%2Fhotell%2Fland-of-legends-kingdom",
-            "buyStore": "Nazar",
-            "img": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Belek/Land_of_Legends_Kingdom/Photos/2018-Land-of-Legends-001.jpg?v=1778506672"
-          },
-          {
-            "name": "Eftalia Aqua",
-            "badge": "Bästa prisvärda",
-            "price": "Från ca 7 300 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
-            "text": "Türkler/Alanya i Turkiet, bokas via Nazar. En stor beach club med vattenrutschbanor och flera pooler, till ett av de lägre priserna i jämförelsen. Alanya är redan ett av våra Turkiet-resmål.",
-            "pros": [
-              "Lägst pris av de tre Nazar-hotellen i jämförelsen, ändå med egen vattenpark",
-              "Stor beach club-känsla med gott om poolyta",
-              "Alanya har gott om annat att göra för de dagar ni vill lämna hotellet"
-            ],
-            "cons": [
-              "Enklare standard än Land of Legends Kingdom/Lindos Imperial — håll förväntningarna på rumsnivå realistiska för priset",
-              "Populärt område — kan vara stökigt kring poolen under högsäsong"
-            ],
-            "buyUrl": "https://visit.nazar.se/click?p=377445&a=3498048&g=0&epi=All%20inc&epi2=eftalia%20aqua&url=https%3A%2F%2Fwww.nazar.se%2Fhotell%2Feftalia-aqua",
-            "buyStore": "Nazar",
-            "img": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Incekum/Eftalia_Aqua/Photos/Nazar_Eftalia_Aqua_Turkler_016.jpg?v=1652429959"
-          }
-        ],
-        "faq": [
-          {
-            "q": "Vad ingår egentligen i All Inclusive?",
-            "a": "Det varierar mycket mellan hotell, och det är den vanligaste missuppfattningen. De flesta All Inclusive-hotell inkluderar alla måltider, snacks mellan måltiderna och lokalt producerad alkohol/dryck under bestämda tider, men importerad alkohol, vissa restauranger à la carte, vattenparksentré på vissa hotell och enstaka aktiviteter kan kosta extra. Läs alltid igenom exakt vad som ingår på hotellets egen sida hos Solresor eller Nazar innan bokning — \"All Inclusive\" är inte en standardiserad term."
-          },
-          {
-            "q": "Vilken ålder passar ett All Inclusive-hotell bäst för?",
-            "a": "De flesta av hotellen i den här listan passar bäst från ca 2–3 år och uppåt, när barnet kan ha nytta av barnklubb och vattenpark. Land of Legends Kingdom sticker ut som mindre lämpat för de yngsta eftersom hela poängen är nöjesparken, medan Pickalbatros Aqua Blu Resort och Lindos Imperial har ett bredare åldersspann tack vare egna barnpooler och lugnare poolområden."
-          },
-          {
-            "q": "Hur bokar jag en resa till något av hotellen?",
-            "a": "Alla fem hotell bokas som paketresa (flyg + hotell) direkt via Solresor eller Nazar, via knapparna ovan. Priserna varierar dagligen beroende på avresedatum, flygplats och hur långt i förväg ni bokar — se alltid aktuellt pris på bokningssidan innan ni bestämmer er."
-          },
-          {
-            "q": "All inclusive Turkiet med tonåringar — vad passar?",
-            "a": "Land of Legends Kingdom i Belek är vårt tydligaste tips för äldre barn och tonåringar — ni bor inne i nöjesparken själv, med obegränsad entré till åkattraktioner, vattenland och shower under hela vistelsen. Det är också det dyraste alternativet i vår jämförelse, så väg in budgeten."
-          },
-          {
-            "q": "Kan man resa till Turkiet med barn under 2 år all inclusive?",
-            "a": "Ja, Turkiet är ett av de enklare all inclusive-målen med små barn tack vare den korta flygtiden (ca 4 timmar) och enkla buffématen. Fråga alltid hotellet om spjälsäng i förväg, och kolla om poolerna har en tydlig, grundare barndel — det varierar mellan våra fem hotell och är värt att dubbelkolla direkt med hotellet eller arrangören innan bokning."
-          }
-        ],
-        "published": "2026-11-07",
-        "updated": "2026-12-03",
-        "sections": [
-          {
-            "h2": "Så har vi valt ut hotellen",
-            "text": "Vi har bara tagit med hotell som går att boka direkt via Solresor eller Nazar, Sveriges All Inclusive-specialist, så att ni kan boka resan direkt härifrån istället för att behöva söka vidare själva. Vi har prioriterat hotell som själva marknadsförs som familjevänliga (barnklubb, barnpool eller vattenpark) och som har ett bra betyg hos researrangören. Vi har inte bott på hotellen själva denna gång — texterna bygger på researrangörens egen hotellinformation och betygsgenomsnitt, inte vårt eget förstahandsintryck. Fler produkter som kan vara bra att ha med på en All Inclusive-resa med barn hittar du i vår [solkräms-topplista](/topplistor/solkram/) och vår lista med [UV-badkläder](/topplistor/uv-badklader/). Har ni inte bestämt resmål än, läs först vår guide om [hur ni väljer rätt all inclusive-resmål](/artiklar/all-inclusive-med-barn/) – den jämför Rhodos, Kreta, Antalya, Alanya, Ayia Napa och Hurghada utifrån strand, flygtid och ålder."
-          }
-        ],
-        "img": "photo-1665643956022-ee053e925743"
-      },
-      {
         "slug": "matstol",
         "emoji": "🪑",
         "name": "Matstol",
@@ -12955,7 +12819,7 @@
           },
           {
             "h2": "Så hittar ni rätt all inclusive-hotell, oavsett resmål",
-            "text": "När ni väl bestämt resmål, kolla alltid dessa fem saker innan ni bokar ett specifikt hotell: Vill ni slippa leta själva kan ni också kika på vår lista med [5 bästa all inclusive-hotellen med barn](/topplistor/all-inclusive-hotell/) – fem konkreta hotell vi själva valt ut som bokningsbara direkt.",
+            "text": "När ni väl bestämt resmål, kolla alltid dessa fem saker innan ni bokar ett specifikt hotell: Vill ni slippa leta själva kan ni också kika på vår lista med [5 bästa all inclusive-hotellen med barn](/artiklar/all-inclusive-hotell-barn/) – fem konkreta hotell vi själva valt ut som bokningsbara direkt.",
             "list": [
               "Hur djup är barnpoolen, och finns det skugga vid den under den varmaste delen av dagen?",
               "Vilken ålder krävs för barnklubben, och vilka tider är den öppen?",
@@ -13118,6 +12982,144 @@
           }
         ],
         "quicktipsGrid": true
+      },
+      {
+        "slug": "all-inclusive-hotell-barn",
+        "name": "All inclusive-hotell med barn",
+        "emoji": "🏨",
+        "img": "photo-1665643956022-ee053e925743",
+        "cardText": "Fem all inclusive-hotell som vi bokar via Solresor och Nazar, utvalda för barnfamiljer — stora vattenparker, barnklubbar och poolområden som gör semestern enkel.",
+        "title": "5 bästa All Inclusive-hotellen med barn 2026 | Res med Barn",
+        "description": "Fem All Inclusive-hotell för barnfamiljer i Egypten, Grekland och Turkiet – utvalda för vattenpark, poolområde, läge och pris.",
+        "h1": "5 bästa All Inclusive-hotellen med barn 2026",
+        "kicker": "Boendetips",
+        "intro": [
+          "All Inclusive är ofta det enklaste sättet att resa med barn — ingen koll på notan vid varje måltid, och snacks/is/dryck finns alltid inom räckhåll. Men hotellen skiljer sig enormt i vad som faktiskt ingår och hur barnvänligt det är i praktiken. Vi har gått igenom utbudet hos Solresor och Nazar (Sveriges All Inclusive-specialist) och valt ut fem hotell som sticker ut för just barnfamiljer — stora vattenparker, barnklubbar, pooler med barndel och bra strandläge.",
+          "Priserna nedan är cirkapriser för flyg + hotell en vecka, två vuxna — de varierar mycket med avresedatum och säsong, så se alltid aktuellt pris innan bokning."
+        ],
+        "sections": [
+          {
+            "h2": "Så har vi valt ut hotellen",
+            "text": "Vi har bara tagit med hotell som går att boka direkt via Solresor eller Nazar, Sveriges All Inclusive-specialist, så att ni kan boka resan direkt härifrån istället för att behöva söka vidare själva. Vi har prioriterat hotell som själva marknadsförs som familjevänliga (barnklubb, barnpool eller vattenpark) och som har ett bra betyg hos researrangören. Vi har inte bott på hotellen själva denna gång — texterna bygger på researrangörens egen hotellinformation och betygsgenomsnitt, inte vårt eget förstahandsintryck. Fler produkter som kan vara bra att ha med på en All Inclusive-resa med barn hittar du i vår [solkräms-topplista](/topplistor/solkram/) och vår lista med [UV-badkläder](/topplistor/uv-badklader/). Har ni inte bestämt resmål än, läs först vår guide om [hur ni väljer rätt all inclusive-resmål](/artiklar/all-inclusive-med-barn/) – den jämför Rhodos, Kreta, Antalya, Alanya, Ayia Napa och Hurghada utifrån strand, flygtid och ålder."
+          }
+        ],
+        "productsTitle": "Hotellen vi rekommenderar",
+        "products": [
+          {
+            "name": "Pickalbatros Aqua Blu Resort",
+            "badge": "Högst betyg av våra fem",
+            "price": "Från ca 8 200 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
+            "text": "Hurghada vid Röda havet, bokas via Solresor. Hotellet har en stor vattenpark och ligger nära stranden — på Solresors egna hotellomdömen har det 4,77 av 5, högst av de fem hotell vi jämfört här. Hurghada är redan ett av våra populära vinterresmål, med garanterat varmt väder även under svensk vinter.",
+            "pros": [
+              "Stor vattenpark ingår i priset — bra för barn i de flesta åldrar",
+              "Högst betygsatt av de fem hotellen i denna jämförelse (4,77/5 hos Solresor)",
+              "Nära stranden vid Röda havet"
+            ],
+            "cons": [
+              "Längre flyg till Hurghada (ca 5 timmar) än till Medelhavsresmål som Rhodos eller Turkiet",
+              "Priset varierar mycket med avresedatum — kolla alltid aktuellt pris innan bokning"
+            ],
+            "buyUrl": "https://adtr.co/nm1f7t",
+            "buyStore": "Solresor",
+            "img": "https://i.travelapi.com/lodging/2000000/1340000/1331200/1331178/2e2088c9_b.jpg"
+          },
+          {
+            "name": "Charmillion Sea Life Resort",
+            "badge": "Bäst för lugn strandsemester",
+            "price": "Från ca 8 200 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
+            "text": "Sharm el-Sheikh, bokas via Solresor. Hotellet har två separata poolområden och ett privat strandläge, med ett koncept som Solresor själva beskriver som familjevänligt. Betyg 4,52 av 5 hos Solresor.",
+            "pros": [
+              "Privat strandläge och två poolområden ger mer utrymme att sprida ut sig",
+              "Familjevänligt koncept enligt Solresors egen beskrivning",
+              "Sharm el-Sheikh har generellt lugnare och varmare vatten än Hurghada, bra för simskräckta barn"
+            ],
+            "cons": [
+              "Samma långa flygtid som övriga Egypten-resmål (ca 5 timmar)",
+              "Mindre känt resmål än Rhodos/Turkiet — färre svensktalande på plats"
+            ],
+            "buyUrl": "https://adtr.co/8o0om2",
+            "buyStore": "Solresor",
+            "img": "https://dx0d3s2dnohhf.cloudfront.net/giata-image/400/52522/aHR0cHM6Ly9naGdtbC5naWF0YW1lZGlhLmNvbS93ZWJzZXJ2aWNlL3Jlc3QvMS4wL2ltYWdlcy81MjUyMi8yMjk4ODgzNA=="
+          },
+          {
+            "name": "Lindos Imperial",
+            "badge": "Bäst för bad & kultur ihop",
+            "price": "Från ca 10 300 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
+            "text": "Kiotari/Lindos på Rhodos, bokas via Nazar — Sveriges All Inclusive-specialist. Nazar själva lyfter fram hotellet som sitt mest populära på Rhodos: en \"lantlig grekisk familjeresort\" med flera pooler och gott om aktiviteter, bekvämt nära den antika staden Lindos. Rhodos är redan ett av våra resmål, så det går att kombinera med vårt fulla Rhodos-innehåll.",
+            "pros": [
+              "Flera pooler och ett brett aktivitetsutbud enligt Nazar",
+              "Nära antika Lindos — enkelt att kombinera bad med en kulturutflykt",
+              "Rhodos har kortare flygtid (ca 4 timmar) än Egypten-resmålen"
+            ],
+            "cons": [
+              "Ligger en bit söder på ön, en bit från Rhodos stad",
+              "Som grekiskt Medelhavsresmål är det säsongsbundet (ungefär maj–oktober) till skillnad från Egypten som går året runt"
+            ],
+            "buyUrl": "https://visit.nazar.se/click?p=377445&a=3498048&g=0&epi=All%20inc&epi2=Lindos%20imperial&url=https%3A%2F%2Fwww.nazar.se%2Fhotell%2Flindos-imperial",
+            "buyStore": "Nazar",
+            "img": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Grekland/Rhodos/Lindos_Imperial/Photos/Nazar_Lindos_Imperial_Kiotari_001.jpg?v=1678281371"
+          },
+          {
+            "name": "Land of Legends Kingdom",
+            "badge": "Lyxigaste valet",
+            "price": "Från ca 15 100 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
+            "text": "Belek i Turkiet, bokas via Nazar. Det här hotellet ligger inne i nöjesparken Land of Legends, så barnen har hela parken (åkattraktioner, delfinshow, vattenland) i princip utanför dörren hela vistelsen — ett tydligt premiumval i jämförelsen, men ett av de mest minnesvärda för barn i rätt ålder.",
+            "pros": [
+              "Bor man här ingår obegränsad entré till hela nöjesparken under vistelsen",
+              "Mycket för äldre barn/förskolebarn som gillar åkattraktioner och vattenland",
+              "Premiumklass på rum och service enligt Nazars egen kategorisering"
+            ],
+            "cons": [
+              "Betydligt dyrare än övriga hotell i jämförelsen",
+              "Mindre lämpat för de yngsta barnen (under ca 3 år) som inte har samma nytta av nöjesparksdelen"
+            ],
+            "buyUrl": "https://visit.nazar.se/click?p=377445&a=3498048&g=0&epi=All%20inc&epi2=land%20of%20legends&url=https%3A%2F%2Fwww.nazar.se%2Fhotell%2Fland-of-legends-kingdom",
+            "buyStore": "Nazar",
+            "img": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Belek/Land_of_Legends_Kingdom/Photos/2018-Land-of-Legends-001.jpg?v=1778506672"
+          },
+          {
+            "name": "Eftalia Aqua",
+            "badge": "Bästa prisvärda",
+            "price": "Från ca 7 300 kr/person (flyg + hotell, 7 nätter, 2 vuxna)",
+            "text": "Türkler/Alanya i Turkiet, bokas via Nazar. En stor beach club med vattenrutschbanor och flera pooler, till ett av de lägre priserna i jämförelsen. Alanya är redan ett av våra Turkiet-resmål.",
+            "pros": [
+              "Lägst pris av de tre Nazar-hotellen i jämförelsen, ändå med egen vattenpark",
+              "Stor beach club-känsla med gott om poolyta",
+              "Alanya har gott om annat att göra för de dagar ni vill lämna hotellet"
+            ],
+            "cons": [
+              "Enklare standard än Land of Legends Kingdom/Lindos Imperial — håll förväntningarna på rumsnivå realistiska för priset",
+              "Populärt område — kan vara stökigt kring poolen under högsäsong"
+            ],
+            "buyUrl": "https://visit.nazar.se/click?p=377445&a=3498048&g=0&epi=All%20inc&epi2=eftalia%20aqua&url=https%3A%2F%2Fwww.nazar.se%2Fhotell%2Feftalia-aqua",
+            "buyStore": "Nazar",
+            "img": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Incekum/Eftalia_Aqua/Photos/Nazar_Eftalia_Aqua_Turkler_016.jpg?v=1652429959"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Vad ingår egentligen i All Inclusive?",
+            "a": "Det varierar mycket mellan hotell, och det är den vanligaste missuppfattningen. De flesta All Inclusive-hotell inkluderar alla måltider, snacks mellan måltiderna och lokalt producerad alkohol/dryck under bestämda tider, men importerad alkohol, vissa restauranger à la carte, vattenparksentré på vissa hotell och enstaka aktiviteter kan kosta extra. Läs alltid igenom exakt vad som ingår på hotellets egen sida hos Solresor eller Nazar innan bokning — \"All Inclusive\" är inte en standardiserad term."
+          },
+          {
+            "q": "Vilken ålder passar ett All Inclusive-hotell bäst för?",
+            "a": "De flesta av hotellen i den här listan passar bäst från ca 2–3 år och uppåt, när barnet kan ha nytta av barnklubb och vattenpark. Land of Legends Kingdom sticker ut som mindre lämpat för de yngsta eftersom hela poängen är nöjesparken, medan Pickalbatros Aqua Blu Resort och Lindos Imperial har ett bredare åldersspann tack vare egna barnpooler och lugnare poolområden."
+          },
+          {
+            "q": "Hur bokar jag en resa till något av hotellen?",
+            "a": "Alla fem hotell bokas som paketresa (flyg + hotell) direkt via Solresor eller Nazar, via knapparna ovan. Priserna varierar dagligen beroende på avresedatum, flygplats och hur långt i förväg ni bokar — se alltid aktuellt pris på bokningssidan innan ni bestämmer er."
+          },
+          {
+            "q": "All inclusive Turkiet med tonåringar — vad passar?",
+            "a": "Land of Legends Kingdom i Belek är vårt tydligaste tips för äldre barn och tonåringar — ni bor inne i nöjesparken själv, med obegränsad entré till åkattraktioner, vattenland och shower under hela vistelsen. Det är också det dyraste alternativet i vår jämförelse, så väg in budgeten."
+          },
+          {
+            "q": "Kan man resa till Turkiet med barn under 2 år all inclusive?",
+            "a": "Ja, Turkiet är ett av de enklare all inclusive-målen med små barn tack vare den korta flygtiden (ca 4 timmar) och enkla buffématen. Fråga alltid hotellet om spjälsäng i förväg, och kolla om poolerna har en tydlig, grundare barndel — det varierar mellan våra fem hotell och är värt att dubbelkolla direkt med hotellet eller arrangören innan bokning."
+          }
+        ],
+        "published": "2026-11-07",
+        "updated": "2026-12-03"
       }
     ]
   },

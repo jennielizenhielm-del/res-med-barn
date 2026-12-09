@@ -960,7 +960,6 @@ const TOPPLISTOR_RELATED = {
   vattenflaska: ['tillbehor', 'akpase', 'reseunderhallning'],
   reseunderhallning: ['tillbehor', 'akpase', 'vagnar'],
   solkram: ['uv-badklader', 'reseunderhallning', 'akpase'],
-  'all-inclusive-hotell': ['solkram', 'uv-badklader', 'reseunderhallning'],
   matstol: ['nappflaska', 'vattenflaska', 'tillbehor'],
   sovpase: ['babymonitor', 'klassiska-babynest', 'sleep-carrier']
 };
@@ -1501,10 +1500,37 @@ function productCardHtml(p, featured) {
     </div>`;
 }
 
+// Artikel-produkter stöder nu även det "rika" topplista-kortformatet (rank/badge/
+// pros/cons/buyUrl/buyStore) — se richProductCardHtml(). isRichProduct avgör vilket
+// kortformat en artikels a.products ska renderas med; adStoreNames läser därför
+// både store (enkla mini-kort) och buyStore (rika kort) för annonsmärkningen.
+const isRichProduct = p => !!(p.badge || p.pros || p.cons);
+function richProductCardHtml(p, i) {
+  return `
+  <article class="product-card${p.img ? '' : ' no-img'}">
+    <div class="product-rank">${i + 1}</div>
+    ${p.img ? `<div class="product-img"><img src="${esc(p.img)}" alt="${esc(p.name)}" width="300" height="300" loading="lazy" onerror="this.closest('.product-img').remove();this.closest('.product-card').classList.add('no-img')"></div>` : ''}
+    <div class="product-body">
+      <div class="product-top">
+        <h2>${esc(p.name)}</h2>
+        ${p.badge ? `<span class="product-badge">${esc(p.badge)}</span>` : ''}
+      </div>
+      ${p.price ? `<p class="product-price">${esc(p.price)}</p>` : ''}
+      ${p.text ? `<p>${escLinks(p.text)}</p>` : ''}
+      ${p.pros || p.cons ? `
+      <div class="pros-cons">
+        <ul class="pros">${(p.pros || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+        <ul class="cons">${(p.cons || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      </div>` : ''}
+      ${p.buyUrl ? `<a class="btn-compare" href="${esc(p.buyUrl)}" target="_blank" rel="sponsored noopener"${priceValue(p.price) ? ` data-value="${priceValue(p.price)}"` : ''}>${icon('🛒')} Köp hos ${esc(p.buyStore || 'butik')} →</a>` : ''}
+    </div>
+  </article>`;
+}
+
 function adStoreNames(a) {
   const names = new Set();
-  (a.products || []).forEach(p => p.store && names.add(p.store));
-  (a.sections || []).forEach(s => (s.products || []).forEach(p => p.store && names.add(p.store)));
+  (a.products || []).forEach(p => (p.store || p.buyStore) && names.add(p.store || p.buyStore));
+  (a.sections || []).forEach(s => (s.products || []).forEach(p => (p.store || p.buyStore) && names.add(p.store || p.buyStore)));
   return Array.from(names);
 }
 function adDisclosureHtml(a) {
@@ -1581,14 +1607,21 @@ ${a.quicktips ? `
   <h2>${esc(a.quicktipsTitle || 'Snabbtips')}</h2>
   <ul class="checklist${a.quicktipsGrid ? ' checklist--grid' : ''}">${a.quicktips.map(x => `<li>${escLinks(x)}</li>`).join('')}</ul>
 </div>` : ''}
-${a.products && a.products.length ? `
+${a.products && a.products.length ? (
+  a.products.some(isRichProduct) ? `
+<h2 class="section-title">${esc(a.productsTitle || 'Våra val')}</h2>
+${disclosure}
+<div class="products">
+  ${a.products.map((p, i) => richProductCardHtml(p, i)).join('')}
+</div>` : `
 <div class="product-recs">
   <h2>Produkter som kan hjälpa</h2>
   ${disclosure}
   <div class="product-mini-grid">
     ${a.products.map(p => productCardHtml(p, a.products.length === 1)).join('')}
   </div>
-</div>` : ''}
+</div>`
+) : ''}
 ${faqHtml(a.faq)}
 <h2 class="section-title">Fler artiklar</h2>
 <div class="related-links">
