@@ -2008,6 +2008,8 @@ function buildResmal() {
   ${d.cat !== 'museums' ? `<p class="packlist-solkram-cta">${icon('🧳')} Packa rätt för resan till ${esc(d.name)} — prova vår anpassade <a href="/packlista/">packlista →</a></p>` : ''}
   ${d.country === 'Thailand' ? `<p class="packlist-solkram-cta">${icon('🚗')} Ska ni åka taxi, transfer eller tuk-tuk med barn på ${esc(d.name)}? Läs vår guide om <a href="/artiklar/bilbarnstol-utomlands/">bilbarnstol och babyskydd på resan →</a></p>` : ''}
   ${d.country === 'Thailand' ? `<p class="packlist-solkram-cta">${icon('✅')} Har ni koll på pass, visum, TDAC och vaccin inför resan till ${esc(d.name)}? Vår <a href="/artiklar/thailand-checklista-barn/">checklista inför Thailandsresan med barn →</a> går igenom allt, uppdaterad efter 2026 års nya 30-dagarsregel.</p>` : ''}
+  ${d.country === 'Thailand' ? `<p class="packlist-solkram-cta">${icon('🍜')} Nyfiken på vad som är säkert att äta och vad ni gör om magen strular i ${esc(d.name)}? Läs vår guide om <a href="/artiklar/thailand-mat-mage-barn/">mat, allergier och mage i Thailand med barn →</a></p>` : ''}
+  ${d.country === 'Thailand' ? `<p class="packlist-solkram-cta">${icon('💰')} Undrar ni vad en resa hit ungefär kostar? Vår genomgång av <a href="/artiklar/thailand-budget-barn/">budget för en Thailandsresa med barn →</a> går igenom flyg, boende, mat och transport.</p>` : ''}
   ${(d.country === 'Grekland' || d.country === 'Spanien') ? `<p class="packlist-solkram-cta">${icon('🚗')} Ska ni hyra bil med barn på ${esc(d.name)}? Läs vår guide om <a href="/artiklar/bilbarnstol-utomlands/">bilbarnstol och babyskydd på resan →</a></p>` : ''}
   ${medgivandeNoteForDestination(d)}
   ${d.prisinfo ? `

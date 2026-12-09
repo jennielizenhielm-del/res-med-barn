@@ -12875,7 +12875,8 @@
         "intro": [
           "Thailand är ett av de mest populära långresmålen för svenska barnfamiljer, men reglerna ändras oftare än man tror – framför allt visumreglerna, som skärptes så sent som i september 2026. Den här checklistan är indelad efter när ni bäst gör vad, från flera månader innan till precis innan incheckning, med fokus på det som faktiskt skiljer sig åt när man reser med barn.",
           "Allt nedan är kontrollerat mot officiella källor (svenska ambassaden i Bangkok, thailändska ambassaden i Stockholm, Thailands immigrationsmyndighet och svenska vaccinationsguider) snarare än återberättat från sociala medier – vi har stött på flera exempel på föråldrad info som fortfarande cirkulerar, bland annat det gamla 60-dagarsvisumet.",
-          "Har ni inte bestämt vilken ö det blir än? Jämför flygtid, säsong och vilken del av Thailand som passar er familj bäst i vår [guide till Thailands öar](/resmal/thailand/)."
+          "Har ni inte bestämt vilken ö det blir än? Jämför flygtid, säsong och vilken del av Thailand som passar er familj bäst i vår [guide till Thailands öar](/resmal/thailand/).",
+          "Fler praktiska Thailand-guider: [mat, allergier och mage med barn](/artiklar/thailand-mat-mage-barn/) och [vad en Thailandsresa ungefär kostar](/artiklar/thailand-budget-barn/)."
         ],
         "sections": [
           {
@@ -13120,6 +13121,196 @@
         ],
         "published": "2026-11-07",
         "updated": "2026-12-03"
+      },
+      {
+        "slug": "thailand-mat-mage-barn",
+        "name": "Mat, allergier och mage i Thailand med barn",
+        "emoji": "🍜",
+        "cardText": "Vad är säkert att äta från gatukök, vilka allergener är vanligast i thailändsk mat, och vad gör ni om magen strular – en praktisk guide för familjer.",
+        "title": "Mat och mage i Thailand med barn | Res med Barn",
+        "description": "Gatukök, vanliga allergener och vad ni gör om barnet får magont i Thailand – praktiska, källbelagda råd för familjer.",
+        "h1": "Mat, allergier och mage i Thailand med barn",
+        "kicker": "Praktiskt om maten",
+        "intro": [
+          "Thailändsk mat är en av resans stora behållningar, även med barn i släptåg – men det är lätt att bli orolig för både allergier och magsjuka i ett land där matkulturen skiljer sig så mycket från den svenska. Den här guiden går igenom vad som faktiskt är värt att tänka på, utan att överdriva riskerna.",
+          "Allt nedan bygger på CDC:s reseråd för Thailand, WHO:s riktlinjer för vätskeersättning och 1177 Vårdguidens information om barn och magsjuka/uttorkning – med tydliga flaggor där något är en bedömning snarare än en absolut regel.",
+          "Mer om förberedelserna innan avresa hittar ni i vår [checklista inför Thailandsresan](/artiklar/thailand-checklista-barn/)."
+        ],
+        "sections": [
+          {
+            "h2": "Gatukök och restaurangmat med barn",
+            "text": "Det går fint att äta gott och relativt säkert med barn i Thailand – det handlar mest om att välja rätt ställen.",
+            "list": [
+              "**Leta efter hög omsättning:** stånd med mycket kunder hinner inte låta maten stå framme, och den lagas/woks/friteras ofta framför er och serveras nylagad och het.",
+              "**Milda, barnvänliga klassiker:** khao man gai (kokt kyckling med ris), khao pad utan chili, wokat kött eller kyckling med grönsaker, grillad kyckling utan stark marinad, och färsk frukt skalad framför er.",
+              "**Var mer försiktiga med:** rått eller halvrått kött, fisk och skaldjur, opastöriserade mejeriprodukter, is med oklart ursprung, och förskuren frukt som stått framme länge i värmen.",
+              "**Kranvatten:** undvik det helt, även till tandborstning om ni vill vara extra försiktiga de första dagarna – [se vår Thailand-checklista](/artiklar/thailand-checklista-barn/) för mer om vattensäkerhet.",
+              "**Planerar ni budget också?** Se vår genomgång av [vad en Thailandsresa ungefär kostar](/artiklar/thailand-budget-barn/), inklusive ungefärliga matkostnader per dag."
+            ]
+          },
+          {
+            "h2": "Vanliga allergener i thailändsk mat",
+            "text": "Thailändsk mat innehåller några allergener som är lätta att missa om man inte vet vad man ska leta efter.",
+            "list": [
+              "**Jordnötter/nötter:** mycket vanliga i satay-sås, massaman- och panangcurry, och ofta även i friteringsoljan utan att det står på menyn. Delade woks och mortlar ger också en spårrisk.",
+              "**Fisksås (nam pla) och räkpasta:** basingrediens i det mesta, inklusive en del rätter som marknadsförs som vegetariska – fråga alltid specifikt om ert barn har skaldjursallergi.",
+              "**Soja och gluten:** sojasås är vanlig i wokade rätter och innehåller normalt vete/gluten.",
+              "**Kommunikation med personalen:** ett kort med allergin översatt till thailändska är ett bra hjälpmedel på gatukök där personalen har bråttom. Använd gärna en översättningsapp (med bild-/röstfunktion) för att skriva eller visa upp exakt vad som gäller – lita inte på en enskild fras ur en guide för en allvarlig allergi utan att dubbelkolla den."
+            ]
+          },
+          {
+            "h2": "Om magen strular: förebygg och behandla",
+            "text": "Barn blir uttorkade snabbare än vuxna, så det är bra att känna till tecknen och ha rätt saker med sig – utöver att bara dricka flaskvatten.",
+            "list": [
+              "**Extra förebyggande steg:** handsprit före måltider, kokt eller buteljerat vatten till nappar och nappflaskor, och undvik is av oklart ursprung.",
+              "**Tecken på uttorkning hos små barn (enligt 1177):** slöhet och ovanligt ointresse för lek, mindre och mörkare urin, torra läppar eller kindinsidor, blek/gråaktig hud och insjunkna ögon. Spädbarn under ett år kan sluta gråta med tårar.",
+              "**Vätskeersättning (ORS)** är bättre än bara vatten vid magsjuka, eftersom salt-/sockerblandningen hjälper kroppen ta upp vätska igen. Ta med påsar hemifrån, eller fråga efter vätskeersättning (ORS) på vilket thailändskt apotek som helst.",
+              "**Loperamid (Imodium) och liknande** rekommenderas generellt inte till yngre barn utan läkarkontakt – fråga en farmaceut på plats eller ring 1177 innan ni ger det till ett barn.",
+              "**Sök vård direkt vid:** blod i avföringen, hög feber, tydliga uttorkningstecken, ihållande kräkningar, eller om ett spädbarn under 2 månader får kraftig diarré eller kräkningar. Är ni osäkra går det bra att ringa 1177 även från utlandet (+46 771-11 77 00)."
+            ]
+          }
+        ],
+        "quicktipsTitle": "Packlista: mage och mat",
+        "quicktips": [
+          "Vätskeersättning (ORS)-påsar hemifrån",
+          "Febernedsättande/smärtstillande anpassat efter barnets ålder",
+          "Handsprit",
+          "Nålfri spruta eller doseringssked för vätska/medicin",
+          "Ev. allergikort översatt till thailändska (dubbelkollat, inte bara en app-översättning)"
+        ],
+        "faq": [
+          {
+            "q": "Är gatukök säkert för barn i Thailand?",
+            "a": "Oftast ja, om ni väljer stånd med mycket kunder där maten lagas färsk och het framför er. Var mer försiktiga med rått/halvrått kött och fisk, opastöriserade mejeriprodukter och is med oklart ursprung."
+          },
+          {
+            "q": "Vad gör vi om vårt barn får magsjuka i Thailand?",
+            "a": "Ge vätskeersättning (ORS) istället för bara vatten – det hjälper kroppen ta upp vätska bättre. Undvik loperamid (Imodium) till yngre barn utan att fråga en farmaceut eller läkare först. Sök vård direkt vid blod i avföringen, hög feber eller tydliga uttorkningstecken."
+          },
+          {
+            "q": "Hur kommunicerar vi en allvarlig matallergi till restaurangpersonal i Thailand?",
+            "a": "Ett skrivet kort med allergin på thailändska är ett bra hjälpmedel, särskilt på gatukök. Använd en översättningsapp för att få en korrekt, dubbelkollad formulering snarare än att lita på en enskild fras ur en guide – det handlar om barnets säkerhet."
+          },
+          {
+            "q": "Är fisksås ett problem vid skaldjursallergi?",
+            "a": "Ja, var uppmärksam på det. Fisksås (nam pla) och räkpasta används som basingrediens i väldigt många thailändska rätter, inklusive sådana som marknadsförs som vegetariska – fråga alltid specifikt."
+          }
+        ],
+        "published": "2026-12-09",
+        "updated": "2026-12-09"
+      },
+      {
+        "slug": "thailand-budget-barn",
+        "name": "Vad kostar en Thailandsresa med barn?",
+        "emoji": "💰",
+        "cardText": "Flyg, boende, mat och transport – så mycket kostar ungefär en Thailandsresa för en familj på fyra, i tre budgetnivåer.",
+        "title": "Vad kostar en Thailandsresa med barn? | Res med Barn",
+        "description": "Flyg, boende, mat, transport och aktiviteter – ungefärliga kostnader för en familj på fyra i Thailand, i tre budgetnivåer.",
+        "h1": "Vad kostar en Thailandsresa med barn?",
+        "kicker": "Budget",
+        "intro": [
+          "Alla siffror nedan är ungefärliga och tänkta som en fingervisning, inte exakta priser – de svänger mycket med säsong, bokningstidpunkt och växelkurs. Vi har räknat på en familj med två vuxna och två barn.",
+          "Flyget är den enskilt största kostnaden och den ni kan påverka mest genom att boka i god tid och om möjligt undvika skollov. Allt annat (boende, mat, lokaltransport) är ofta billigare i Thailand än i Sverige eller södra Europa.",
+          "Har ni inte bestämt vilken del av Thailand ni ska till än? Jämför öarna och Bangkok i vår [guide till Thailand med barn](/resmal/thailand/)."
+        ],
+        "stats": [
+          {
+            "label": "Flyg t/r, lågsäsong",
+            "value": "fr. ca 27 000 kr"
+          },
+          {
+            "label": "Flyg t/r, högsäsong",
+            "value": "ca 44 000–60 000 kr"
+          },
+          {
+            "label": "Dagsbudget, mellanklass",
+            "value": "ca 2 500–5 500 kr"
+          },
+          {
+            "label": "BTS/MRT barn under 90 cm",
+            "value": "Gratis"
+          }
+        ],
+        "sections": [
+          {
+            "h2": "Flyg: den största kostnaden",
+            "text": "Thai Airways flyger numera direkt Stockholm–Bangkok (ca 11 timmar), och Norse Atlantic kör säsongsvisa direktflyg till Thailand vintertid – annars är mellanlandning via t.ex. Doha, Istanbul eller Helsingfors vanligast.",
+            "list": [
+              "**Lågsäsong (t.ex. november):** ca 27 000–32 000 kr för hela familjen, tur och retur.",
+              "**Normalperiod:** ca 28 000–42 000 kr.",
+              "**Högsäsong (jul, dec–jan, skollov):** ca 44 000–60 000 kr.",
+              "Barn betalar oftast nästan samma pris som vuxna på långdistansflyg (viss rabatt), medan spädbarn under 2 år är betydligt billigare."
+            ]
+          },
+          {
+            "h2": "Boende per natt",
+            "text": "Priserna varierar kraftigt mellan Bangkok och öarna, och mellan budget-, mellanklass- och lyxalternativ.",
+            "list": [
+              "**Bangkok, familjerum:** budget ca 400–900 kr, mellanklass (pool, familjesvit) ca 900–2 500 kr, högre standard med frukost ca 2 500–6 000+ kr.",
+              "**Koh Samui, villa eller hotell:** budget ca 600–2 000 kr, mellanklass (villa med pool eller bra hotell) ca 2 000–6 000 kr, lyx/resort eller stor villa ca 6 000–20 000+ kr. Villapriser varierar mycket med antal sovrum och om personal ingår.",
+              "Ett alternativ om ni hellre vill ha allt klart i förväg: vår lista med [all inclusive-hotell för barnfamiljer](/artiklar/all-inclusive-hotell-barn/) (dock Medelhavet/Egypten/Turkiet, inte Thailand specifikt)."
+            ]
+          },
+          {
+            "h2": "Mat",
+            "text": "Gatukök kostar en bråkdel av restaurangmat och är ofta precis så bra – ett enkelt sätt att hålla nere matbudgeten utan att det känns som att pruta på semestern.",
+            "list": [
+              "**Gatukök:** ca 40–80 THB per rätt (ca 12–24 kr).",
+              "**Turistrestauranger:** 150–400+ THB per rätt.",
+              "**Mest gatukök, hela familjen:** ca 300–600 kr/dag.",
+              "**Blandning gatukök + enklare restaurang:** ca 600–1 200 kr/dag.",
+              "**Mest turist-/hotellrestauranger:** ca 1 500–2 500+ kr/dag.",
+              "**Orolig för magen?** Vår guide om [mat, allergier och mage i Thailand med barn](/artiklar/thailand-mat-mage-barn/) går igenom vad som är säkert att äta och vad ni packar."
+            ]
+          },
+          {
+            "h2": "Lokaltransport",
+            "text": "Bangkoks tunnelbana och pendeltåg är billiga och barnvänliga, medan inrikesflyg till öarna kan bli en överraskande stor post.",
+            "list": [
+              "**BTS/MRT i Bangkok:** 14–62 THB per resa (4–19 kr), dagskort ca 150 THB (46 kr). Barn under ca 90 cm åker gratis.",
+              "**Grab (taxi-app):** korta resor 80–160 THB, flygplats–centrum 380–450 THB plus ev. broavgifter.",
+              "**Bangkok–Koh Samui, direktflyg:** 3 500–7 000 THB per person enkel resa (i princip Bangkok Airways-monopol, märkbart dyrare än andra inrikesrutter). Budgetflyg till Surat Thani plus färja är billigare (ca 1 550–3 000 THB per person enkel resa) men tar längre tid.",
+              "**För hela familjen:** direktflyg ca 8 500–17 000 kr tur och retur, budgetalternativet ca 3 800–7 300 kr tur och retur."
+            ]
+          },
+          {
+            "h2": "Aktiviteter och entré",
+            "text": "Barn får ofta rabatt eller gratis entré, men exakt ålders- eller längdgräns varierar mycket mellan ställen – kolla alltid aktuellt pris innan ni planerar dagen.",
+            "list": [
+              "**Kungliga palatset (Grand Palace):** ca 500 THB (153 kr) per vuxen.",
+              "**Wat Pho:** ca 300 THB – priser på tempel har höjts på sistone, så kolla aktuellt pris vid entrén.",
+              "**Safari World:** ca 1 020–1 800 THB beroende på vad som ingår.",
+              "**KidZania Bangkok:** ca 570–1 150 THB (4–14 år), rabatt för 2–3-åringar, gratis under 2 år.",
+              "**Thailändsk matlagningskurs:** ca 1 500 THB per vuxen (ingen bekräftad barnrabatt hittad)."
+            ]
+          }
+        ],
+        "quicktipsTitle": "Spartips specifikt för familjer",
+        "quicktipsGrid": true,
+        "quicktips": [
+          "Gatukök är ofta både billigast och mest barnvänligt – enkel grillad kyckling, ris och frukt passar kräsna barn",
+          "7-Eleven eller matbutik till frukost/mellanmål istället för hotellfrukost, särskilt smart vid villaboende med kök",
+          "Kolla alltid exakt ålders-/längdgräns för barnrabatt per ställe – anta inte att samma regel gäller överallt",
+          "Barn under ca 90 cm åker gratis på BTS/MRT i Bangkok",
+          "Direktflyget Bangkok–Koh Samui är ovanligt dyrt – budgetflyg plus färja via Surat Thani kan spara rejält om ni har tid",
+          "Pool på hotellet eller villan ger gratis underhållning och minskar behovet av betalda aktiviteter varje dag"
+        ],
+        "faq": [
+          {
+            "q": "Vad kostar en Thailandsresa för en familj på fyra totalt?",
+            "a": "Räkna med flyget som den största enskilda kostnaden (ca 27 000–60 000 kr tur och retur beroende på säsong), plus en dagsbudget på ungefär 1 200–12 000 kr beroende på vilken standard ni vill ha på boende, mat och aktiviteter. Två veckor i mellanklass landar grovt räknat på 35 000–80 000 kr utöver flyget."
+          },
+          {
+            "q": "Är det dyrt att flyga inrikes till öarna i Thailand?",
+            "a": "Det beror på rutten. Bangkok–Koh Samui är ovanligt dyrt eftersom en aktör i praktiken har monopol där. Ett budgetflyg till Surat Thani plus färja är ofta betydligt billigare, men tar längre tid – värt att väga mot hur mycket semestertid ni har."
+          },
+          {
+            "q": "Är det billigare att äta gatukök än på restaurang i Thailand?",
+            "a": "Ja, ofta en bråkdel av priset – 40–80 THB (12–24 kr) för en gatuköksrätt jämfört med 150–400+ THB på en turistrestaurang. Det är dessutom ofta minst lika gott, och många av rätterna passar barn bra."
+          }
+        ],
+        "published": "2026-12-09",
+        "updated": "2026-12-09"
       }
     ]
   },
@@ -13266,7 +13457,7 @@
         },
         {
           "h2": "Bra att veta innan ni bokar",
-          "text": "På flera av öarna kan sjukvården vara begränsad (Koh Lanta, Koh Lipe, Koh Chang och Ao Nang), så läs vår guide om [reseförsäkring för barn](/artiklar/reseforsakring-barn/) innan ni bokar. Mopedtrafik, boxmaneter och starka strömmar är återkommande risker. Packa [solkräm](/topplistor/solkram/) och [UV-badkläder](/topplistor/uv-badklader/) till barnen. Innan ni bokar är det även värt att kolla vår [checklista inför Thailandsresan med barn](/artiklar/thailand-checklista-barn/) – pass, det nya 30-dagarsvisumet, TDAC och vaccin."
+          "text": "På flera av öarna kan sjukvården vara begränsad (Koh Lanta, Koh Lipe, Koh Chang och Ao Nang), så läs vår guide om [reseförsäkring för barn](/artiklar/reseforsakring-barn/) innan ni bokar. Mopedtrafik, boxmaneter och starka strömmar är återkommande risker. Packa [solkräm](/topplistor/solkram/) och [UV-badkläder](/topplistor/uv-badklader/) till barnen. Innan ni bokar är det även värt att kolla vår [checklista inför Thailandsresan med barn](/artiklar/thailand-checklista-barn/) – pass, det nya 30-dagarsvisumet, TDAC och vaccin. Fundera också på budget och mat i förväg: vår guide om [vad en Thailandsresa ungefär kostar](/artiklar/thailand-budget-barn/) och vår genomgång av [mat, allergier och mage med barn](/artiklar/thailand-mat-mage-barn/)."
         }
       ],
       "faq": [
