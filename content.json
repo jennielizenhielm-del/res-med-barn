@@ -5901,14 +5901,14 @@
         "slug": "resebilbarnstol",
         "emoji": "🧳",
         "name": "Bästa resebilbarnstolen",
-        "cardText": "Portabla bilbarnstolar och bälteskuddar för taxi, hyrbil och Grab på resan – alla R129/i-Size-certifierade, men inte alla för samma ålder.",
-        "title": "4 bästa resebilbarnstolarna för barn 2026 | Res med Barn",
-        "description": "Portabla bilbarnstolar och bälteskuddar för resan – vad de är godkända för, vilken ålder de passar, och varför hemmastolen ändå alltid är förstahandsvalet.",
-        "h1": "4 bästa resebilbarnstolarna för barn 2026",
+        "cardText": "Portabla bilbarnstolar, babyskydd och bälteskuddar för taxi, hyrbil och Grab – från nyfödd till 12 år, alla R129/i-Size-certifierade.",
+        "title": "5 bästa resebilbarnstolarna för barn 2026 | Res med Barn",
+        "description": "Portabla bilbarnstolar och bälteskuddar för resan – från nyfödd till 12 år. Vad de är godkända för, vilken ålder de passar, och varför hemmastolen ändå alltid är förstahandsvalet.",
+        "h1": "5 bästa resebilbarnstolarna för barn 2026",
         "img": "premium_photo-1687436749373-5aa291f1c317",
         "intro": [
           "En resebilbarnstol eller portabel bälteskudde är till för taxi, Grab, hyrbil och transfer på resan – inte en ersättning för barnets vanliga stol hemma. Är ni osäkra på om ett land kräver bilbarnstol alls, eller vad som gäller just er destination, kolla först vår [guide om bilbarnstol och babyskydd utomlands](/artiklar/bilbarnstol-utomlands/).",
-          "Alla fyra nedan är certifierade enligt den europeiska standarden R129 (även kallad i-Size) – men de passar olika åldrar och användningsområden, så läs igenom vad respektive stol faktiskt är godkänd för innan ni väljer."
+          "Alla fem nedan är certifierade enligt den europeiska standarden R129 (även kallad i-Size) – men de passar olika åldrar och användningsområden, från nyfödd till runt 12 år, så läs igenom vad respektive produkt faktiskt är godkänd för innan ni väljer."
         ],
         "sections": [
           {
@@ -5922,6 +5922,24 @@
           }
         ],
         "products": [
+          {
+            "name": "Doona i",
+            "badge": "Bäst för de minsta",
+            "price": "Från ca 5 595 kr",
+            "text": "i-Size-certifierat babyskydd (40–83 cm, ca 0–15 månader) som fälls ut till en barnvagn på några sekunder – den enda av de fem som är gjord för de allra minsta, och den enda som fungerar som vagn också, inte bara bilstol.",
+            "pros": [
+              "i-Size-certifierad, och fungerar även som barnvagn – inget extra att bära genom flygplatsen",
+              "Passar redan från nyfödd (40 cm)",
+              "Snabbast att komma av och gå med, t.ex. mellan taxi och gate"
+            ],
+            "cons": [
+              "Dyrast av de fem",
+              "Växer ur den snabbt – passar bara upp till ca 13 kg/15 månader"
+            ],
+            "buyUrl": "https://adtr.co/iw11zk",
+            "buyStore": "Babysam",
+            "img": "https://cdn.babysam.se/7fa36877-3333-47e8-b1c7-8ad983a9e4e1/productfeedproductbig/babyworld_doona_i_babyskydd_136673_1.webp"
+          },
           {
             "name": "TinySeats Two",
             "badge": "Bäst för yngre barn",
@@ -6010,7 +6028,7 @@
           },
           {
             "q": "Vilken resebilbarnstol passar minst barn?",
-            "a": "TinySeats Two är den enda av de fyra som passar från 9 månader, eftersom det är en riktig vändbar bilbarnstol. De övriga tre är bälteskuddar som kräver att barnet nått en viss längd (100–126 cm beroende på modell, ungefär 3,5–6 år och uppåt)."
+            "a": "Doona i är den som passar allra minst – den är ett i-Size-certifierat babyskydd för nyfödda (40–83 cm) som dessutom fälls ut till en barnvagn. TinySeats Two passar från 9 månader som en riktig vändbar bilbarnstol. De tre sista är bälteskuddar som kräver att barnet nått en viss längd (100–126 cm beroende på modell, ungefär 3,5–6 år och uppåt)."
           }
         ],
         "published": "2026-12-09",
