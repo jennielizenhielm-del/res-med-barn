@@ -5896,6 +5896,125 @@
         "published": "2026-11-18",
         "updated": "2026-11-24",
         "img": "photo-1528948587461-06aa206c1cd4"
+      },
+      {
+        "slug": "resebilbarnstol",
+        "emoji": "🧳",
+        "name": "Bästa resebilbarnstolen",
+        "cardText": "Portabla bilbarnstolar och bälteskuddar för taxi, hyrbil och Grab på resan – alla R129/i-Size-certifierade, men inte alla för samma ålder.",
+        "title": "4 bästa resebilbarnstolarna för barn 2026 | Res med Barn",
+        "description": "Portabla bilbarnstolar och bälteskuddar för resan – vad de är godkända för, vilken ålder de passar, och varför hemmastolen ändå alltid är förstahandsvalet.",
+        "h1": "4 bästa resebilbarnstolarna för barn 2026",
+        "img": "premium_photo-1687436749373-5aa291f1c317",
+        "intro": [
+          "En resebilbarnstol eller portabel bälteskudde är till för taxi, Grab, hyrbil och transfer på resan – inte en ersättning för barnets vanliga stol hemma. Är ni osäkra på om ett land kräver bilbarnstol alls, eller vad som gäller just er destination, kolla först vår [guide om bilbarnstol och babyskydd utomlands](/artiklar/bilbarnstol-utomlands/).",
+          "Alla fyra nedan är certifierade enligt den europeiska standarden R129 (även kallad i-Size) – men de passar olika åldrar och användningsområden, så läs igenom vad respektive stol faktiskt är godkänd för innan ni väljer."
+        ],
+        "sections": [
+          {
+            "h2": "Varför en egen resebilbarnstol, och vad ni ska tänka på",
+            "text": "Barnets egen stol hemma är alltid förstahandsvalet – den är anpassad efter just ert barn och ni vet redan att den sitter rätt. Men en godkänd resebilbarnstol är betydligt säkrare än att barnet åker utan stol, sitter löst med bara det vuxna bältet för tidigt, eller – allra värst – sitter i knät på en vuxen.",
+            "list": [
+              "**Dela aldrig säkerhetsbälte med ett barn i knät.** Folksam pekar ut just det som en av de mest kritiska felanvändningarna som finns, och NTF är tydliga med att ett barn aldrig får sitta i en vuxens knä under bilfärd.",
+              "**Kolla R129/i-Size-märkningen själva innan ni köper**, särskilt vid köp från utländska säljare på nätet. Folksam har nyligen varnat specifikt för bilbarnstolar som säljs av utländska aktörer med svensk produkttext men utan den obligatoriska märkningen – vilket gör dem olagliga att använda i Sverige även om allt annat ser korrekt ut.",
+              "**Längd/ålder avgör, inte bara vikt.** Flera av stolarna nedan är godkända utifrån barnets längd (125–150 cm) snarare än ålder, så mät barnet innan ni bestämmer er."
+            ]
+          }
+        ],
+        "products": [
+          {
+            "name": "TinySeats Two",
+            "badge": "Bäst för yngre barn",
+            "price": "Från ca 6 695 kr",
+            "text": "Vändbar bilbarnstol (R129-certifierad) som går att vika ihop för förvaring, med en separat hjulförsedd transportväska som tillbehör. Den enda av de fyra som passar från 9 månader, eftersom den är en riktig bilbarnstol och inte en bälteskudde.",
+            "pros": [
+              "R129-certifierad, och passar redan från 9 månader",
+              "Går att vika ihop för förvaring/transport",
+              "Vändbar – används både bakåt- och framåtvänt ända upp till ca 10 år"
+            ],
+            "cons": [
+              "Dyrast av de fyra",
+              "Större och tyngre än de rena bälteskuddarna, eftersom det är en full bilbarnstol"
+            ],
+            "buyUrl": "https://adtr.co/4h21qe",
+            "buyStore": "Jollyroom",
+            "img": "https://www.jollyroom.se/storage/E6DD49832CC0EC8E0EF0DC877FC60B89C6EEF34F3898B50328BF336C3D2982BC/80e18101a967430e8e3d08bdedaa54aa/jpg/media/b94dfe77572e487c9fcab9b354d2f232/617-01-3832_1.jpg"
+          },
+          {
+            "name": "Lionelo Orin i-Size",
+            "badge": "Bäst pris",
+            "price": "Från ca 1 664 kr",
+            "text": "Fällbar bälteskudde/bilstol (i-Size-certifierad, 100–150 cm) med ISOFIX och lutbart läge – billigast av de fyra, och ett bra budgetalternativ som andrastol till hyrbilen eller en bokad transfer.",
+            "pros": [
+              "Billigast av de fyra",
+              "i-Size-certifierad med ISOFIX och lutbart läge",
+              "Följer med transportväska"
+            ],
+            "cons": [
+              "Passar inte de allra minsta barnen (från ca 3,5 år/100 cm)",
+              "Mindre känt märke än de övriga tre"
+            ],
+            "buyUrl": "https://clk.tradedoubler.com/click?p=46&a=3498048&epi=Bilbarnstol%20reseguide&url=https%3A%2F%2Fcdon.se%2Fprodukt%2Ffallbar-bilstol-lionelo-orin-i-size-isofix-100-150cm-lutbar-bred-och-bekvam-stol-koppstall-svart-3a74d5ed01e65370%2F",
+            "buyStore": "CDON",
+            "img": "https://m.media-amazon.com/images/I/71rr9AAo8HL._AC_SX679_.jpg"
+          },
+          {
+            "name": "BubbleBum TelePort",
+            "badge": "Mest packbar",
+            "price": "Se aktuellt pris hos Amazon",
+            "text": "R129-certifierad bälteskudde utan ryggstöd (125–150 cm, ca 5–12 år) som viks ihop till 40–60 % av sin storlek – gjord specifikt för att vara så lätt och liten som möjligt i bagaget, till skillnad från de andra tre som i första hand är vardagsstolar.",
+            "pros": [
+              "R129-certifierad",
+              "Viks ihop till en bråkdel av storleken – lättast att packa av de fyra",
+              "Ryggstödslös konstruktion gör den extra lätt"
+            ],
+            "cons": [
+              "Inget ryggstöd – passar bara barn som redan är stora nog för ren bälteskudde",
+              "Passar inte yngre barn (från ca 5 år/125 cm)"
+            ],
+            "buyUrl": "https://link.amazon/B07L6QJ7r",
+            "buyStore": "Amazon",
+            "img": "https://m.media-amazon.com/images/I/71Gt4nxJUQL._AC_SX679_.jpg"
+          },
+          {
+            "name": "Trunki BoostApak",
+            "badge": "Bäst för flyget",
+            "price": "Se aktuellt pris hos Amazon",
+            "text": "R129-certifierad bälteskudde (126–150 cm, ca 6+ år) som dubblar som en 8-liters ryggsäck barnet kan ha med som handbagage – omvandlas till en bilbarnstol på några sekunder, gjord för hyrbil, taxi och delad bil.",
+            "pros": [
+              "R129-certifierad",
+              "Fungerar som handbagage-godkänd ryggsäck när den inte används som stol",
+              "Omvandlas till bilstol på några sekunder"
+            ],
+            "cons": [
+              "Passar inte yngre barn (från ca 6 år/126 cm)",
+              "Begränsad packvolym (8 liter) om barnet ska bära egna saker i den"
+            ],
+            "buyUrl": "https://link.amazon/B06cdTDET",
+            "buyStore": "Amazon",
+            "img": "https://m.media-amazon.com/images/I/61Qj0VXxvtL._AC_SX679_.jpg"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Är resebilbarnstolar lika säkra som barnets vanliga bilbarnstol?",
+            "a": "En som bär R129/i-Size-märkningen uppfyller samma europeiska säkerhetsstandard som en vanlig bilbarnstol. Men hemmastolen är ändå alltid förstahandsvalet för vardagen – resestolen är tänkt som ett tillfälligt, godkänt alternativ för taxi, hyrbil och transfer, inte en permanent ersättning."
+          },
+          {
+            "q": "Är det olagligt att köpa en bilbarnstol utan R129-märkning från utlandet?",
+            "a": "Ja. Folksam har varnat specifikt för att utländska säljare på nätet ibland marknadsför bilbarnstolar med svensk produkttext som saknar den obligatoriska R129-märkningen – vilket gör dem olagliga att använda i Sverige. Kolla alltid att märkningen faktiskt finns innan ni köper, oavsett hur säker produktsidan låter."
+          },
+          {
+            "q": "Är det farligt att dela säkerhetsbälte med sitt barn i baksätet?",
+            "a": "Ja. Folksam pekar ut just det som en av de mest kritiska felanvändningarna av bilbälte som finns, och NTF är tydliga med att ett barn aldrig får sitta i en vuxens knä under bilfärd. Har ni ingen stol alls tillgänglig, är det ändå säkrare att barnet har ett eget bälte än att dela ett med en vuxen."
+          },
+          {
+            "q": "Vilken resebilbarnstol passar minst barn?",
+            "a": "TinySeats Two är den enda av de fyra som passar från 9 månader, eftersom det är en riktig vändbar bilbarnstol. De övriga tre är bälteskuddar som kräver att barnet nått en viss längd (100–126 cm beroende på modell, ungefär 3,5–6 år och uppåt)."
+          }
+        ],
+        "published": "2026-12-09",
+        "updated": "2026-12-09"
       }
     ]
   },
@@ -12244,7 +12363,7 @@
           },
           {
             "h2": "Så väljer vi själva",
-            "text": "Mycket egen bilkörning (hyrbil i Grekland, Spanien eller liknande)? Ta med egen stol hemifrån eller boka hyrstol i god tid – billigare och säkrare än att chansa. Mest taxi/Grab-resor i Sydostasien? Korta transferresor klarar sig ofta utan, men längre eller tätare resande gör att vi hellre bokar en barnvänlig transfer i förväg eller tar med en lätt, hopfällbar lösning som inte väger ner packningen."
+            "text": "Mycket egen bilkörning (hyrbil i Grekland, Spanien eller liknande)? Ta med egen stol hemifrån eller boka hyrstol i god tid – billigare och säkrare än att chansa. Mest taxi/Grab-resor i Sydostasien? Korta transferresor klarar sig ofta utan, men längre eller tätare resande gör att vi hellre bokar en barnvänlig transfer i förväg eller tar med en lätt, hopfällbar lösning som inte väger ner packningen. Vill ni se fler alternativ sida vid sida – inklusive två till som är gjorda just för att vara lätta att packa – har vi samlat och jämfört dem i [bästa resebilbarnstolen och bälteskudden 2026](/topplistor/resebilbarnstol/)."
           }
         ],
         "quicktipsTitle": "Snabbtips att ta med",
