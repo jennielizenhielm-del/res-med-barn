@@ -1873,7 +1873,7 @@
           {
             "name": "Stokke YOYO³",
             "badge": "Bäst i test",
-            "price": "2 995 kr (kampanjpris)",
+            "price": "3 894 kr",
             "text": "Originalet som fortfarande är kungen. Viks med en hand till äkta handbagagemått (52×44×18 cm), väger 6,2 kg och rullar förvånansvärt bra för sina små hjul. Hela flygplatsvärlden är byggd runt den här vagnen, och det märks. Dyr, men andrahandsvärdet är absurt bra.",
             "pros": [
               "Godkänd som handbagage hos de flesta bolag",
@@ -1893,7 +1893,7 @@
           {
             "name": "Bugaboo Butterfly 2",
             "badge": "Bästa komfort",
-            "price": "4 399 kr (kampanjpris, Black Month t.o.m. 30/11)",
+            "price": "4 399 kr",
             "text": "Den resevagn som känns mest som en riktig vagn. Rymligare sits, större korg och bättre fjädring än allt annat i kabinformat. Fäller med en hand, står själv hopfälld. Om barnet ska sova långa middagsluror i vagnen på semestern är det här valet.",
             "pros": [
               "Bästa sitt- och sovkomforten i klassen",
@@ -1933,7 +1933,7 @@
           {
             "name": "Joolz Aer2",
             "badge": "Bästa premium",
-            "price": "Från ca 3 995 kr",
+            "price": "Från 4 761 kr",
             "text": "Nederländsk minimalism i kabinformat. Extremt bekväm sits med hög rygg, snygg som få och en fällning som är ren ingenjörskonst. Liggdel finns som tillbehör vilket gör den gångbar från nyfödd. Slåss med Butterfly om komforttronen – Aer+ vinner på design, förlorar på korgstorlek.",
             "pros": [
               "Bekvämast rygg för större barn",
@@ -1953,7 +1953,7 @@
           {
             "name": "Ergobaby Metro+",
             "badge": "Bästa budget",
-            "price": "2 995 kr (kampanjpris)",
+            "price": "3 999 kr",
             "text": "Mest vagn för minst pengar. Vadderad sits som barn somnar i, äkta liggläge och hjul som klarar kullersten. Packmåttet är större än rivalerna – den åker oftare i lastrum än kabin – men för priset av en Libelle får ni komfort som Butterfly. Räknehemläxa: gör den.",
             "pros": [
               "Överlägset pris/prestanda",
@@ -2066,7 +2066,7 @@
         ],
         "handbagageNote": "Alla vagnar i listan uppfyller IATA:s rekommenderade maxmått för handbagage (56 × 45 × 25 cm), men flygbolag kan ha egna, striktare regler — kontrollera alltid med ditt flygbolag innan avresa.",
         "published": "2026-09-23",
-        "updated": "2026-11-17"
+        "updated": "2026-12-10"
       },
       {
         "slug": "bilbarnstol",
