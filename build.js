@@ -238,7 +238,7 @@ function head(meta, url) {
 <meta name="p:domain_verify" content="350bdcc610d2337a2f10d885396bd489"/>
 <title>${esc(meta.title)}</title>
 <meta name="description" content="${esc(meta.description)}">
-<link rel="canonical" href="${DOMAIN}${url}">
+${meta.noindex ? '<meta name="robots" content="noindex,follow">\n' : ''}<link rel="canonical" href="${DOMAIN}${url}">
 <meta property="og:title" content="${esc(meta.title)}">
 <meta property="og:description" content="${esc(meta.description)}">
 <meta property="og:url" content="${DOMAIN}${url}">
@@ -389,8 +389,7 @@ function footer() {
 </footer>
 <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookies" hidden>
   <div class="cookie-banner-text">
-    <strong>Cookies</strong>
-    <p>Vi använder cookies från Google för att mäta besök (Analytics) och se hur våra annonser presterar (Ads). Det sker bara om du tackar ja. Läs mer i vår <a href="/cookies/">cookiepolicy</a>.</p>
+    <p>Vi använder cookies för statistik och annonser. <a href="/cookies/">Läs mer</a>.</p>
   </div>
   <div class="cookie-banner-actions">
     <button type="button" class="cookie-btn" data-consent="necessary">Endast nödvändiga</button>
@@ -762,6 +761,182 @@ function collectLatestPages() {
   return deduped.slice(0, 4);
 }
 
+// "Aktuellt nu" — en liten, handplockad lista (content.json: pages.home.aktuellt)
+// som blandar innehållstyper (resmål, topplistor, stadsguider) och visar bara de
+// poster vars season matchar dagens SEASON (eller "alltid"). Till skillnad från
+// "Senast uppdaterat" ovan (automatisk, datadriven på updated-datum) är det här
+// fältet ett redaktionellt/kommersiellt val — vad vi vill lyfta just nu, oavsett
+// när det senast redigerades. Uppdatera listan i content.json när säsongen växlar
+// eller ett nytt samarbete/innehåll ska lyftas fram.
+function resolveAktuelltItems() {
+  const DESTINATIONS = loadDestinations();
+  const out = [];
+  for (const entry of (C.pages.home.aktuellt || [])) {
+    if (entry.type === 'resmal') {
+      const d = DESTINATIONS.find(x => x.name === entry.ref);
+      if (!d) { console.warn(`⚠️  Aktuellt nu: resmål "${entry.ref}" hittades inte i DESTINATIONS`); continue; }
+      out.push({
+        kind: 'resmal', season: entry.season, url: resmalUrl(d), slug: resmalSlug(d), name: d.name,
+        title: d.name, country: d.country, desc: d.desc, img: d.img, emoji: d.emoji, cat: d.cat,
+        catLabel: d.catLabel, age: d.age, seasonText: d.season, budget: d.budget, rating: d.rating,
+      });
+    } else if (entry.type === 'topplista') {
+      const t = C.topplistor.lists.find(x => x.slug === entry.ref);
+      if (!t) { console.warn(`⚠️  Aktuellt nu: topplista "${entry.ref}" hittades inte`); continue; }
+      out.push({
+        kind: 'topplista', season: entry.season, url: `/topplistor/${t.slug}/`,
+        title: t.h1 || t.name, desc: t.cardText, img: t.img, emoji: t.emoji,
+        catLabel: 'Topplista', updated: t.updated,
+      });
+    } else if (entry.type === 'guide') {
+      const city = C.stader.cities.find(x => x.slug === entry.citySlug);
+      const g = city && city.guider.find(x => x.guideSlug === entry.guideSlug);
+      if (!g) { console.warn(`⚠️  Aktuellt nu: guide "${entry.citySlug}/${entry.guideSlug}" hittades inte`); continue; }
+      out.push({
+        kind: 'guide', season: entry.season, url: `/stader/${city.slug}/${g.guideSlug}/`,
+        title: g.h1 || g.guideName, desc: g.description, img: g.img, emoji: g.emoji,
+        catLabel: 'Guide', updated: g.updated,
+      });
+    } else {
+      console.warn(`⚠️  Aktuellt nu: okänd typ "${entry.type}"`);
+    }
+  }
+  return out;
+}
+
+// Sajtsökning (header-sökrutan + /sok/). Till skillnad från AKTUELLT_ITEMS
+// (handplockat) och DESTINATIONS (bara resmål) bygger det här en platt,
+// sökbar lista av ALLT indexerbart innehåll — resmål, topplistor, artiklar,
+// städer (inkl. lov-/guide-undersidor) och ålder/transport-guider — så att
+// sökrutan på startsidan kan hitta mer än bara resmål. Jennie flaggade att
+// sökningen bara sökte resmål tidigare; det här fixar det.
+function buildSearchIndex() {
+  const DESTINATIONS = loadDestinations();
+  const out = [];
+  for (const d of DESTINATIONS) {
+    out.push({ t: d.name, u: resmalUrl(d), e: d.emoji, k: 'resmal', kl: 'Resmål', s: `${d.name} ${d.country} ${d.catLabel}`.toLowerCase() });
+  }
+  for (const l of C.topplistor.lists) {
+    if (l.paused) continue;
+    out.push({ t: l.h1 || l.name, u: `/topplistor/${l.slug}/`, e: l.emoji, k: 'topplista', kl: 'Topplista', s: `${l.name} ${l.h1 || ''} ${l.cardText || ''}`.toLowerCase() });
+  }
+  for (const a of C.artiklar.list) {
+    out.push({ t: a.h1 || a.name, u: `/artiklar/${a.slug}/`, e: a.emoji, k: 'artikel', kl: 'Artikel', s: `${a.name} ${a.h1 || ''} ${a.cardText || ''}`.toLowerCase() });
+  }
+  for (const s of C.stader.cities) {
+    out.push({ t: s.h1 || s.name, u: `/stader/${s.slug}/`, e: s.emoji, k: 'stad', kl: 'Stad', s: `${s.name} ${s.h1 || ''} ${s.cardText || ''}`.toLowerCase() });
+    for (const l of (s.lov || [])) {
+      out.push({ t: l.h1 || `${l.lovName} i ${s.name}`, u: `/stader/${s.slug}/${l.lovSlug}/`, e: l.emoji || s.emoji, k: 'guide', kl: 'Guide', s: `${l.h1 || ''} ${l.lovName || ''} ${s.name}`.toLowerCase() });
+    }
+    for (const g of (s.guider || [])) {
+      out.push({ t: g.h1 || g.guideName, u: `/stader/${s.slug}/${g.guideSlug}/`, e: g.emoji, k: 'guide', kl: 'Guide', s: `${g.h1 || ''} ${g.guideName || ''} ${s.name}`.toLowerCase() });
+    }
+  }
+  for (const a of C.ages) {
+    for (const t of C.transports) {
+      const g = C.guides[a.slug + '/' + t.slug];
+      if (!g) continue;
+      out.push({ t: g.h1 || g.title, u: `/guider/${a.slug}/${t.slug}/`, e: t.emoji, k: 'guide', kl: 'Guide', s: `${g.h1 || ''} ${a.name} ${t.name}`.toLowerCase() });
+    }
+  }
+  return out;
+}
+
+// /sok/ — enkel, statisk sökresultatsida. Filtrerar klientsidan mot samma
+// index som header-sökrutan; noindex eftersom innehållet bara är dubbletter
+// av riktiga sidor (sökresultat ska inte tävla med originalsidorna i Google).
+function buildSearchPage() {
+  const index = buildSearchIndex();
+  const meta = {
+    title: `Sök | ${C.site.name}`,
+    description: 'Sök bland alla resmål, topplistor, guider, artiklar och städer på Res med Barn.',
+    h1: 'Sök',
+    noindex: true,
+  };
+  const bc = breadcrumbs([['Hem', '/'], ['Sök', null]]);
+  const inner = `
+<header class="page-header">
+  ${bc.html}
+  <h1>Sök</h1>
+  <p class="page-intro">Sök bland alla resmål, topplistor, guider, artiklar och städer.</p>
+</header>
+<div class="search-page-box">
+  <input type="text" id="sokInput" placeholder="Sök resmål, produkter, städer eller guider …" aria-label="Sök" autocomplete="off">
+</div>
+<div id="sokResultCount" class="search-page-count" aria-live="polite"></div>
+<div id="sokResults" class="search-page-results"></div>
+<script>
+(function () {
+  var INDEX = ${JSON.stringify(index)};
+  var KL_ICON = { resmal: '🧭', topplista: '🏆', artikel: '📝', stad: '🏙️', guide: '🗺️' };
+  var input = document.getElementById('sokInput');
+  var results = document.getElementById('sokResults');
+  var count = document.getElementById('sokResultCount');
+  function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+  function render(q) {
+    q = (q || '').trim().toLowerCase();
+    if (!q) { results.innerHTML = ''; count.textContent = ''; return; }
+    var matches = INDEX.filter(function (it) { return it.s.indexOf(q) !== -1; }).slice(0, 40);
+    count.textContent = matches.length ? (matches.length + (matches.length === 1 ? ' träff' : ' träffar') + ' för "' + q + '"') : 'Inga träffar för "' + q + '" — testa ett annat sökord.';
+    results.innerHTML = matches.map(function (it) {
+      return '<a class="search-result-card" href="' + it.u + '">' +
+        '<span class="search-result-emoji">' + (it.e || KL_ICON[it.k] || '🔎') + '</span>' +
+        '<span><span class="search-result-title">' + esc(it.t) + '</span><br>' +
+        '<span class="search-result-type">' + esc(it.kl) + '</span></span></a>';
+    }).join('');
+  }
+  var params = new URLSearchParams(location.search);
+  var initial = params.get('q') || '';
+  input.value = initial;
+  render(initial);
+  input.addEventListener('input', function () {
+    var url = new URL(location.href);
+    if (input.value.trim()) url.searchParams.set('q', input.value.trim()); else url.searchParams.delete('q');
+    history.replaceState(null, '', url);
+    render(input.value);
+  });
+})();
+</script>`;
+  write('sok/index.html', page('/sok/', meta, null, inner, bc.jsonld, 'WebPage'));
+}
+
+function aktuelltMediaSSR(item) {
+  const img = item.img;
+  const catAttr = item.cat ? ` data-cat="${item.cat}"` : '';
+  if (!img) return `<div class="card-media img-fallback"${catAttr} data-emoji="${item.emoji}"></div>`;
+  const src = img.startsWith('/') || /^https?:\/\//.test(img) ? img : IMG_CARD(img);
+  return `<div class="card-media"${catAttr} data-emoji="${item.emoji}">
+    <img src="${src}" alt="${esc(item.title)}" width="700" height="240" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+  </div>`;
+}
+function aktuelltCardSSR(item) {
+  const isResmal = item.kind === 'resmal';
+  const onclick = isResmal ? ` onclick="return handleCardClick(event, '${item.slug}')"` : '';
+  const favHeart = isResmal
+    ? `<button class="fav-heart" data-fav="${esc(item.name)}" aria-label="Spara ${esc(item.name)} som favorit" onclick="toggleFav('${esc(item.name)}', event)">${HEART_SVG}</button>`
+    : '';
+  const metaRow = isResmal
+    ? `<div class="feat-meta">
+        <span class="feat-meta-item">${icon('👶')} <strong>${esc(item.age)}</strong></span>
+        <span class="feat-meta-item">${icon('📅')} <strong>${esc(item.seasonText)}</strong></span>
+        <span class="feat-meta-item">${icon('💰')} <strong>${esc(item.budget)}</strong></span>
+        <span class="feat-meta-item">${icon('⭐')} <strong>${item.rating}</strong></span>
+      </div>`
+    : `<div class="feat-meta"><span class="feat-meta-item">${icon('🔄')} <strong>Uppdaterad ${esc(svDate(item.updated))}</strong></span></div>`;
+  return `
+    <a class="feat-card reveal visible" href="${item.url}"${onclick}>
+      ${aktuelltMediaSSR(item)}
+      <span class="feat-badge">${icon(item.emoji)} ${esc(item.catLabel)}</span>
+      ${favHeart}
+      <div class="feat-card-inner">
+        <h3>${esc(item.title)}</h3>
+        ${isResmal ? `<p class="feat-country">${esc(item.country)}</p>` : ''}
+        <p class="feat-desc">${esc(item.desc || '')}</p>
+        ${metaRow}
+      </div>
+    </a>`;
+}
+
 function buildHome() {
   let html = fs.readFileSync(path.join(ROOT, 'templates', 'home.html'), 'utf8');
   const m = C.pages.home;
@@ -769,7 +944,8 @@ function buildHome() {
   const published = m.published || updated;
   URL_DATES['/'] = updated;
   const DESTINATIONS = loadDestinations();
-  const featured = DESTINATIONS.filter(d => d.featured === 'alltid' || d.featured === SEASON);
+  const allAktuellt = resolveAktuelltItems();
+  const aktuellt = allAktuellt.filter(it => it.season === 'alltid' || it.season === SEASON);
   const latest = collectLatestPages();
   warnLen('/', 'meta title', m.title, 60);
   warnLen('/', 'meta description', m.description, 155);
@@ -777,12 +953,14 @@ function buildHome() {
     .replace(/<title>.*?<\/title>/, `<title>${esc(m.title)}</title>`)
     .replace(/<meta name="description" content=".*?">/, `<meta name="description" content="${esc(m.description)}">`)
     .replace('<!--FAQ_PLACEHOLDER-->', m.faq ? faqHtml(m.faq) : '')
-    .replace('<!--FEATURED_GRID_PLACEHOLDER-->', featured.map(featCardSSR).join(''))
+    .replace('<!--FEATURED_GRID_PLACEHOLDER-->', aktuellt.map(aktuelltCardSSR).join(''))
     .replace('<!--LATEST_GRID_PLACEHOLDER-->', latest.map(recentCardSSR).join(''))
     .replace('<!--DEST_GRID_PLACEHOLDER-->', DESTINATIONS.map(destCardSSR).join(''))
     .replace('<!--DEST_COUNT_PLACEHOLDER-->', String(DESTINATIONS.length))
+    .replace('/*AKTUELLT_ITEMS_PLACEHOLDER*/[]', JSON.stringify(allAktuellt))
+    .replace('/*SEARCH_INDEX_PLACEHOLDER*/[]', JSON.stringify(buildSearchIndex()))
     .replace('</head>', (() => {
-      const homeOg = resolveImg(featured[0] && featured[0].img, 1200);
+      const homeOg = resolveImg(aktuellt[0] && aktuellt[0].img, 1200);
       return `<link rel="canonical" href="${DOMAIN}/">
 <meta property="og:title" content="${esc(m.title)}">
 <meta property="og:description" content="${esc(m.description)}">
@@ -2890,5 +3068,6 @@ buildMedgivandeGenerator();
 buildVerktygHub();
 const RESMAL_DESTS = buildResmal();
 buildSimplePages();
+buildSearchPage();
 buildMeta(RESMAL_DESTS);
 console.log('Klart. Output i ./dist');
