@@ -417,16 +417,16 @@
     /* hero photo collage */
     .hero-collage {
       position: relative;
-      height: clamp(380px, 48vw, 560px);
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      grid-template-rows: repeat(6, 1fr);
-      gap: 0.9rem;
+      height: clamp(380px, 42vw, 520px);
+      width: 100%;
+      max-width: 460px;
+      margin-left: auto;
     }
     .hero-collage .col-img {
-      border-radius: var(--radius-lg);
+      position: absolute;
+      inset: 0;
+      border-radius: 28px;
       overflow: hidden;
-      position: relative;
       box-shadow: var(--shadow-md);
       display: block;
       text-decoration: none;
@@ -441,26 +441,48 @@
       display: block;
     }
     .hero-collage .col-img:hover img { transform: scale(1.04); }
-    .col-img:nth-child(1) { grid-area: 1 / 1 / 5 / 5; }
-    .col-img:nth-child(2) { grid-area: 1 / 5 / 4 / 7; transform: translateY(0.4rem); }
-    .col-img:nth-child(3) { grid-area: 5 / 2 / 7 / 5; }
-    .col-img:nth-child(4) { grid-area: 4 / 5 / 7 / 7; }
     .hero-collage .col-tag {
       position: absolute;
-      bottom: 0.6rem; left: 0.6rem;
-      padding: 0.25rem 0.7rem;
+      bottom: 0.9rem; left: 0.9rem;
+      padding: 0.3rem 0.8rem;
       background: color-mix(in srgb, #1A1816 55%, transparent);
       border-radius: var(--radius-pill);
       color: #FDF9F3;
-      font-size: 0.72rem;
+      font-size: 0.78rem;
       font-weight: 500;
       letter-spacing: 0.02em;
     }
+    .hero-sticker {
+      position: absolute;
+      z-index: 2;
+      display: flex;
+      align-items: baseline;
+      gap: 0.4rem;
+      background: var(--surface);
+      border-radius: var(--radius-pill);
+      padding: 0.65rem 1.15rem;
+      box-shadow: var(--shadow-lg);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .hero-sticker strong {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .hero-sticker.s1 { top: -1rem; left: -1rem; }
+    .hero-sticker.s2 { bottom: -1rem; right: -1rem; }
 
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; min-height: auto; }
-      .hero-collage { height: 300px; margin-top: 0.5rem; }
-      .col-img:nth-child(2) { transform: none; }
+      .hero-collage { height: 300px; margin-top: 1.5rem; max-width: none; }
+      .hero-sticker { padding: 0.5rem 0.9rem; font-size: 0.78rem; }
+      .hero-sticker strong { font-size: 1rem; }
+      .hero-sticker.s1 { top: -0.6rem; left: -0.6rem; }
+      .hero-sticker.s2 { bottom: -0.6rem; right: -0.6rem; }
     }
 
     /* ---- SECTION SHARED ---- */
@@ -5826,18 +5848,26 @@ function getSeason() {
   return (m >= 9 || m <= 2) ? 'vinter' : 'sommar';
 }
 
-/* ============ HERO COLLAGE ============ */
+/* ============ HERO-BILD ============ */
+// Ett enda stort, rundat foto i stället för det gamla 4-bilders collaget —
+// med två "stickers" som flyter ovanpå hörnen (antal resmål + åldersspann).
+// Matchar riktningen Jennie valde (stora, varma bilder + korta sifferkort),
+// snarare än en bildgrid centrerad kring enskilda resmål.
 function renderCollage() {
   const season = getSeason();
   const picks = (season === 'vinter'
     ? ['Gran Canaria', 'Teneriffa', 'Koh Lanta', 'Tokyo']
     : ['Kreta', 'Rhodos', 'Istrien', 'Tokyo']
   ).map(n => DESTINATIONS.find(d => d.name === n)).filter(Boolean);
-  document.getElementById('heroCollage').innerHTML = picks.map(d => `
+  const d = picks[0];
+  if (!d) return;
+  document.getElementById('heroCollage').innerHTML = `
     <a class="col-img card-media" data-cat="${d.cat}" data-emoji="${d.emoji}" href="/resmal/${resmalSlug(d)}/" onclick="return handleCardClick(event, '${resmalSlug(d)}')" aria-label="${esc(d.name)}">
       <img src="${IMG(d.img)}" alt="" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
       <span class="col-tag">${icon(d.emoji)} ${d.name}</span>
-    </a>`).join('');
+    </a>
+    <span class="hero-sticker s1"><strong>${DESTINATIONS.length}</strong> resmål</span>
+    <span class="hero-sticker s2"><strong>0–16</strong> år</span>`;
 }
 
 /* ============ AKTUELLT ============ */
