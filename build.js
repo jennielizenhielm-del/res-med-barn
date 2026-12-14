@@ -797,6 +797,23 @@ function resolveAktuelltItems() {
         title: g.h1 || g.guideName, desc: g.description, img: g.img, emoji: g.emoji,
         catLabel: 'Guide', updated: g.updated,
       });
+    } else if (entry.type === 'artikel') {
+      const a = C.artiklar.list.find(x => x.slug === entry.ref);
+      if (!a) { console.warn(`⚠️  Aktuellt nu: artikel "${entry.ref}" hittades inte`); continue; }
+      out.push({
+        kind: 'artikel', season: entry.season, url: `/artiklar/${a.slug}/`,
+        title: a.h1 || a.name, desc: a.cardText, img: a.img, emoji: a.emoji,
+        catLabel: 'Artikel', updated: a.updated,
+      });
+    } else if (entry.type === 'aldersguide') {
+      const t = C.transports.find(x => x.slug === entry.transportSlug);
+      const g2 = C.guides[entry.ageSlug + '/' + entry.transportSlug];
+      if (!g2) { console.warn(`⚠️  Aktuellt nu: åldersguide "${entry.ageSlug}/${entry.transportSlug}" hittades inte`); continue; }
+      out.push({
+        kind: 'aldersguide', season: entry.season, url: `/guider/${entry.ageSlug}/${entry.transportSlug}/`,
+        title: g2.h1 || g2.title, desc: g2.cardText, img: g2.img, emoji: (t && t.emoji) || '🧭',
+        catLabel: 'Guide', updated: g2.updated,
+      });
     } else {
       console.warn(`⚠️  Aktuellt nu: okänd typ "${entry.type}"`);
     }

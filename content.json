@@ -12,12 +12,29 @@
     "home": {
       "title": "Resa med barn – guider, resmål & tips | Res med Barn",
       "description": "Handplockade resmål, ärliga guider och topplistor för familjer som reser med barn. Skrivet av föräldrar som faktiskt varit där – med barnen.",
-            "aktuellt": [
-        { "type": "resmal", "ref": "Koh Samui", "season": "vinter" },
-        { "type": "resmal", "ref": "Bangkok", "season": "vinter" },
-        { "type": "resmal", "ref": "Gran Canaria", "season": "vinter" },
-        { "type": "resmal", "ref": "Teneriffa", "season": "vinter" },
-        { "type": "topplista", "ref": "resevagnar", "season": "alltid" }
+      "aktuellt": [
+        {
+          "type": "guide",
+          "citySlug": "stockholm",
+          "guideSlug": "julmarknader",
+          "season": "alltid"
+        },
+        {
+          "type": "artikel",
+          "ref": "thailand-checklista-barn",
+          "season": "alltid"
+        },
+        {
+          "type": "aldersguide",
+          "ageSlug": "smabarn",
+          "transportSlug": "bil",
+          "season": "alltid"
+        },
+        {
+          "type": "topplista",
+          "ref": "resevagnar",
+          "season": "alltid"
+        }
       ],
       "faq": [
         {
