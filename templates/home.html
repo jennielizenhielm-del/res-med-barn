@@ -417,16 +417,16 @@
     /* hero photo collage */
     .hero-collage {
       position: relative;
-      height: clamp(380px, 48vw, 560px);
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      grid-template-rows: repeat(6, 1fr);
-      gap: 0.9rem;
+      height: clamp(380px, 42vw, 520px);
+      width: 100%;
+      max-width: 460px;
+      margin-left: auto;
     }
     .hero-collage .col-img {
-      border-radius: var(--radius-lg);
+      position: absolute;
+      inset: 0;
+      border-radius: 28px;
       overflow: hidden;
-      position: relative;
       box-shadow: var(--shadow-md);
       display: block;
       text-decoration: none;
@@ -441,26 +441,48 @@
       display: block;
     }
     .hero-collage .col-img:hover img { transform: scale(1.04); }
-    .col-img:nth-child(1) { grid-area: 1 / 1 / 5 / 5; }
-    .col-img:nth-child(2) { grid-area: 1 / 5 / 4 / 7; transform: translateY(0.4rem); }
-    .col-img:nth-child(3) { grid-area: 5 / 2 / 7 / 5; }
-    .col-img:nth-child(4) { grid-area: 4 / 5 / 7 / 7; }
     .hero-collage .col-tag {
       position: absolute;
-      bottom: 0.6rem; left: 0.6rem;
-      padding: 0.25rem 0.7rem;
+      bottom: 0.9rem; left: 0.9rem;
+      padding: 0.3rem 0.8rem;
       background: color-mix(in srgb, #1A1816 55%, transparent);
       border-radius: var(--radius-pill);
       color: #FDF9F3;
-      font-size: 0.72rem;
+      font-size: 0.78rem;
       font-weight: 500;
       letter-spacing: 0.02em;
     }
+    .hero-sticker {
+      position: absolute;
+      z-index: 2;
+      display: flex;
+      align-items: baseline;
+      gap: 0.4rem;
+      background: var(--surface);
+      border-radius: var(--radius-pill);
+      padding: 0.65rem 1.15rem;
+      box-shadow: var(--shadow-lg);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .hero-sticker strong {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .hero-sticker.s1 { top: -1rem; left: -1rem; }
+    .hero-sticker.s2 { bottom: -1rem; right: -1rem; }
 
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; min-height: auto; }
-      .hero-collage { height: 300px; margin-top: 0.5rem; }
-      .col-img:nth-child(2) { transform: none; }
+      .hero-collage { height: 300px; margin-top: 1.5rem; max-width: none; }
+      .hero-sticker { padding: 0.5rem 0.9rem; font-size: 0.78rem; }
+      .hero-sticker strong { font-size: 1rem; }
+      .hero-sticker.s1 { top: -0.6rem; left: -0.6rem; }
+      .hero-sticker.s2 { bottom: -0.6rem; right: -0.6rem; }
     }
 
     /* ---- SECTION SHARED ---- */
@@ -1479,26 +1501,31 @@
 
 /* ---- COOKIE-BANNER (samtycke) ---- */
 .cookie-banner {
-  position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000;
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem;
-  padding: 1rem max(1rem, env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
-  background: var(--bg-alt); color: var(--text); border-top: 1px solid var(--border);
-  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
+  position: fixed; left: 1rem; right: auto; bottom: 1rem; z-index: 1000;
+  max-width: 22rem;
+  display: flex; flex-direction: column; gap: 0.65rem;
+  padding: 0.9rem 1rem; padding-bottom: calc(0.9rem + env(safe-area-inset-bottom));
+  background: var(--bg-alt); color: var(--text); border: 1px solid var(--border);
+  border-radius: var(--radius, 10px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
 }
 .cookie-banner[hidden] { display: none !important; }
-.cookie-banner-text { flex: 1 1 22rem; min-width: 0; font-size: 0.9rem; line-height: 1.5; }
-.cookie-banner-text p { margin: 0.2rem 0 0; }
+.cookie-banner-text { font-size: 0.82rem; line-height: 1.45; }
+.cookie-banner-text p { margin: 0; }
 .cookie-banner-text a { color: var(--accent); text-decoration: underline; }
-.cookie-banner-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; flex: 0 0 auto; }
+.cookie-banner-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .cookie-btn {
-  font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer;
-  padding: 0.6rem 1.1rem; border-radius: var(--radius, 8px);
-  background: var(--bg); color: var(--text); border: 1px solid var(--text);
+  font: inherit; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+  padding: 0.5rem 0.9rem; border-radius: var(--radius, 8px);
+  flex: 1 1 0; text-align: center;
+  background: var(--bg); color: var(--text); border: 1px solid var(--border);
 }
 .cookie-btn:hover { border-color: var(--accent); color: var(--accent); }
+.cookie-btn[data-consent="all"] { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+.cookie-btn[data-consent="all"]:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #FFFFFF; }
 .cookie-btn:focus-visible, .cookie-settings-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .cookie-settings-link { font: inherit; background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; }
-@media (max-width: 640px) { .cookie-banner-actions { width: 100%; } .cookie-btn { flex: 1 1 0; } }
+@media (max-width: 480px) { .cookie-banner { left: 0.5rem; right: 0.5rem; bottom: 0.5rem; max-width: none; } }
 
   </style>
   <!-- Google tag (gtag.js) -->
@@ -1542,7 +1569,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
 </head>
 <body>
-<a href="#popular" class="skip-link">Hoppa till resmål</a>
+<a href="#popular" class="skip-link">Hoppa till aktuellt</a>
 
 <!-- NAV -->
 <nav class="nav" role="navigation" aria-label="Huvudmeny">
@@ -1586,12 +1613,12 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-content">
-    <div class="hero-label"><svg class="ico ico-plane" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" y1="3" x2="10.5" y2="13.5"/><polygon points="21 3 14.5 21 10.5 13.5 3 9.5 21 3"/></svg> Familjens resguide sedan 2024</div>
-    <h1>Världens bästa resor<br>med <em>barn</em></h1>
-    <p class="hero-sub">Handplockade resmål och ärliga tips – byggda på egen erfarenhet, grundlig research och råd från andra barnfamiljer som varit där. Med barn. På riktigt.</p>
+    <div class="hero-label"><svg class="ico ico-plane" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" y1="3" x2="10.5" y2="13.5"/><polygon points="21 3 14.5 21 10.5 13.5 3 9.5 21 3"/></svg> Oavsett om resan är kort eller lång</div>
+    <h1>För alla resor med <em>barn</em> — stora som små</h1>
+    <p class="hero-sub">Bussen till mormor, det första charterflyget eller hela resan som förälder – vi samlar det som faktiskt underlättar. Handplockade resmål, testade produkter och ärliga guider, byggda på egen erfarenhet och riktiga barnfamiljers tips.</p>
     <div class="hero-search-wrap">
       <div class="hero-search">
-        <input type="text" id="heroSearch" placeholder="Sök resmål, land eller kategori..." aria-label="Sök resmål" autocomplete="off">
+        <input type="text" id="heroSearch" placeholder="Sök resmål, produkter, städer eller guider …" aria-label="Sök" autocomplete="off">
         <button onclick="heroSearchGo()">Sök</button>
       </div>
       <div class="suggestions" id="suggestions" role="listbox"></div>
@@ -1619,11 +1646,11 @@
   </div>
 </div>
 
-<!-- POPULAR / FEATURED -->
+<!-- AKTUELLT NU -->
 <section class="section" id="popular">
   <div class="section-header reveal">
-    <h2>Populära resmål</h2>
-    <p>De resmål som svenska familjer bokar om och om igen. Testat, godkänt och barngaranterat.</p>
+    <h2>Aktuellt nu</h2>
+    <p>Handplockat efter säsong — resmål, prylar och guider som är relevanta just nu.</p>
   </div>
   <div class="featured-grid" id="featuredGrid"><!--FEATURED_GRID_PLACEHOLDER--></div>
 </section>
@@ -1833,8 +1860,7 @@
 </footer>
 <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookies" hidden>
   <div class="cookie-banner-text">
-    <strong>Cookies</strong>
-    <p>Vi använder cookies från Google för att mäta besök (Analytics) och se hur våra annonser presterar (Ads). Det sker bara om du tackar ja. Läs mer i vår <a href="/cookies/">cookiepolicy</a>.</p>
+    <p>Vi använder cookies för statistik och annonser. <a href="/cookies/">Läs mer</a>.</p>
   </div>
   <div class="cookie-banner-actions">
     <button type="button" class="cookie-btn" data-consent="necessary">Endast nödvändiga</button>
@@ -5723,6 +5749,19 @@ const DESTINATIONS = [
     "semboUrl": "https://adtr.co/j1nl75"
   }
 ];
+// "Aktuellt nu" — handplockade poster (resmål, topplistor, stadsguider) från
+// content.json (pages.home.aktuellt), redan upplösta till färdig visningsdata av
+// build.js. Filtreras på säsong client-side precis som DESTINATIONS ovan, så
+// sektionen håller sig aktuell även mellan builds.
+const AKTUELLT_ITEMS = /*AKTUELLT_ITEMS_PLACEHOLDER*/[];
+
+// Sajtsökning för header-sökrutan — resmål, topplistor, artiklar, städer och
+// guider i ett enda sökbart index (byggt av build.js: buildSearchIndex()).
+// Fälten är korta med flit (t/u/e/k/kl/s) eftersom hela listan skickas till
+// klienten. Samma index används på /sok/-sidan för fullständiga resultat.
+const SEARCH_INDEX = /*SEARCH_INDEX_PLACEHOLDER*/[];
+const SEARCH_ICON = { resmal: '🧭', topplista: '🏆', artikel: '📝', stad: '🏙️', guide: '🗺️' };
+
 /* ============ STATE ============ */
 let favs = new Set();
 try { favs = new Set(JSON.parse(localStorage.getItem('rmb-favs') || '[]')); } catch (e) {}
@@ -5763,6 +5802,16 @@ function mediaHTML(d, cls) {
   </div>`;
 }
 
+function aktuelltMediaHTML(item) {
+  const catAttr = item.cat ? ` data-cat="${item.cat}"` : '';
+  if (!item.img) return `<div class="card-media img-fallback"${catAttr} data-emoji="${item.emoji}"></div>`;
+  const src = item.img.startsWith('/') || /^https?:\/\//.test(item.img) ? item.img : IMG(item.img);
+  return `<div class="card-media"${catAttr} data-emoji="${item.emoji}">
+    <img src="${src}" alt="${esc(item.title)}" loading="lazy"
+      onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+  </div>`;
+}
+
 function heartSVG() {
   return `<svg viewBox="0 0 24 24" aria-hidden="true"><path class="heart-path" d="M12 21s-7.5-4.9-9.8-9.2C.7 8.9 2.2 5.4 5.5 4.6c2-.5 4 .3 5.2 2 .3.4.9.4 1.2 0 1.2-1.7 3.2-2.5 5.2-2 3.3.8 4.8 4.3 3.3 7.2C18.1 16.1 12 21 12 21z"/></svg>`;
 }
@@ -5799,41 +5848,59 @@ function getSeason() {
   return (m >= 9 || m <= 2) ? 'vinter' : 'sommar';
 }
 
-/* ============ HERO COLLAGE ============ */
+/* ============ HERO-BILD ============ */
+// Ett enda stort, rundat foto i stället för det gamla 4-bilders collaget —
+// med två "stickers" som flyter ovanpå hörnen (antal resmål + åldersspann).
+// Matchar riktningen Jennie valde (stora, varma bilder + korta sifferkort),
+// snarare än en bildgrid centrerad kring enskilda resmål.
 function renderCollage() {
   const season = getSeason();
   const picks = (season === 'vinter'
     ? ['Gran Canaria', 'Teneriffa', 'Koh Lanta', 'Tokyo']
     : ['Kreta', 'Rhodos', 'Istrien', 'Tokyo']
   ).map(n => DESTINATIONS.find(d => d.name === n)).filter(Boolean);
-  document.getElementById('heroCollage').innerHTML = picks.map(d => `
+  const d = picks[0];
+  if (!d) return;
+  document.getElementById('heroCollage').innerHTML = `
     <a class="col-img card-media" data-cat="${d.cat}" data-emoji="${d.emoji}" href="/resmal/${resmalSlug(d)}/" onclick="return handleCardClick(event, '${resmalSlug(d)}')" aria-label="${esc(d.name)}">
       <img src="${IMG(d.img)}" alt="" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
       <span class="col-tag">${icon(d.emoji)} ${d.name}</span>
-    </a>`).join('');
+    </a>
+    <span class="hero-sticker s1"><strong>${DESTINATIONS.length}</strong> resmål</span>
+    <span class="hero-sticker s2"><strong>0–16</strong> år</span>`;
 }
 
-/* ============ FEATURED ============ */
+/* ============ AKTUELLT ============ */
 function renderFeatured() {
   const season = getSeason();
-  const featured = DESTINATIONS.filter(d => d.featured === 'alltid' || d.featured === season);
-  document.getElementById('featuredGrid').innerHTML = featured.map(d => `
-    <a class="feat-card reveal" href="/resmal/${resmalSlug(d)}/" onclick="return handleCardClick(event, '${resmalSlug(d)}')">
-      ${mediaHTML(d)}
-      <span class="feat-badge">${icon(d.emoji)} ${d.catLabel}</span>
-      <button class="fav-heart ${favs.has(d.name) ? 'faved' : ''}" data-fav="${esc(d.name)}" aria-label="Spara ${esc(d.name)} som favorit" onclick="toggleFav('${esc(d.name)}', event)">${heartSVG()}</button>
+  const items = AKTUELLT_ITEMS.filter(it => it.season === 'alltid' || it.season === season);
+  document.getElementById('featuredGrid').innerHTML = items.map(item => {
+    const isResmal = item.kind === 'resmal';
+    const onclick = isResmal ? ` onclick="return handleCardClick(event, '${item.slug}')"` : '';
+    const favHeart = isResmal
+      ? `<button class="fav-heart ${favs.has(item.name) ? 'faved' : ''}" data-fav="${esc(item.name)}" aria-label="Spara ${esc(item.name)} som favorit" onclick="toggleFav('${esc(item.name)}', event)">${heartSVG()}</button>`
+      : '';
+    const metaRow = isResmal
+      ? `<div class="feat-meta">
+          <span class="feat-meta-item">${icon('👶')} <strong>${item.age}</strong></span>
+          <span class="feat-meta-item">${icon('📅')} <strong>${item.seasonText}</strong></span>
+          <span class="feat-meta-item">${icon('💰')} <strong>${item.budget}</strong></span>
+          <span class="feat-meta-item">${icon('⭐')} <strong>${item.rating}</strong></span>
+        </div>`
+      : `<div class="feat-meta"><span class="feat-meta-item">${icon('🔄')} <strong>Uppdaterad</strong></span></div>`;
+    return `
+    <a class="feat-card reveal" href="${item.url}"${onclick}>
+      ${aktuelltMediaHTML(item)}
+      <span class="feat-badge">${icon(item.emoji)} ${item.catLabel}</span>
+      ${favHeart}
       <div class="feat-card-inner">
-        <h3>${esc(d.name)}</h3>
-        <p class="feat-country">${esc(d.country)}</p>
-        <p class="feat-desc">${esc(d.desc)}</p>
-        <div class="feat-meta">
-          <span class="feat-meta-item">${icon('👶')} <strong>${d.age}</strong></span>
-          <span class="feat-meta-item">${icon('📅')} <strong>${d.season}</strong></span>
-          <span class="feat-meta-item">${icon('💰')} <strong>${d.budget}</strong></span>
-          <span class="feat-meta-item">${icon('⭐')} <strong>${d.rating}</strong></span>
-        </div>
+        <h3>${esc(item.title)}</h3>
+        ${isResmal ? `<p class="feat-country">${esc(item.country)}</p>` : ''}
+        <p class="feat-desc">${esc(item.desc || '')}</p>
+        ${metaRow}
       </div>
-    </a>`).join('');
+    </a>`;
+  }).join('');
 }
 
 /* ============ DETAIL VIEW ============ */
@@ -5932,23 +5999,29 @@ const sugBox = document.getElementById('suggestions');
 
 function hideSuggestions() { sugBox.classList.remove('open'); }
 
+// Sitewide: sökrutan i headern letar i hela SEARCH_INDEX (resmål, topplistor,
+// artiklar, städer, guider) — inte bara resmål som tidigare. Resmål öppnas
+// fortfarande i den snabba in-page-vyn (openDetail); alla andra träfftyper
+// navigerar rakt till sin egen sida eftersom de inte har en SPA-vy.
 heroInput.addEventListener('input', () => {
   const q = heroInput.value.trim().toLowerCase();
   if (q.length < 2) { hideSuggestions(); return; }
-  const matches = DESTINATIONS.filter(d =>
-    d.name.toLowerCase().includes(q) ||
-    d.country.toLowerCase().includes(q) ||
-    d.catLabel.toLowerCase().includes(q)
-  ).slice(0, 6);
+  const matches = SEARCH_INDEX.filter(it => it.s.includes(q)).slice(0, 7);
   if (!matches.length) { hideSuggestions(); return; }
-  sugBox.innerHTML = matches.map(d => `
-    <button class="suggestion" role="option" onclick="hideSuggestions(); openDetail('${resmalSlug(d)}')">
-      <span class="s-emoji">${icon(d.emoji)}</span>
+  sugBox.innerHTML = matches.map(it => {
+    const resmalSlugFromUrl = it.k === 'resmal' ? it.u.replace(/^\/resmal\//, '').replace(/\/$/, '') : '';
+    const action = it.k === 'resmal'
+      ? `hideSuggestions(); openDetail('${resmalSlugFromUrl}')`
+      : `hideSuggestions(); window.location.href='${it.u}'`;
+    return `
+    <button class="suggestion" role="option" onclick="${action}">
+      <span class="s-emoji">${icon(it.e || SEARCH_ICON[it.k] || '🔎')}</span>
       <span>
-        <span class="s-name">${esc(d.name)}</span><br>
-        <span class="s-meta">${esc(d.country)} · ${d.catLabel} · ${d.budget}</span>
+        <span class="s-name">${esc(it.t)}</span><br>
+        <span class="s-meta">${esc(it.kl)}</span>
       </span>
-    </button>`).join('');
+    </button>`;
+  }).join('');
   sugBox.classList.add('open');
 });
 
@@ -5960,7 +6033,7 @@ function heroSearchGo() {
   const val = heroInput.value.trim();
   hideSuggestions();
   if (!val) return;
-  window.location.href = `/resmal/?q=${encodeURIComponent(val)}`;
+  window.location.href = `/sok/?q=${encodeURIComponent(val)}`;
 }
 heroInput.addEventListener('keydown', e => { if (e.key === 'Enter') heroSearchGo(); });
 
