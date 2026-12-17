@@ -214,6 +214,17 @@
       ],
       "published": "2026-11-13",
       "updated": "2026-11-13"
+    },
+    "presenttips": {
+      "title": "Presenttips efter ålder | Res med Barn",
+      "description": "Presenttips till barn efter ålder. Riktiga produkter och priser, sorterat efter vad som faktiskt används i varje ålder.",
+      "h1": "Presenttips efter ålder",
+      "intro": [
+        "Vad ska man köpa till en ettåring? En femåring? Svaret ändras varje år, och det som kändes perfekt förra julen ligger ofta oanvänt redan i februari.",
+        "Vi har samlat presenttips efter ålder, baserat på samma produkter vi redan testat och jämfört i våra topplistor, inte en allmän lista hämtad ur luften. Välj ålder nedan så ser du vad som faktiskt brukar uppskattas, med riktiga priser och länkar."
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16"
     }
   },
   "transports": [
@@ -3175,7 +3186,7 @@
           {
             "name": "Najell Easy Vol 2",
             "badge": "Enklast att ta på/av",
-            "price": "Från ca 2 000 kr",
+            "price": "1 599 kr",
             "text": "Magnetspännen som klickar i automatiskt när de närmar sig varandra, vilket gör den snabb att ta på och av även när ni bär barnet själv. Två justerbara skjutreglage anpassar passformen på sekunder från nyfödd upp till ca 3 år, med tre bärpositioner samt en separat hipseat-funktion för kortare stunder.",
             "pros": [
               "Magnetspännen gör på/av-processen snabbare än traditionella spännen",
@@ -3280,9 +3291,10 @@
             "a": "De flesta ergonomiska bärselar går att använda från nyfödd, men vissa modeller (som Ergobaby Omni 360) fungerar direkt utan extra inlägg medan andra kräver ett spädbarnsinlägg de första månaderna. Kolla alltid respektive modells lägsta viktgräns."
           }
         ],
-        "img": "photo-1564149809912-731909a19d89",
+        "img": "/barsele-babybjorn-leopard.jpg",
         "published": "2026-09-23",
-        "updated": "2026-12-17"
+        "updated": "2026-12-17",
+        "heroAspect": "4/3"
       },
       {
         "slug": "amningskudde",
@@ -13643,5 +13655,246 @@
         }
       ]
     }
+  },
+  "presenttips": {
+    "list": [
+      {
+        "slug": "nyfodd",
+        "name": "Nyfödd",
+        "emoji": "👶",
+        "ageLabel": "Nyfödd",
+        "cardText": "De första presenterna, sådant som faktiskt används: sömn, bärande och lugn för nyblivna föräldrar.",
+        "title": "Present till nyfödd – 10 bra presenttips 2026 | Res med Barn",
+        "description": "Present till nyfödd bebis? Här är våra bästa, mest praktiska tips: sovpåse, bärsjal, nappflaska och mer, med riktiga produkter, priser och länkar.",
+        "h1": "Present till nyfödd",
+        "kicker": "Presenttips",
+        "intro": [
+          "En nyfödd bebis behöver förvånansvärt lite, men det lilla den faktiskt behöver används desto mer. De bästa presenterna till en nyfödd är sällan den sötaste leksaken i butiken, utan sånt som gör de första tuffa veckorna lite lättare för hela familjen.",
+          "Här är våra tips, sorterade efter vad de faktiskt löser, inte efter vad som ser bäst ut inslaget."
+        ],
+        "sections": [
+          {
+            "h2": "Till sömnen",
+            "text": "En sovpåse är ett av de mest uppskattade presenttipsen till nyfödda, eftersom den löser samma sak varje natt: barnet hålls lagom varmt utan en lös filt som kan glida upp över ansiktet.",
+            "products": [
+              {
+                "name": "Ergobaby Classic Sovpåse 0-6 mån, TOG 1.0, Sheep",
+                "store": "Bonti",
+                "price": "299 kr",
+                "note": "TOG 1,0 passar normal rumstemperatur, alltså det vanligaste valet för en höst- eller vinterbebis.",
+                "url": "https://adtr.co/4j2qyk",
+                "img": "http://bonti.se/bilder/artiklar/ERBASLBASHEEP1.jpg?m=1768564764"
+              }
+            ]
+          },
+          {
+            "h2": "Till bärandet och resorna",
+            "text": "En bärsjal eller ett babynest/sleep carrier hör till det nyblivna föräldrar faktiskt frågar efter, eftersom det löser både promenader och de där stunderna när bebisen bara vill vara nära.",
+            "products": [
+              {
+                "name": "Najell Wrap Bärsjal",
+                "store": "Babysam",
+                "price": "Från ca 749 kr",
+                "note": "Träs på som en t-shirt, ingen knytteknik att lära sig, prisbelönt (Årets Barnprodukt).",
+                "url": "https://adtr.co/7crkiv"
+              },
+              {
+                "name": "Najell SleepCarrier Vol. 5",
+                "store": "Babysam",
+                "price": "Från ca 1 099–1 799 kr",
+                "note": "Babynest, mjuklift och lekmatta i ett, så att en sovande bebis kan flyttas mellan rum utan att vakna.",
+                "url": "https://adtr.co/5i80o1"
+              }
+            ]
+          },
+          {
+            "h2": "Till matningen",
+            "text": "En nappflaska är sällan fel, oavsett om familjen ammar, blandar eller flaskmatar helt, eftersom de flesta ändå behöver en flaska eller två till vatten, uppsamlad bröstmjölk eller resor.",
+            "products": [
+              {
+                "name": "Philips Avent Natural 3.0",
+                "store": "Meds",
+                "price": "Från ca 130 kr",
+                "note": "Bred, bröstlik napp som minskar risken för nappförvirring, finns i både plast och glas.",
+                "url": "https://adtr.co/agcfkt"
+              }
+            ]
+          },
+          {
+            "h2": "Till badet",
+            "text": "En badcape löser ett konkret problem: en nybadad nyfödd tappar värme snabbt, och en mjuk, varm huva gör övergången från badet mindre chockartad för både barn och förälder.",
+            "products": [
+              {
+                "name": "Najell Badcape Striped Graphite",
+                "store": "Najell",
+                "price": "199 kr",
+                "note": "100% bomull, mjuk och absorberande, en storlek som passar från nyfödd.",
+                "url": "https://addrevenue.io/l/4245899",
+                "img": "https://najell.centracdn.net/client/dynamic/images/211_d6d8c35b9d-_n1a5188-full.jpg"
+              }
+            ]
+          },
+          {
+            "h2": "Till matstarten",
+            "text": "Runt sex månader börjar de flesta familjer introducera fast föda, och en egen liten servis i mjuk silikon brukar uppskattas både av barnet och av den som annars får skrubba porslin rent från mosad gröt.",
+            "products": [
+              {
+                "name": "Najell Barnservis i silikon, Dune Beige",
+                "store": "Najell",
+                "price": "399 kr",
+                "note": "100% livsmedelsgodkänd silikon, fyra delar (skål, tallrik med kant mot spill, mjuk sked och mugg för små händer), tål både mikro och diskmaskin.",
+                "url": "https://addrevenue.io/l/4245900",
+                "img": "https://najell.centracdn.net/client/dynamic/images/309_e9d4f9cded-n211-115-01-full.jpg"
+              }
+            ]
+          },
+          {
+            "h2": "Till tröst och lek",
+            "text": "Ett mjukt gosedjur med ljud och ljus är en klassisk present som sällan blir fel, och många fungerar som ett lugnande verktyg långt efter nyföddhetsperioden.",
+            "products": [
+              {
+                "name": "Ingenuity Heart to Hugs Sylvie",
+                "store": "Babysam",
+                "price": "359 kr",
+                "note": "Hjärtslagsljud, naturinspirerade vaggvisor och ett mjukt pulserande ljus, aktiveras genom att skaka eller klämma på foten. Passar 0-24 månader.",
+                "url": "https://adtr.co/855lcy",
+                "img": "https://cdn.babysam.se/63faa22f-5552-435f-936b-e823253b3d53/productfeedproductbig/IN-12920_0074451129207_1.webp"
+              }
+            ]
+          },
+          {
+            "h2": "Till föräldrarnas trygghet",
+            "text": "En babymonitor är mer en present till föräldrarna än till bebisen, men det är sällan fel heller, särskilt för den som bor i lägenhet eller har sovrum på ett annat våningsplan.",
+            "products": [
+              {
+                "name": "Lionelo Babyline Smart Babyvakt, Black",
+                "store": "Jollyroom",
+                "price": "749 kr (medlemspris, ord. pris 999 kr)",
+                "note": "Appstyrd med obegränsad räckvidd och temperatursensor, prisvärd jämfört med videomonitorer med egen skärm.",
+                "url": "https://adtr.co/t1vi9x",
+                "img": "https://www.jollyroom.se/storage/990C2671FE6B146911E1695BB5EF2155BFA0F7E398CAC90313B027A4CDE9FF8C/6af5086ac2c44169ab76ed377338c4d8/jpg/media/b4ed58e92aee47b99aeec166d83faa7e/LOCBABYLINESMART-Black-4235_1.jpg"
+              }
+            ]
+          },
+          {
+            "h2": "Present till nyfödd pojke eller flicka",
+            "text": "De flesta av de här produkterna finns i flera färger, så gå in hos respektive butik och välj den nyans som passar familjen, snarare än att utgå från att blått eller rosa är givet. Sovpåsar, bärsjalar och babynest säljs nästan alltid i könsneutrala färger som grått, beige och sandfärgat också, om ni är osäkra på vad som uppskattas mest."
+          }
+        ],
+        "quicktipsTitle": "Snabbtips om du är osäker",
+        "quicktips": [
+          "Fråga föräldrarna om storlek på sovpåse, nyfödda växer snabbt ur 0–6-månaderssstorleken",
+          "Kvitto eller öppet köp uppskattas nästan alltid, mycket av det här beror på vad familjen redan fått",
+          "Ett presentkort hos en barnbutik är sällan en besvikelse om du är osäker på exakt modell eller färg"
+        ],
+        "faq": [
+          {
+            "q": "Vad är en bra present till en nyfödd bebis?",
+            "a": "Något som faktiskt används dagligen, som en sovpåse, en bärsjal eller en nappflaska, brukar uppskattas mer än kläder eller leksaker som barnet växer ur eller inte förstår än. Fråga gärna föräldrarna om storlek och färgpreferens innan du köper."
+          },
+          {
+            "q": "Vad ska man inte köpa till en nyfödd?",
+            "a": "Stora mängder kläder i en enda storlek är en klassisk nybörjarmiss, nyfödda växer fort och de flesta familjer får redan mycket kläder i gåva. Leksaker avsedda för äldre barn ligger oftast oanvända det första året."
+          },
+          {
+            "q": "Vad kostar en bra present till en nyfödd?",
+            "a": "Våra tips ovan ligger mellan ca 130 kr (en nappflaska) och knappt 1 800 kr (ett babynest/sleep carrier i toppklass), men de flesta av de mest uppskattade presenterna, som en sovpåse eller bärsjal, ligger i spannet 300–750 kr."
+          }
+        ],
+        "published": "2026-12-16",
+        "updated": "2026-12-17",
+        "img": "photo-1519689680058-324335c77eba"
+      },
+      {
+        "slug": "1-ar",
+        "name": "1 år",
+        "emoji": "🎂",
+        "ageLabel": "1 år",
+        "cardText": "Första julen eller födelsedagen med en riktig present, sådant som faktiskt stimulerar en nybliven ettåring.",
+        "title": "Present till 1-åring – 10 tips 2026 | Res med Barn",
+        "description": "Present till 1-åring? Här är våra bästa presenttips till en ettåring: matstol, tidiga leksaker och mer, med riktiga produkter, priser och länkar.",
+        "h1": "Present till 1-åring",
+        "kicker": "Presenttips",
+        "intro": [
+          "Ett barn som precis fyllt ett är nyfiket på allt, men orkar fortfarande inte mycket mer än att undersöka, stapla och klämma. De bästa presenterna i den här åldern är sällan avancerade, utan sånt som tål att bitas, tappas och undersökas om och om igen.",
+          "Här är våra tips, både sånt barnet själv får glädje av och sånt som gör vardagen enklare för föräldrarna."
+        ],
+        "sections": [
+          {
+            "h2": "Present till 1-åring, oavsett kön",
+            "text": "I den här åldern är det sällan könet som avgör vad som uppskattas, utan vad som går att undersöka med händer och mun. Magnetiska byggklossar och enkla pussel brukar landa rätt oavsett barn.",
+            "products": [
+              {
+                "name": "Geomag Magicube Djur, 9 delar",
+                "store": "Jollyroom",
+                "price": "Ca 269 kr (9-delarsset)",
+                "note": "Magneter på alla sidor gör det enkelt även för små händer, passar redan från 12 månader.",
+                "url": "https://adtr.co/oc2b03",
+                "img": "https://www.jollyroom.se/storage/013908F211F48EC7D24849A43B094869E4F5E86B6072652F99FE1769CDD7AD42/3aac0d03506d409b92abc7963a06392f/jpg/media/1a215749e417408487c2f02d9a280124/51024078-2462_1.jpg"
+              }
+            ]
+          },
+          {
+            "h2": "Till matstunderna",
+            "text": "Runt ett år börjar många barn sitta vid bordet med resten av familjen, vilket gör en matstol till en av de mer uppskattade, om än mindre glamorösa, presenterna, särskilt som en delad present från flera i släkten.",
+            "products": [
+              {
+                "name": "KAOS Klapp Matstol i Återvunnen Plast, Svart",
+                "store": "Babysam",
+                "price": "2 199 kr",
+                "note": "Hela stolen går att torka av direkt efter maten, inga tygdelar att hålla rena.",
+                "url": "https://adtr.co/hc6mr1",
+                "img": "https://cdn.babysam.se/57770535-09bc-4cad-9311-7bd8a03d3fa7/productfeedproductbig/1_KLAPP-RECYCLED-CHARCOAL-BLACK.webp"
+              }
+            ]
+          },
+          {
+            "h2": "Till de första vinterpromenaderna",
+            "text": "Ett barns första egna skor är en klassisk, känslosam present, och runt ett år börjar många faktiskt behöva ett par på riktigt.",
+            "products": [
+              {
+                "name": "Nordbjörn Snowfall 2.0",
+                "store": "Jollyroom",
+                "price": "Från 399 kr",
+                "note": "Tvåa i Test.se:s jämförelse, bra vattentäthet och torkar snabbt.",
+                "url": "https://adtr.co/bt2y0u",
+                "img": "https://www.jollyroom.se/storage/DA19C5924557BF39CC6675E31466031FFE580CF3E39D753C26899C1864DE3512/76d1f63139e04f0fb0c5c2799fd8ffc1/jpg/media/472585a7bc464841bb60e2bcb2cc570d/119264-2017-4300_1.jpg"
+              }
+            ]
+          },
+          {
+            "h2": "Present till 1-årig pojke",
+            "text": "Samma tips som ovan fungerar lika bra till pojkar, men flera av produkterna finns även i mer neutrala eller mörkare färgvarianter hos respektive butik om det är vad familjen föredrar."
+          },
+          {
+            "h2": "Present till 1-årig flicka",
+            "text": "Samma gäller här, de flesta av produkterna ovan finns i flera färgvarianter. Fråga gärna föräldrarna om någon färg redan är vanlig i hemmet innan du väljer."
+          }
+        ],
+        "quicktipsTitle": "Snabbtips om du är osäker",
+        "quicktips": [
+          "Fråga alltid om allergier innan du köper något barnet stoppar i munnen, vilket mesta av leksakerna i den här åldern gör",
+          "En delad, dyrare present (som matstolen) från flera i släkten uppskattas ofta mer än flera mindre var för sig",
+          "Undvik smådelar under 3 cm om du är osäker på exakt ålder, många 1-åringar stoppar fortfarande allt i munnen"
+        ],
+        "faq": [
+          {
+            "q": "Vad är en bra present till en 1-åring?",
+            "a": "Enkla, taktila leksaker som magnetiska byggklossar eller stapelleksaker brukar landa bra, eftersom ettåringar framför allt utforskar med händer och mun. En matstol är en uppskattad, mer praktisk present, gärna delad mellan flera i släkten."
+          },
+          {
+            "q": "Vad ska man undvika att köpa till en 1-åring?",
+            "a": "Smådelar under ungefär 3 centimeter är en kvävningsrisk eftersom många ettåringar fortfarande utforskar med munnen. Avancerade spel eller leksaker för äldre barn ligger oftast oanvända ett bra tag till."
+          },
+          {
+            "q": "Vad kostar en bra present till en 1-åring?",
+            "a": "Våra tips ovan ligger mellan ca 269 kr (byggklossar) och drygt 2 000 kr (en matstol), men de mest uppskattade mindre presenterna brukar ligga runt 250–400 kr."
+          }
+        ],
+        "published": "2026-12-16",
+        "updated": "2026-12-16",
+        "img": "photo-1502086223501-7ea6ecd79368"
+      }
+    ]
   }
 }

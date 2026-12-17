@@ -315,7 +315,7 @@ ${meta.jsonld ? `<script type="application/ld+json">${JSON.stringify(meta.jsonld
 // vertikal overlay-meny, så där listas alla sidor rakt av.
 const NAV_DROPDOWN = {
   label: 'Resetips', href: '/guider/',
-  items: [['/guider/', 'Guider'], ['/packlista/', 'Packlista'], ['/artiklar/', 'Artiklar']]
+  items: [['/guider/', 'Guider'], ['/presenttips/', 'Presenttips'], ['/packlista/', 'Packlista'], ['/artiklar/', 'Artiklar']]
 };
 function nav(active) {
   const before = [['/resmal/', 'Resmål']];
@@ -1828,6 +1828,77 @@ ${faqHtml(a.faq)}
   }
 }
 
+/* ---------- PRESENTTIPS (efter ålder) ---------- */
+// age-pills: klickbar ålderswidget (riktiga <a>-länkar, ingen JS) som ger samma
+// "klicka i ålder"-känsla som en filtrerad sida skulle, men varje ålder har sin
+// egen riktiga URL/titel/innehåll så den kan ranka separat i Google.
+function presenttipsPillsHtml(currentSlug) {
+  return `
+<div class="age-pills">
+  ${C.presenttips.list.map(a => `<a class="age-pill${a.slug === currentSlug ? ' is-current' : ''}" href="/presenttips/${a.slug}/">${icon(a.emoji)} ${esc(a.ageLabel)}</a>`).join('')}
+</div>`;
+}
+
+function buildPresenttipsHub() {
+  const m = C.pages.presenttips;
+  const childDates = C.presenttips.list.map(a => a.updated);
+  const metaHub = { ...m, updated: maxDate(m.updated, ...childDates) };
+  const bc = breadcrumbs([['Hem', '/'], ['Presenttips', null]]);
+  const inner = `
+<header class="page-header">
+  ${bc.html}
+  <h1>${esc(m.h1)}</h1>
+  <div class="page-intro">${paras(m.intro)}</div>
+</header>
+${presenttipsPillsHtml(null)}
+<div class="card-grid">
+  ${C.presenttips.list.map(a => `
+  <a class="hub-card has-media" href="/presenttips/${a.slug}/">
+    ${media(a.img, a.emoji, 'hub-media', 640, null, null, a.name)}
+    <span class="hub-emoji">${icon(a.emoji)}</span>
+    <h2>${esc(a.name)}</h2>
+    <p class="hub-age">${esc(a.ageLabel)}</p>
+    <p>${esc(a.cardText)}</p>
+    <span class="hub-link">Se presenttips →</span>
+  </a>`).join('')}
+</div>
+${faqHtml(m.faq)}`;
+  write('presenttips/index.html', page('/presenttips/', metaHub, '/presenttips/', inner, m.faq ? [bc.jsonld, faqLd(m.faq)] : bc.jsonld));
+}
+
+function buildPresenttips() {
+  for (const a of C.presenttips.list) {
+    const url = `/presenttips/${a.slug}/`;
+    const bc = breadcrumbs([['Hem', '/'], ['Presenttips', '/presenttips/'], [a.name, null]]);
+    const disclosure = adDisclosureHtml(a);
+    const inner = `
+<header class="page-header">
+  ${bc.html}
+  <p class="kicker">${icon(a.emoji)} ${esc(a.kicker || '')} · Uppdaterad ${svDate(a.updated)}</p>
+  <h1>${esc(a.h1)}</h1>
+  <div class="page-intro">${paras(a.intro)}</div>
+  ${disclosure}
+</header>
+${media(a.img, a.emoji, 'page-hero', 1400, a.heroAspect || null, a.imgPos || null, a.h1)}
+${presenttipsPillsHtml(a.slug)}
+<article class="article">
+  ${a.sections.map(s => `<h2>${esc(s.h2)}</h2>\n<p>${escLinks(s.text)}</p>${s.products && s.products.length ? `
+  <div class="section-products">
+    <div class="product-mini-grid">${s.products.map(p => productCardHtml(p, s.products.length === 1)).join('')}</div>
+  </div>` : ''}`).join('\n')}
+</article>
+${a.quicktips ? `
+<div class="quicktips-box">
+  <h2>${esc(a.quicktipsTitle || 'Snabbtips')}</h2>
+  <ul class="checklist">${a.quicktips.map(x => `<li>${escLinks(x)}</li>`).join('')}</ul>
+</div>` : ''}
+${faqHtml(a.faq)}
+${presenttipsPillsHtml(a.slug)}
+<p class="related-links"><a href="/presenttips/">← Alla presenttips efter ålder</a></p>`;
+    write(`presenttips/${a.slug}/index.html`, page(url, a, '/presenttips/', inner, a.faq ? [bc.jsonld, faqLd(a.faq)] : bc.jsonld, 'Article'));
+  }
+}
+
 /* ---------- RESMÅL (extraherade från templates/home.html) ---------- */
 const CAT_LABELS = { beach: 'Strand & Sol', parks: 'Nöjesparker', cities: 'Storstäder', sweden: 'Sverige', museums: 'Museer' };
 const destSlug = s => s.toLowerCase().replace(/å|ä/g, 'a').replace(/ö/g, 'o').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -2279,6 +2350,8 @@ function buildMeta(destinations) {
   }
   urls.push('/artiklar/');
   for (const a of C.artiklar.list) urls.push(`/artiklar/${a.slug}/`);
+  urls.push('/presenttips/');
+  for (const a of C.presenttips.list) urls.push(`/presenttips/${a.slug}/`);
   urls.push('/resmal/');
   for (const slug of Object.values(NESTED_COUNTRIES)) urls.push(`/resmal/${slug}/`);
   urls.push('/packlista/');
@@ -2312,6 +2385,8 @@ ${urls.map(u => `  <url><loc>${DOMAIN}${u}</loc><lastmod>${URL_DATES[u] || TODAY
   console.log('  ✓ babyskydd-doona-familjen.jpg');
   fs.copyFileSync(path.join(ROOT, 'static', 'thailand-checklista-hero.jpg'), path.join(DIST, 'thailand-checklista-hero.jpg'));
   console.log('  ✓ thailand-checklista-hero.jpg');
+  fs.copyFileSync(path.join(ROOT, 'static', 'barsele-babybjorn-leopard.jpg'), path.join(DIST, 'barsele-babybjorn-leopard.jpg'));
+  console.log('  ✓ barsele-babybjorn-leopard.jpg');
   for (const f of ['krubbans-lekplats-esso.jpg', 'krubbans-lekplats-tegeltorn.jpg', 'humlegardens-lekplats.jpg', 'olaus-petris-lekplats.jpg', 'olaus-petri-skolgard.jpg', 'lekplatsen-plockepinn.jpg']) {
     fs.copyFileSync(path.join(ROOT, 'static', f), path.join(DIST, f));
   }
@@ -2342,6 +2417,8 @@ buildLovSidor();
 buildStadsGuider();
 buildArtiklarHub();
 buildArtiklar();
+buildPresenttipsHub();
+buildPresenttips();
 function buildSmartPacklista() {
   const P = C.smartPacklista;
   const bc = breadcrumbs([['Hem', '/'], ['Packlista', null]]);
