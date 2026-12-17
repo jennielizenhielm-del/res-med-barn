@@ -3187,13 +3187,14 @@
               "Saknar inbyggd solhuva till skillnad från vissa konkurrenter"
             ],
             "priceRunnerUrl": "https://www.pricerunner.se/sp/najell-easy-vol-2.html",
-            "buyUrl": "https://adtr.co/hbifob",
-            "buyStore": "Babysam"
+            "buyUrl": "https://addrevenue.io/l/4245898",
+            "buyStore": "Najell",
+            "img": "https://najell.centracdn.net/client/dynamic/images/415_851629e97f-new-jetblack-easy-2-full.jpg"
           },
           {
             "name": "BabyBjörn Harmony 3D Mesh",
             "badge": "Bäst i test",
-            "price": "Från ca 2 499 kr",
+            "price": "1 949 kr",
             "text": "Utsedd till bäst i test i flera oberoende jämförelser, med ett mjukt, andningsbart 3D-meshmaterial som formar sig efter barnet och torkar snabbt efter tvätt. Långt ryggstöd ger bra stöd för längre bärpass, och selen är certifierad höftvänlig av International Hip Dysplasia Institute.",
             "pros": [
               "Utsedd till bäst i test av flera oberoende källor",
@@ -3206,12 +3207,13 @@
             ],
             "priceRunnerUrl": "https://www.pricerunner.se/sp/babybjorn-harmony-3d-mesh.html",
             "buyUrl": "https://adtr.co/pl60wl",
-            "buyStore": "Babysam"
+            "buyStore": "Babysam",
+            "img": "https://cdn.babysam.se/a889ec4a-4545-46a1-9dc6-6cef43ad0725/productfeedproductbig/babysam_farvorit%20(6).webp"
           },
           {
             "name": "Ergobaby Omni Classic Mesh",
             "badge": "Bäst i test bärsele",
-            "price": "Från ca 1 499–1 799 kr",
+            "price": "Från ca 1 479 kr",
             "text": "Uttryckligen utsedd till bäst i test bärsele, tidigare känd som Omni 360 (samma sele, nytt namn). Fyra bärpositioner inklusive framåtvänt, justerbart midjebälte, och huva som fungerar både som solskydd och insynsskydd vid amning. Certifierad höftvänlig, klarar upp till 20 kg.",
             "pros": [
               "Uttryckligen bäst i test i flera oberoende jämförelser (2018–2021)",
@@ -3224,12 +3226,13 @@
             ],
             "priceRunnerUrl": "https://www.pricerunner.se/sp/ergobaby-omni-classic-mesh.html",
             "buyUrl": "https://adtr.co/civa2w",
-            "buyStore": "Jollyroom"
+            "buyStore": "Jollyroom",
+            "img": "https://www.jollyroom.se/storage/CDABC31B97033BF9E4907D0940706C913E810B3209A050210663A40C00C68905/66b7c26695924c0d9c3057b4219fede3/jpg/media/64dab2f71ca444a4b9d020272898e998/2200451_BCS360P-ONYX-1228_1.jpg"
           },
           {
             "name": "BabyBjörn Move 3D Mesh",
             "badge": "Enklast i/ur med sovande barn",
-            "price": "Från ca 1 399–1 499 kr",
+            "price": "Från ca 1 399 kr",
             "text": "Tvådelad design gör att ni kan sätta i och ta ur barnet utan att väcka det, även efter att det somnat. Justerbar bredd på sittytan och reglage för huvudstöd och benställning gör att den växer med barnet, från nyfödd upp till 12 kg.",
             "pros": [
               "Tvådelad design — enkel att ta av utan att väcka ett sovande barn",
@@ -3241,8 +3244,9 @@
               "Maxvikt 12 kg — kortare användningstid än Omni Classic"
             ],
             "priceRunnerUrl": "https://www.pricerunner.se/sp/babybjorn-move-3d-mesh.html",
-            "buyUrl": "https://adtr.co/fk4w4f",
-            "buyStore": "Bonti"
+            "buyUrl": "https://adtr.co/nlcp4h",
+            "buyStore": "Jollyroom",
+            "img": "https://www.jollyroom.se/storage/0F0B88E1F7B4C219C95E7BE8FA1152E440212220295406B99740A4153DCC960A/5af9119b55564b4eb805e35dab1aa810/jpg/media/460c60d0863e4db88240b0cf34ca1726/099013-1242_2.jpg"
           },
           {
             "name": "Flybaby Bärsele",
@@ -3260,7 +3264,8 @@
             ],
             "priceRunnerUrl": "https://www.pricerunner.se/sp/flybaby-barsele.html",
             "buyUrl": "https://adtr.co/9sgvq6",
-            "buyStore": "Baby V"
+            "buyStore": "Baby V",
+            "img": "https://02.cdn37.se/epl/images/2.422417/flybaby-barsele-leo.jpeg"
           }
         ],
         "sections": [
@@ -3277,7 +3282,7 @@
         ],
         "img": "photo-1564149809912-731909a19d89",
         "published": "2026-09-23",
-        "updated": "2026-12-14"
+        "updated": "2026-12-17"
       },
       {
         "slug": "amningskudde",
