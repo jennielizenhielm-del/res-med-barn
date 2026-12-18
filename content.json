@@ -13688,39 +13688,6 @@
             ]
           },
           {
-            "h2": "Till bärandet och resorna",
-            "text": "En bärsjal eller ett babynest/sleep carrier hör till det nyblivna föräldrar faktiskt frågar efter, eftersom det löser både promenader och de där stunderna när bebisen bara vill vara nära.",
-            "products": [
-              {
-                "name": "Najell Wrap Bärsjal",
-                "store": "Babysam",
-                "price": "Från ca 749 kr",
-                "note": "Träs på som en t-shirt, ingen knytteknik att lära sig, prisbelönt (Årets Barnprodukt).",
-                "url": "https://adtr.co/7crkiv"
-              },
-              {
-                "name": "Najell SleepCarrier Vol. 5",
-                "store": "Babysam",
-                "price": "Från ca 1 099–1 799 kr",
-                "note": "Babynest, mjuklift och lekmatta i ett, så att en sovande bebis kan flyttas mellan rum utan att vakna.",
-                "url": "https://adtr.co/5i80o1"
-              }
-            ]
-          },
-          {
-            "h2": "Till matningen",
-            "text": "En nappflaska är sällan fel, oavsett om familjen ammar, blandar eller flaskmatar helt, eftersom de flesta ändå behöver en flaska eller två till vatten, uppsamlad bröstmjölk eller resor.",
-            "products": [
-              {
-                "name": "Philips Avent Natural 3.0",
-                "store": "Meds",
-                "price": "Från ca 130 kr",
-                "note": "Bred, bröstlik napp som minskar risken för nappförvirring, finns i både plast och glas.",
-                "url": "https://adtr.co/agcfkt"
-              }
-            ]
-          },
-          {
             "h2": "Till badet",
             "text": "En badcape löser ett konkret problem: en nybadad nyfödd tappar värme snabbt, och en mjuk, varm huva gör övergången från badet mindre chockartad för både barn och förälder.",
             "products": [
@@ -13759,6 +13726,20 @@
                 "note": "Hjärtslagsljud, naturinspirerade vaggvisor och ett mjukt pulserande ljus, aktiveras genom att skaka eller klämma på foten. Passar 0-24 månader.",
                 "url": "https://adtr.co/855lcy",
                 "img": "https://cdn.babysam.se/63faa22f-5552-435f-936b-e823253b3d53/productfeedproductbig/IN-12920_0074451129207_1.webp"
+              }
+            ]
+          },
+          {
+            "h2": "Till tröstnappen",
+            "text": "En napp i gåvoförpackning är en klassiker som sällan blir fel, särskilt när den kommer i par så att en alltid finns i reserv.",
+            "products": [
+              {
+                "name": "BIBS Gift Set Polka Soothe & Go, Latex Size 2, Ivory/Black",
+                "store": "Meds",
+                "price": "299 kr",
+                "note": "Kommer två i paketet, bra att ha en reserv redan från start.",
+                "url": "https://adtr.co/ir30d9",
+                "img": "https://media.meds.se/meds/images/image-png-2026-01-29-174317317/800/800/fill/c/7500147-5713795274703-bibs-sootheandgo-giftset-rnd-ltx-s2-ivory-1-2000x2000-png.png"
               }
             ]
           },
@@ -13854,7 +13835,7 @@
         "published": "2026-12-16",
         "updated": "2026-12-18",
         "img": "/nyfodd-ljus-tarta.jpg",
-        "heroAspect": "4/3"
+        "heroAspect": "16/9"
       },
       {
         "slug": "1-ar",
@@ -13914,12 +13895,74 @@
             ]
           },
           {
+            "h2": "Till de första klossarna",
+            "text": "Klassiska stapelklossar är ett säkert kort i den här åldern, men vanliga träklossar kan låta rejält när tornet rasar. De här är i mjuk silikon istället, vilket gör att de inte smäller i golvet på samma sätt — skönare för öronen, oavsett vem som bygger.",
+            "products": [
+              {
+                "name": "Cloudberry Castle Mjuka Stapelklossar, 16 st",
+                "store": "Jollyroom",
+                "price": "199 kr",
+                "note": "I silikon istället för trä, så det blir betydligt tystare när tornet välter.",
+                "url": "https://adtr.co/om8zi5",
+                "img": "https://www.jollyroom.se/storage/ED804F42D99AFA38075FC538C6B872896E9914D915817A0A479289C538D81367/d8f0770e482b4729970ed73c539a3c50/jpg/media/9c2c391c440d4e0faf5b131c8740a8e8/991080058-2798_1.jpg"
+              }
+            ]
+          },
+          {
+            "h2": "Till formsortering och finmotorik",
+            "text": "I den här åldern börjar det sakta klaffa — att en form faktiskt hör ihop med ett visst hål, även om det tar många försök innan det sitter varje gång. En aktivitetslåda med olika former ger den övningen utan skärm.",
+            "products": [
+              {
+                "name": "ClassicWorld Aktivitetslåda Glad Höna",
+                "store": "Jollyroom",
+                "price": "399 kr",
+                "note": "Våra egna barn har älskat den här, och det är kul att se hur de sakta lär sig hur formerna hör ihop.",
+                "url": "https://adtr.co/gjrtbv",
+                "img": "https://www.jollyroom.se/storage/7B02CAAD852D22AF7B294A9A87FA6014E1099D80C561A064F138918574CBCA14/c6607a78e3ad46929d0378ed4fa5c8c9/jpg/media/ff335033411643bca7242d06ca270778/20172-2701_1.jpg"
+              }
+            ]
+          },
+          {
+            "h2": "Till rollek och kompisar",
+            "text": "Babblarna är några av de mest igenkända karaktärerna för de minsta, och att få egna figurer att bära runt, prata för och ställa upp på rad brukar bli en snabb favorit.",
+            "products": [
+              {
+                "name": "Babblarna Plastfigurer, 6-pack",
+                "store": "Baby V",
+                "price": "229 kr",
+                "note": "Hela gänget i ett paket, lagom stora för små händer att hålla i och bära runt.",
+                "url": "https://adtr.co/p52w7e",
+                "img": "https://02.cdn37.se/epl/images/2.92873/babblarna-plastfigurer-6-pack.jpeg"
+              }
+            ]
+          },
+          {
             "h2": "Present till 1-årig pojke",
-            "text": "Samma tips som ovan fungerar lika bra till pojkar, men flera av produkterna finns även i mer neutrala eller mörkare färgvarianter hos respektive butik om det är vad familjen föredrar."
+            "text": "Samma tips som ovan fungerar lika bra till pojkar, men om du vill ge något mer kläddrivet funkar till exempel en varm bomberjacka. Flera av produkterna ovan finns dessutom i mer neutrala eller mörkare färgvarianter hos respektive butik.",
+            "products": [
+              {
+                "name": "Konges Sløjd Juno Terry Bomber Jacka, Walnut, 18 mdr",
+                "store": "Babysam",
+                "price": "929 kr",
+                "note": "Varm och vadderad bomberjacka, ett snyggt alternativ till den klassiska overallen.",
+                "url": "https://adtr.co/njib8c",
+                "img": "https://cdn.babysam.se/bd023ca4-235d-43bb-bfde-f4a1e84cdc1a/productfeedproductbig/pack_ks105734-s25115_1.webp"
+              }
+            ]
           },
           {
             "h2": "Present till 1-årig flicka",
-            "text": "Samma gäller här, de flesta av produkterna ovan finns i flera färgvarianter. Fråga gärna föräldrarna om någon färg redan är vanlig i hemmet innan du väljer."
+            "text": "Samma gäller här, men en snygg bomberjacka funkar även som en lite finare present om du vill ge något utöver leksakerna. De flesta av produkterna ovan finns i flera färgvarianter — fråga gärna föräldrarna om någon färg redan är vanlig i hemmet innan du väljer.",
+            "products": [
+              {
+                "name": "Konges Sløjd Juno Sequin Bomber Jacka, Cameo Rose, 12 mdr",
+                "store": "Babysam",
+                "price": "1079 kr",
+                "note": "Paljettdetaljer gör den lite finare — perfekt som present utöver vardagskläderna.",
+                "url": "https://adtr.co/s0fd70",
+                "img": "https://cdn.babysam.se/cd3f3ed4-a1b4-437f-9324-39f78d57985e/productfeedproductbig/pack_ks105733-s25036_1.webp"
+              }
+            ]
           }
         ],
         "quicktipsTitle": "Snabbtips om du är osäker",
@@ -13945,7 +13988,7 @@
         "published": "2026-12-16",
         "updated": "2026-12-18",
         "img": "/ettarskalas-tarta.jpg",
-        "heroAspect": "4/3"
+        "heroAspect": "16/9"
       }
     ]
   }
