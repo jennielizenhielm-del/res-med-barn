@@ -13852,8 +13852,9 @@
           }
         ],
         "published": "2026-12-16",
-        "updated": "2026-12-17",
-        "img": "photo-1519689680058-324335c77eba"
+        "updated": "2026-12-18",
+        "img": "/nyfodd-ljus-tarta.jpg",
+        "heroAspect": "4/3"
       },
       {
         "slug": "1-ar",
@@ -13942,8 +13943,9 @@
           }
         ],
         "published": "2026-12-16",
-        "updated": "2026-12-16",
-        "img": "photo-1502086223501-7ea6ecd79368"
+        "updated": "2026-12-18",
+        "img": "/ettarskalas-tarta.jpg",
+        "heroAspect": "4/3"
       }
     ]
   }

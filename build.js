@@ -746,6 +746,14 @@ function collectLatestPages() {
       if (g.updated) items.push({ group: `guide-typ:${g.guideSlug}`, url: `/stader/${s.slug}/${g.guideSlug}/`, emoji: g.emoji, img: g.img, title: g.h1 || g.guideName, summary: g.description, updated: g.updated });
     }
   }
+  // Presenttips: varje ålderssida är sin egen grupp (precis som artiklar) eftersom
+  // varje sida är genuint nytt redaktionellt innehåll när den byggs/utökas, inte
+  // rutinunderhåll — ska kunna ta en egen plats i "Senast uppdaterat", inte delad.
+  if (C.presenttips && C.presenttips.list) {
+    for (const a of C.presenttips.list) {
+      if (a.updated) items.push({ group: `presenttips:${a.slug}`, url: `/presenttips/${a.slug}/`, emoji: a.emoji, img: a.img, title: a.h1 || a.name, summary: a.cardText, updated: a.updated });
+    }
+  }
   // Topplistor: en enda gemensam grupp (bara den senast uppdaterade av alla visas) —
   // de uppdateras ofta bara med nya adtraction-länkar (rutinunderhåll snarare än nytt
   // redaktionellt innehåll), så de ska aldrig ta mer än en enda plats i "Senast uppdaterat".
@@ -2388,6 +2396,10 @@ ${urls.map(u => `  <url><loc>${DOMAIN}${u}</loc><lastmod>${URL_DATES[u] || TODAY
   console.log('  ✓ thailand-checklista-hero.jpg');
   fs.copyFileSync(path.join(ROOT, 'static', 'barsele-babybjorn-leopard.jpg'), path.join(DIST, 'barsele-babybjorn-leopard.jpg'));
   console.log('  ✓ barsele-babybjorn-leopard.jpg');
+  fs.copyFileSync(path.join(ROOT, 'static', 'ettarskalas-tarta.jpg'), path.join(DIST, 'ettarskalas-tarta.jpg'));
+  console.log('  ✓ ettarskalas-tarta.jpg');
+  fs.copyFileSync(path.join(ROOT, 'static', 'nyfodd-ljus-tarta.jpg'), path.join(DIST, 'nyfodd-ljus-tarta.jpg'));
+  console.log('  ✓ nyfodd-ljus-tarta.jpg');
   for (const f of ['krubbans-lekplats-esso.jpg', 'krubbans-lekplats-tegeltorn.jpg', 'humlegardens-lekplats.jpg', 'olaus-petris-lekplats.jpg', 'olaus-petri-skolgard.jpg', 'lekplatsen-plockepinn.jpg']) {
     fs.copyFileSync(path.join(ROOT, 'static', f), path.join(DIST, f));
   }
