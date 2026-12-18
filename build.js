@@ -371,6 +371,7 @@ function footer() {
     <div class="footer-col">
       <p class="footer-col-label">Om sajten</p>
       <a href="/packlista/">Smart packlista</a>
+      <a href="/presenttips/">${icon('🎁')} Presenttips</a>
       <a href="/foraldramedgivande/">Föräldramedgivande</a>
       <a href="/verktyg/">${icon('🧰')} Alla verktyg</a>
       <a href="/resmal/">Alla resmål</a>
