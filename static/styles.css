@@ -702,6 +702,16 @@ h1 {
 .section-products .product-mini-card h3 { font-size: 0.95rem; }
 .section-products .product-mini-pricebox .product-mini-price { font-size: 0.88rem; }
 .section-products .product-mini-pricebox .product-mini-pricewas { font-size: 0.78rem; }
+/* En ensam "featured" (rad-layout: bild + text sida vid sida) produkt i en
+   .section-products-sektion ska fortfarande få en bred, egen kolumn, inte
+   klämmas in i de smala 190-220px-kolumnerna ovan — annars trycks kortet
+   (bild + text i rad) ut över kolumnens bredd eftersom grid-rutor som
+   standard inte krymper under sitt innehålls minsta bredd (grid blowout).
+   Högre specificitet än .section-products .product-mini-grid ovan, så den
+   vinner oavsett ordning i filen. */
+.section-products .product-mini-grid:has(.product-mini-card--featured) {
+  grid-template-columns: 1fr;
+}
 .section-products .product-mini-pricebox .product-mini-pricetag { font-size: 0.68rem; }
 .section-products .product-mini-note { font-size: 0.78rem; }
 .section-products .btn-compare { margin-top: 0.5rem; padding: 0.6rem 0.8rem; font-size: 0.8rem; color: #FFFFFF; }
@@ -1929,3 +1939,15 @@ h1 {
 .search-result-emoji { font-size: 1.4rem; flex: 0 0 auto; }
 .search-result-title { font-weight: 600; font-size: 0.98rem; }
 .search-result-type { font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* ---------- Presenttips: age pills ---------- */
+.age-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.25rem 0; }
+.age-pill {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  padding: 0.5rem 1rem; border-radius: var(--radius-pill);
+  border: 1px solid var(--border); background: var(--bg-alt);
+  color: var(--text); font-weight: 600; font-size: 0.9rem; text-decoration: none;
+  transition: border-color .15s, color .15s, background .15s;
+}
+.age-pill:hover { border-color: var(--accent); color: var(--accent); }
+.age-pill.is-current { background: var(--accent); border-color: var(--accent); color: #fff; }
