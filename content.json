@@ -13086,7 +13086,7 @@
             "h2": "Precis innan avresa: TDAC, kontanter och biljetter",
             "text": "De sista praktiska bitarna, några dagar före avresa.",
             "list": [
-              "**TDAC:** fyll i Thailand Digital Arrival Card tidigast 3 dygn före ankomst, bara på den officiella sidan tdac.immigration.go.th – helt gratis. Alla resenärer behöver en egen, även spädbarn (ni fyller i åt dem). Undvik sidor som tar betalt för detta, de är inte officiella.",
+              "**TDAC:** fyll i Thailand Digital Arrival Card tidigast 3 dygn före ankomst, bara på den officiella sidan [tdac.immigration.go.th](https://tdac.immigration.go.th/) – helt gratis. Alla resenärer behöver en egen, även spädbarn (ni fyller i åt dem). Undvik sidor som tar betalt för detta, de är inte officiella.",
               "**Bevis på pengar:** thailändsk gränskontroll kan i undantagsfall be om bevis på tillräckliga medel för resan – 20 000 baht per person eller 40 000 baht per familj, men barn under 12 år är undantagna.",
               "**Returbiljett:** flygbolaget kan också fråga efter en bokad retur- eller vidarebiljett redan vid incheckningen i Sverige, inte bara vid ankomst i Thailand – ha den lättillgänglig digitalt.",
               "**Kontanter:** växla en mindre summa innan avresa så ni har kontanter direkt. Uttag i bankomat på plats kostar i regel 250–350 baht per uttag för utländska kort. Mycket går att betala med kort eller QR-kod (PromptPay) numera, men marknader, tuk-tuks och mindre ställen vill ofta fortfarande ha kontanter."
@@ -13111,7 +13111,7 @@
         "quicktips": [
           "Pass giltigt 6+ månader, eget pass till varje barn",
           "Visumfritt 30 dagar (ej 60 längre) – förlängning möjlig på plats",
-          "TDAC ifylld tidigast 3 dygn innan ankomst, gratis på tdac.immigration.go.th",
+          "TDAC ifylld tidigast 3 dygn innan ankomst, gratis på [tdac.immigration.go.th](https://tdac.immigration.go.th/)",
           "Hepatit A kollad hos vaccinationsmottagning",
           "Reseförsäkring klar, ev. medicinsk förhandsbedömning sökt",
           "Mediciner packade i originalförpackning + ev. läkarintyg",
@@ -13125,7 +13125,7 @@
           },
           {
             "q": "Måste barn fylla i TDAC själva?",
-            "a": "Ja, varje resenär behöver en egen ifylld TDAC oavsett ålder – ni fyller helt enkelt i den åt de yngre barnen. Det går att göra tidigast 3 dygn före ankomst, gratis på tdac.immigration.go.th."
+            "a": "Ja, varje resenär behöver en egen ifylld TDAC oavsett ålder – ni fyller helt enkelt i den åt de yngre barnen. Det går att göra tidigast 3 dygn före ankomst, gratis på [tdac.immigration.go.th](https://tdac.immigration.go.th/)."
           },
           {
             "q": "Behöver vi medgivandebrev för att resa med bara en förälder till Thailand?",
@@ -13141,7 +13141,7 @@
           }
         ],
         "published": "2026-12-04",
-        "updated": "2026-12-04",
+        "updated": "2026-12-19",
         "stats": [
           {
             "label": "Pass giltigt",
