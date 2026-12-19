@@ -221,10 +221,10 @@
       "h1": "Presenttips efter ålder",
       "intro": [
         "Vad ska man köpa till en ettåring? En femåring? Svaret ändras varje år, och det som kändes perfekt förra julen ligger ofta oanvänt redan i februari.",
-        "Vi har samlat presenttips efter ålder, baserat på samma produkter vi redan testat och jämfört i våra topplistor, inte en allmän lista hämtad ur luften. Välj ålder nedan så ser du vad som faktiskt brukar uppskattas, med riktiga priser och länkar."
+        "Vi har samlat presenttips efter ålder, baserat på samma produkter vi redan testat och jämfört i våra topplistor, inte en allmän lista hämtad ur luften. Välj ålder eller tillfälle nedan så ser du vad som faktiskt brukar uppskattas, med riktiga priser och länkar."
       ],
       "published": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     }
   },
   "transports": [
@@ -13835,6 +13835,148 @@
         "published": "2026-12-16",
         "updated": "2026-12-18",
         "img": "/nyfodd-ljus-tarta.jpg",
+        "heroAspect": "16/9"
+      },
+      {
+        "slug": "dop",
+        "name": "Dop",
+        "emoji": "🕊️",
+        "ageLabel": "Dop",
+        "cardText": "Presenter till dop och namngivning som blir använda eller sparade, från minnesbok till en större gåva att gå ihop om.",
+        "title": "Doppresent – 7 bra tips till dop 2026 | Res med Barn",
+        "description": "Söker du doppresent? Här är våra bästa tips till dop och namngivning, från minnesbok och matset till större gåvor att gå ihop om. Med priser och länkar.",
+        "h1": "Doppresent – tips till dop och namngivning",
+        "kicker": "Presenttips",
+        "intro": [
+          "En doppresent har ofta två uppgifter. Den ska kännas lite högtidlig och gärna bli ett minne, men den hamnar också hos en familj som just nu behöver saker som faktiskt används. De bästa doppresenterna klarar båda.",
+          "Tipsen nedan passar lika bra till ett dop som till en namngivningsfest. De är sorterade från mindre presenter till större gåvor som passar att gå ihop om."
+        ],
+        "sections": [
+          {
+            "h2": "Doppresent under 300 kr",
+            "text": "Ett födelsedagståg är en present som plockas fram år efter år. Tåget har siffror från 0 till 9 och små ljushållare, så det kan stå på bordet vid varje födelsedag långt fram i tiden.",
+            "products": [
+              {
+                "name": "Bloomingville MINI Födelsedagståg Junaid, Rosa",
+                "store": "Jollyroom",
+                "price": "279 kr",
+                "note": "I MDF och trä, 38 cm långt. Siffror 0–9 och tre ljushållare formade som små paket ingår. Från 1 år.",
+                "url": "https://adtr.co/vqi8fb",
+                "img": "https://www.jollyroom.se/storage/98AEAA530E183F4BC61A8ABE464ED2E52287EF94E2648B145B4FB4D1E8A29250/2280b3dd5faf48bdaa6e208f86f1f5ed/jpg/media/50e7406d434e4b6e8cbadadbeb411eb5/82073370-2161_1.jpg"
+              }
+            ]
+          },
+          {
+            "h2": "Som minne för livet",
+            "text": "En minnesbok att fylla i är en doppresent som blir finare med åren. Föräldrarna skriver och klistrar in minnen, och boken blir något barnet själv kan bläddra i när det blir större.",
+            "products": [
+              {
+                "name": "Stacking Stories Historien om dig",
+                "store": "Bonti",
+                "price": "690 kr",
+                "note": "Fylla i-bok med 7 kapitel och 168 sidor, från graviditeten till skolstarten. Designad och tillverkad i Sverige och fin nog att stå framme i bokhyllan.",
+                "url": "https://adtr.co/t40355",
+                "img": "http://bonti.se/bilder/artiklar/BOK1001.jpg?m=1680168610"
+              }
+            ]
+          },
+          {
+            "h2": "Till matstarten",
+            "text": "Många barn döps någon gång under det första året, ofta ungefär när matstarten drar i gång. Ett eget matset är då en present som används flera gånger om dagen.",
+            "products": [
+              {
+                "name": "Mushie Matset Silikon, Pink Flowers",
+                "store": "Jollyroom",
+                "price": "759 kr",
+                "note": "Tallrik med tre fack och sugfot, pipmugg med sugrör, sked och haklapp, allt i silikon. Tål diskmaskin. Från 6 månader.",
+                "url": "https://adtr.co/p2v56l",
+                "img": "https://www.jollyroom.se/storage/41CEF60419AC096737A9932A8B8E14C9D05C6697BA2C13394D4F075D4963CB11/520fdc1b93ac4ca49e4e38602ecc2c30/jpg/media/75da395a3e4b4d7e8309f7aa648500bc/MU102044-4830_1.jpg"
+              }
+            ]
+          },
+          {
+            "h2": "Något praktiskt som alla kommer att behöva",
+            "text": "En potta kan låta som en tråkig doppresent, men alla barn kommer att behöva en, och det är precis den sortens sak som föräldrar tycker är tråkig att lägga pengar på själva. Därför blir den en present som garanterat kommer till användning.",
+            "products": [
+              {
+                "name": "BabyBjörn Pottstol, Grå/Vit",
+                "store": "Babysam",
+                "price": "399 kr",
+                "note": "Hög rygg och armstöd, stänkskydd och en löstagbar innerpotta som är lätt att tömma. En gummilist under håller den stadigt på golvet.",
+                "url": "https://adtr.co/ekmrno",
+                "img": "https://cdn.babysam.se/2c803d2b-989d-46a2-ba37-1daee76286e9/productfeedproductbig/7317680552259_1.webp"
+              }
+            ]
+          },
+          {
+            "h2": "Till de första stegen",
+            "text": "En gåvagn är en klassisk doppresent som barnet växer in i. Den får vänta lite på sin tur, men när de första stegen väl kommer används den varje dag.",
+            "products": [
+              {
+                "name": "Little Dutch Aktivitetsgåvagn Farm",
+                "store": "Babysam",
+                "price": "825 kr",
+                "note": "Åtta aktiviteter, bland annat formsortering och vridbara delar. Gummihjul som skonar golvet och går att bromsa. Från 12 månader.",
+                "url": "https://adtr.co/0grjl7",
+                "img": "https://cdn.babysam.se/f15cfddf-07de-4eee-9aeb-a0ebdf209f0f/productfeedproductbig/LD7132%20Multi%20Activity%20Baby%20Walker_5.webp"
+              }
+            ]
+          },
+          {
+            "h2": "En större present att gå ihop om",
+            "text": "Vi fick själva en sittvagn i doppresent när ett gäng hade gått ihop, och det var en av de mest uppskattade presenterna vi fick. Det var något vi verkligen behövde, och vi använder den fortfarande i dag. En bra vagn har dessutom ett högt andrahandsvärde, så när den inte behövs längre kan den säljas och pengarna sättas in på barnets sparkonto. En matstol som växer med barnet är ett annat klassiskt val att gå ihop om.",
+            "products": [
+              {
+                "name": "Stokke YOYO³ Sittvagn 6+, Leopard/Black",
+                "store": "Jollyroom",
+                "price": "3 735 kr",
+                "note": "Sittvagn för barn från 6 månader och upp till 22 kg, med kompakt ihopfällning. Chassi och klädselpaket ingår.",
+                "url": "https://adtr.co/9teq5v",
+                "img": "https://www.jollyroom.se/storage/40C91CC3A26963FAE0D068C3FA0859B297A3A1AA40BEA02477937FFFCA2543A5/8d6f56d24e3d43638b8ca25c90920447/jpg/media/678707ee5b9349e289e7a2dd86f20499/914880.jpg"
+              },
+              {
+                "name": "Stokke Tripp Trapp, Warm Brown",
+                "store": "Bonti",
+                "price": "2 039 kr",
+                "note": "En klassiker i europeisk ek som följer barnet från ca 6 månader (med Baby Set, säljs separat) och ända upp i vuxen ålder.",
+                "url": "https://adtr.co/4p897s",
+                "img": "http://bonti.se/bilder/artiklar/STOK100143.jpg?m=1767884149"
+              }
+            ]
+          },
+          {
+            "h2": "Klassiska doppresenter att känna till",
+            "text": "Vill du hålla dig till traditionen är en dopsked i silver, gärna med namn och dopdatum ingraverat, den klassiska gåvan från gudföräldrar. Andra klassiker är en speldosa som spelar vid läggdags och en sparbössa att lägga dopets första slantar i. Pengar till barnets sparande är också vanligt, särskilt från mor- och farföräldrar."
+          }
+        ],
+        "quicktipsTitle": "Snabbtips om du är osäker",
+        "quicktips": [
+          "Fråga föräldrarna vad de redan har, särskilt innan du köper något större som en vagn eller matstol",
+          "Gå gärna ihop flera om en större present, det uppskattas ofta mer än flera små",
+          "Skriv en hälsning till barnet med datum på kortet eller i boken, det blir ett fint minne att läsa senare",
+          "Lägg med kvittot, det är vanligt att familjen får dubbletter"
+        ],
+        "faq": [
+          {
+            "q": "Vad ger man i doppresent?",
+            "a": "Antingen något som blir ett minne, som en minnesbok eller en dopsked i silver, eller något praktiskt som familjen faktiskt kommer att använda, som ett matset eller en gåvagn. Fråga gärna föräldrarna om du är osäker."
+          },
+          {
+            "q": "Hur mycket ska man lägga på en doppresent?",
+            "a": "Det finns ingen fast regel. Våra tips ovan ligger mellan ca 280 kr och drygt 3 700 kr. Som vän eller bekant räcker en mindre present gott, medan gudföräldrar och nära släkt ofta ger något större eller går ihop om en gemensam gåva."
+          },
+          {
+            "q": "Är det skillnad på doppresent och present till namngivning?",
+            "a": "Nej, inte egentligen. Samma presenter passar till både dop och namngivningsfest, och alla tips på den här sidan fungerar till båda."
+          },
+          {
+            "q": "Vad brukar gudföräldrar ge i doppresent?",
+            "a": "Traditionellt en dopsked eller ett smycke i silver, ofta med gravyr. I dag är det också vanligt att gudföräldrar sätter in pengar på barnets sparande eller går ihop med andra om en större present."
+          }
+        ],
+        "published": "2026-12-19",
+        "updated": "2026-12-19",
+        "img": "photo-1517236703105-9ec38fec32a3",
         "heroAspect": "16/9"
       },
       {
