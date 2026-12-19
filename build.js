@@ -384,7 +384,7 @@ function footer() {
   <div class="footer-bottom">
     <span>&copy; 2024–${new Date().getFullYear()} ${esc(C.site.name)}</span>
     <span>Gjord med ${icon('❤️')} för barnfamiljer i Sverige</span>
-    <span>Innehåller annonslänkar från Adtraction och TradeDoubler</span>
+    <span>Innehåller annonslänkar från Adtraction, TradeDoubler och Addrevenue</span>
     <span><button type="button" class="cookie-settings-link" data-cookie-settings>Cookie-inställningar</button></span>
   </div>
 </footer>
